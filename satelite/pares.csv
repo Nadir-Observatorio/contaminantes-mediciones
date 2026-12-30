@@ -1,0 +1,310 @@
+﻿caso,zona,producto,estacion_a,comuna_a,estacion_b,comuna_b,km,anios,medido_a,medido_b,satelite_a,satelite_b,diferencia_medida,diferencia_satelite
+principal,Talca a Puerto Montt,LGHAP v2,Universidad de Talca,Talca,La Florida,Talca,5.2,2019 2020 2021,16.5,26.7,24.7,22.7,10.2,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Universidad de Talca,Talca,U.C. Maule,Talca,3.5,2019 2020 2021,16.5,19.1,24.7,24.0,2.7,0.7
+principal,Talca a Puerto Montt,LGHAP v2,La Florida,Talca,U.C. Maule,Talca,5.3,2019 2020 2021,26.7,19.1,22.7,24.0,7.6,1.3
+principal,Talca a Puerto Montt,LGHAP v2,"INIA, Chillán",Chillán,Purén,Chillán,2.4,2019 2020 2021,16.1,28.8,16.7,20.0,12.8,3.3
+principal,Talca a Puerto Montt,LGHAP v2,"INIA, Chillán",Chillán,San Carlos,San Carlos,7.8,2021,20.7,28.4,19.0,23.0,7.7,4.0
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Nueva Libertad,Talcahuano,1.5,2019 2020 2021,20.6,21.7,17.0,17.7,1.2,0.7
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Estación 209,Talcahuano,2.3,2019 2020 2021,20.6,20.6,17.0,15.7,0.0,1.3
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Estación 104,Talcahuano,5.2,2019 2020 2021,20.6,16.1,17.0,16.0,4.5,1.0
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,JUNJI,Hualpén,6.4,2019 2020 2021,20.6,25.7,17.0,15.0,5.1,2.0
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Kingston College,Concepción,9.3,2019 2020 2021,20.6,14.2,17.0,14.7,6.3,2.3
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Hualpén Price,Hualpén,7.5,2019 2020 2021,20.6,12.4,17.0,18.7,8.1,1.7
+principal,Talca a Puerto Montt,LGHAP v2,San Vicente,Talcahuano,Bocatoma,Hualpén,8.8,2019 2021,20.9,13.7,17.5,17.0,7.2,0.5
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,Estación 209,Talcahuano,1.3,2019 2020 2021,21.7,20.6,17.7,15.7,1.1,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,Estación 104,Talcahuano,3.8,2019 2020 2021,21.7,16.1,17.7,16.0,5.7,1.7
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,JUNJI,Hualpén,5.0,2019 2020 2021,21.7,25.7,17.7,15.0,3.9,2.7
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,Kingston College,Concepción,8.0,2019 2020 2021,21.7,14.2,17.7,14.7,7.5,3.0
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,Hualpén Price,Hualpén,6.1,2019 2020 2021,21.7,12.4,17.7,18.7,9.3,1.0
+principal,Talca a Puerto Montt,LGHAP v2,Nueva Libertad,Talcahuano,Bocatoma,Hualpén,7.4,2019 2021,22.6,13.7,18.5,17.0,8.9,1.5
+principal,Talca a Puerto Montt,LGHAP v2,Estación 209,Talcahuano,Estación 104,Talcahuano,3.7,2019 2020 2021,20.6,16.1,15.7,16.0,4.5,0.3
+principal,Talca a Puerto Montt,LGHAP v2,Estación 209,Talcahuano,JUNJI,Hualpén,4.9,2019 2020 2021,20.6,25.7,15.7,15.0,5.1,0.7
+principal,Talca a Puerto Montt,LGHAP v2,Estación 209,Talcahuano,Kingston College,Concepción,7.0,2019 2020 2021,20.6,14.2,15.7,14.7,6.4,1.0
+principal,Talca a Puerto Montt,LGHAP v2,Estación 209,Talcahuano,Hualpén Price,Hualpén,6.2,2019 2020 2021,20.6,12.4,15.7,18.7,8.2,3.0
+principal,Talca a Puerto Montt,LGHAP v2,Estación 209,Talcahuano,Bocatoma,Hualpén,7.5,2019 2021,20.4,13.7,16.5,17.0,6.8,0.5
+principal,Talca a Puerto Montt,LGHAP v2,Estación 104,Talcahuano,JUNJI,Hualpén,1.2,2019 2020 2021,16.1,25.7,16.0,15.0,9.6,1.0
+principal,Talca a Puerto Montt,LGHAP v2,Estación 104,Talcahuano,Kingston College,Concepción,5.7,2019 2020 2021,16.1,14.2,16.0,14.7,1.8,1.3
+principal,Talca a Puerto Montt,LGHAP v2,Estación 104,Talcahuano,Hualpén Price,Hualpén,2.4,2019 2020 2021,16.1,12.4,16.0,18.7,3.6,2.7
+principal,Talca a Puerto Montt,LGHAP v2,Estación 104,Talcahuano,Bocatoma,Hualpén,3.7,2019 2021,16.1,13.7,16.5,17.0,2.4,0.5
+principal,Talca a Puerto Montt,LGHAP v2,JUNJI,Hualpén,Kingston College,Concepción,5.7,2019 2020 2021,25.7,14.2,15.0,14.7,11.4,0.3
+principal,Talca a Puerto Montt,LGHAP v2,JUNJI,Hualpén,Hualpén Price,Hualpén,1.2,2019 2020 2021,25.7,12.4,15.0,18.7,13.2,3.7
+principal,Talca a Puerto Montt,LGHAP v2,JUNJI,Hualpén,Bocatoma,Hualpén,2.5,2019 2021,25.8,13.7,15.5,17.0,12.1,1.5
+principal,Talca a Puerto Montt,LGHAP v2,Kingston College,Concepción,Hualpén Price,Hualpén,6.0,2019 2020 2021,14.2,12.4,14.7,18.7,1.8,4.0
+principal,Talca a Puerto Montt,LGHAP v2,Kingston College,Concepción,Bocatoma,Hualpén,6.4,2019 2021,14.6,13.7,15.0,17.0,0.9,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Hualpén Price,Hualpén,Bocatoma,Hualpén,1.3,2019 2021,12.5,13.7,19.0,17.0,1.2,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Cerro Merquín,Coronel,Coronel Norte,Coronel,1.3,2020 2021,18.0,29.9,17.5,17.5,11.9,0.0
+principal,Talca a Puerto Montt,LGHAP v2,Cerro Merquín,Coronel,Escuadrón 2,Coronel,9.7,2021,18.1,14.9,19.0,22.0,3.2,3.0
+principal,Talca a Puerto Montt,LGHAP v2,Cerro Merquín,Coronel,Escuadrón 1,Coronel,7.5,2021,18.1,19.1,19.0,23.0,1.0,4.0
+principal,Talca a Puerto Montt,LGHAP v2,Cerro Merquín,Coronel,Lota urbana,Coronel,5.9,2021,18.1,25.8,19.0,19.0,7.7,0.0
+principal,Talca a Puerto Montt,LGHAP v2,Cerro Merquín,Coronel,Lota rural,Coronel,8.8,2021,18.1,15.1,19.0,21.0,3.0,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Los Ángeles Oriente,Los Ángeles,21 de Mayo,Los Ángeles,3.4,2019 2020 2021,14.1,27.9,17.0,14.3,13.8,2.7
+principal,Talca a Puerto Montt,LGHAP v2,Ñielol,Temuco,Las Encinas Temuco,Temuco,4.2,2019 2020 2021,17.6,24.6,21.0,19.0,7.0,2.0
+principal,Talca a Puerto Montt,LGHAP v2,Ñielol,Temuco,Padre Las Casas II,Padre Las Casas,4.5,2019 2020 2021,17.6,37.1,21.0,15.7,19.5,5.3
+principal,Talca a Puerto Montt,LGHAP v2,Las Encinas Temuco,Temuco,Padre Las Casas II,Padre Las Casas,2.5,2019 2020 2021,24.6,37.1,19.0,15.7,12.5,3.3
+principal,Talca a Puerto Montt,LGHAP v2,Valdivia 2,Valdivia,Valdivia,Valdivia,2.4,2019 2020 2021,8.1,28.5,22.7,19.3,20.3,3.3
+principal,Talca a Puerto Montt,LGHAP v2,Alerce,Puerto Montt,Puerto Varas,Puerto Varas,9.7,2021,25.2,31.9,21.0,22.0,6.7,1.0
+principal,Talca a Puerto Montt,LGHAP v2,Coronel Norte,Coronel,Escuadrón 2,Coronel,8.4,2021,24.1,14.9,19.0,22.0,9.2,3.0
+principal,Talca a Puerto Montt,LGHAP v2,Coronel Norte,Coronel,Escuadrón 1,Coronel,6.2,2021,24.1,19.1,19.0,23.0,5.0,4.0
+principal,Talca a Puerto Montt,LGHAP v2,Coronel Norte,Coronel,Lota urbana,Coronel,7.2,2021,24.1,25.8,19.0,19.0,1.7,0.0
+principal,Talca a Puerto Montt,LGHAP v2,Club de Empleados,Nacimiento,Lautaro,Nacimiento,2.0,2020 2021,27.6,44.1,14.0,17.0,16.5,3.0
+principal,Talca a Puerto Montt,LGHAP v2,Escuadrón 2,Coronel,Escuadrón 1,Coronel,2.2,2021,14.9,19.1,22.0,23.0,4.2,1.0
+principal,Talca a Puerto Montt,LGHAP v2,Lota urbana,Coronel,Lota rural,Coronel,3.0,2021,25.8,15.1,19.0,21.0,10.7,2.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Universidad de Talca,Talca,La Florida,Talca,5.2,2019 2020 2021,16.5,26.7,18.3,19.0,10.2,0.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Universidad de Talca,Talca,U.C. Maule,Talca,3.5,2019 2020 2021,16.5,19.1,18.3,18.8,2.7,0.5
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,La Florida,Talca,U.C. Maule,Talca,5.3,2019 2020 2021,26.7,19.1,19.0,18.8,7.6,0.2
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,"INIA, Chillán",Chillán,Purén,Chillán,2.4,2019 2020 2021,16.1,28.8,19.7,19.4,12.8,0.3
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,"INIA, Chillán",Chillán,San Carlos,San Carlos,7.8,2021,20.7,28.4,22.1,22.8,7.7,0.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Nueva Libertad,Talcahuano,1.5,2019 2020 2021,20.6,21.7,18.1,18.1,1.2,0.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Estación 209,Talcahuano,2.3,2019 2020 2021,20.6,20.6,18.1,17.5,0.0,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Estación 104,Talcahuano,5.2,2019 2020 2021,20.6,16.1,18.1,17.4,4.5,0.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,JUNJI,Hualpén,6.4,2019 2020 2021,20.6,25.7,18.1,17.5,5.1,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Kingston College,Concepción,9.3,2019 2020 2021,20.6,14.2,18.1,16.6,6.3,1.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Hualpén Price,Hualpén,7.5,2019 2020 2021,20.6,12.4,18.1,18.2,8.1,0.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,San Vicente,Talcahuano,Bocatoma,Hualpén,8.8,2019 2021,20.9,13.7,18.9,18.5,7.2,0.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,Estación 209,Talcahuano,1.3,2019 2020 2021,21.7,20.6,18.1,17.5,1.1,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,Estación 104,Talcahuano,3.8,2019 2020 2021,21.7,16.1,18.1,17.4,5.7,0.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,JUNJI,Hualpén,5.0,2019 2020 2021,21.7,25.7,18.1,17.5,3.9,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,Kingston College,Concepción,8.0,2019 2020 2021,21.7,14.2,18.1,16.6,7.5,1.5
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,Hualpén Price,Hualpén,6.1,2019 2020 2021,21.7,12.4,18.1,18.2,9.3,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Nueva Libertad,Talcahuano,Bocatoma,Hualpén,7.4,2019 2021,22.6,13.7,18.8,18.5,8.9,0.2
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 209,Talcahuano,Estación 104,Talcahuano,3.7,2019 2020 2021,20.6,16.1,17.5,17.4,4.5,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 209,Talcahuano,JUNJI,Hualpén,4.9,2019 2020 2021,20.6,25.7,17.5,17.5,5.1,0.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 209,Talcahuano,Kingston College,Concepción,7.0,2019 2020 2021,20.6,14.2,17.5,16.6,6.4,1.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 209,Talcahuano,Hualpén Price,Hualpén,6.2,2019 2020 2021,20.6,12.4,17.5,18.2,8.2,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 209,Talcahuano,Bocatoma,Hualpén,7.5,2019 2021,20.4,13.7,18.1,18.5,6.8,0.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 104,Talcahuano,JUNJI,Hualpén,1.2,2019 2020 2021,16.1,25.7,17.4,17.5,9.6,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 104,Talcahuano,Kingston College,Concepción,5.7,2019 2020 2021,16.1,14.2,17.4,16.6,1.8,0.9
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 104,Talcahuano,Hualpén Price,Hualpén,2.4,2019 2020 2021,16.1,12.4,17.4,18.2,3.6,0.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Estación 104,Talcahuano,Bocatoma,Hualpén,3.7,2019 2021,16.1,13.7,18.1,18.5,2.4,0.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,JUNJI,Hualpén,Kingston College,Concepción,5.7,2019 2020 2021,25.7,14.2,17.5,16.6,11.4,1.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,JUNJI,Hualpén,Hualpén Price,Hualpén,1.2,2019 2020 2021,25.7,12.4,17.5,18.2,13.2,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,JUNJI,Hualpén,Bocatoma,Hualpén,2.5,2019 2021,25.8,13.7,18.4,18.5,12.1,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Kingston College,Concepción,Hualpén Price,Hualpén,6.0,2019 2020 2021,14.2,12.4,16.6,18.2,1.8,1.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Kingston College,Concepción,Bocatoma,Hualpén,6.4,2019 2021,14.6,13.7,17.1,18.5,0.9,1.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Hualpén Price,Hualpén,Bocatoma,Hualpén,1.3,2019 2021,12.5,13.7,19.0,18.5,1.2,0.5
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Cerro Merquín,Coronel,Coronel Norte,Coronel,1.3,2020 2021,18.0,29.9,19.9,19.8,11.9,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Cerro Merquín,Coronel,Escuadrón 2,Coronel,9.7,2021,18.1,14.9,22.2,19.8,3.2,2.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Cerro Merquín,Coronel,Escuadrón 1,Coronel,7.5,2021,18.1,19.1,22.2,21.2,1.0,1.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Cerro Merquín,Coronel,Lota urbana,Coronel,5.9,2021,18.1,25.8,22.2,22.4,7.7,0.2
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Cerro Merquín,Coronel,Lota rural,Coronel,8.8,2021,18.1,15.1,22.2,20.5,3.0,1.7
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Los Ángeles Oriente,Los Ángeles,21 de Mayo,Los Ángeles,3.4,2019 2020 2021,14.1,27.9,16.0,17.2,13.8,1.2
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Ñielol,Temuco,Las Encinas Temuco,Temuco,4.2,2019 2020 2021,17.6,24.6,24.8,24.8,7.0,0.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Ñielol,Temuco,Padre Las Casas II,Padre Las Casas,4.5,2019 2020 2021,17.6,37.1,24.8,26.0,19.5,1.3
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Las Encinas Temuco,Temuco,Padre Las Casas II,Padre Las Casas,2.5,2019 2020 2021,24.6,37.1,24.8,26.0,12.5,1.3
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Valdivia 2,Valdivia,Valdivia,Valdivia,2.4,2019 2020 2021,8.1,28.5,24.6,23.3,20.3,1.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Alerce,Puerto Montt,Puerto Varas,Puerto Varas,9.7,2021,25.2,31.9,21.5,22.1,6.7,0.6
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Coronel Norte,Coronel,Escuadrón 2,Coronel,8.4,2021,24.1,14.9,22.2,19.8,9.2,2.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Coronel Norte,Coronel,Escuadrón 1,Coronel,6.2,2021,24.1,19.1,22.2,21.2,5.0,1.0
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Coronel Norte,Coronel,Lota urbana,Coronel,7.2,2021,24.1,25.8,22.2,22.4,1.7,0.2
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Club de Empleados,Nacimiento,Lautaro,Nacimiento,2.0,2020 2021,27.6,44.1,17.4,17.2,16.5,0.1
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Escuadrón 2,Coronel,Escuadrón 1,Coronel,2.2,2021,14.9,19.1,19.8,21.2,4.2,1.4
+principal,Talca a Puerto Montt,SatPM V5.GL.07.02,Lota urbana,Coronel,Lota rural,Coronel,3.0,2021,25.8,15.1,22.4,20.5,10.7,1.9
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Universidad de Talca,Talca,La Florida,Talca,5.2,2019 2020 2021,16.5,26.7,20.2,19.8,10.2,0.4
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Universidad de Talca,Talca,U.C. Maule,Talca,3.5,2019 2020 2021,16.5,19.1,20.2,20.4,2.7,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,La Florida,Talca,U.C. Maule,Talca,5.3,2019 2020 2021,26.7,19.1,19.8,20.4,7.6,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,"INIA, Chillán",Chillán,Purén,Chillán,2.4,2019 2020 2021,16.1,28.8,19.9,20.2,12.8,0.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,"INIA, Chillán",Chillán,San Carlos,San Carlos,7.8,2021,20.7,28.4,23.8,19.5,7.7,4.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Nueva Libertad,Talcahuano,1.5,2019 2020 2021,20.6,21.7,16.6,16.6,1.2,0.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Estación 209,Talcahuano,2.3,2019 2020 2021,20.6,20.6,16.6,16.9,0.0,0.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Estación 104,Talcahuano,5.2,2019 2020 2021,20.6,16.1,16.6,15.9,4.5,0.7
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,JUNJI,Hualpén,6.4,2019 2020 2021,20.6,25.7,16.6,16.0,5.1,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Kingston College,Concepción,9.3,2019 2020 2021,20.6,14.2,16.6,16.6,6.3,0.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Hualpén Price,Hualpén,7.5,2019 2020 2021,20.6,12.4,16.6,16.4,8.1,0.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,San Vicente,Talcahuano,Bocatoma,Hualpén,8.8,2019 2021,20.9,13.7,18.2,17.0,7.2,1.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,Estación 209,Talcahuano,1.3,2019 2020 2021,21.7,20.6,16.6,16.9,1.1,0.4
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,Estación 104,Talcahuano,3.8,2019 2020 2021,21.7,16.1,16.6,15.9,5.7,0.7
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,JUNJI,Hualpén,5.0,2019 2020 2021,21.7,25.7,16.6,16.0,3.9,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,Kingston College,Concepción,8.0,2019 2020 2021,21.7,14.2,16.6,16.6,7.5,0.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,Hualpén Price,Hualpén,6.1,2019 2020 2021,21.7,12.4,16.6,16.4,9.3,0.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Nueva Libertad,Talcahuano,Bocatoma,Hualpén,7.4,2019 2021,22.6,13.7,18.1,17.0,8.9,1.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 209,Talcahuano,Estación 104,Talcahuano,3.7,2019 2020 2021,20.6,16.1,16.9,15.9,4.5,1.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 209,Talcahuano,JUNJI,Hualpén,4.9,2019 2020 2021,20.6,25.7,16.9,16.0,5.1,1.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 209,Talcahuano,Kingston College,Concepción,7.0,2019 2020 2021,20.6,14.2,16.9,16.6,6.4,0.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 209,Talcahuano,Hualpén Price,Hualpén,6.2,2019 2020 2021,20.6,12.4,16.9,16.4,8.2,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 209,Talcahuano,Bocatoma,Hualpén,7.5,2019 2021,20.4,13.7,18.6,17.0,6.8,1.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 104,Talcahuano,JUNJI,Hualpén,1.2,2019 2020 2021,16.1,25.7,15.9,16.0,9.6,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 104,Talcahuano,Kingston College,Concepción,5.7,2019 2020 2021,16.1,14.2,15.9,16.6,1.8,0.7
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 104,Talcahuano,Hualpén Price,Hualpén,2.4,2019 2020 2021,16.1,12.4,15.9,16.4,3.6,0.5
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Estación 104,Talcahuano,Bocatoma,Hualpén,3.7,2019 2021,16.1,13.7,16.9,17.0,2.4,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,JUNJI,Hualpén,Kingston College,Concepción,5.7,2019 2020 2021,25.7,14.2,16.0,16.6,11.4,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,JUNJI,Hualpén,Hualpén Price,Hualpén,1.2,2019 2020 2021,25.7,12.4,16.0,16.4,13.2,0.4
+principal,Talca a Puerto Montt,SatPM V6.GL.03,JUNJI,Hualpén,Bocatoma,Hualpén,2.5,2019 2021,25.8,13.7,17.0,17.0,12.1,0.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Kingston College,Concepción,Hualpén Price,Hualpén,6.0,2019 2020 2021,14.2,12.4,16.6,16.4,1.8,0.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Kingston College,Concepción,Bocatoma,Hualpén,6.4,2019 2021,14.6,13.7,17.4,17.0,0.9,0.4
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Hualpén Price,Hualpén,Bocatoma,Hualpén,1.3,2019 2021,12.5,13.7,17.3,17.0,1.2,0.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Cerro Merquín,Coronel,Coronel Norte,Coronel,1.3,2020 2021,18.0,29.9,18.7,18.3,11.9,0.4
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Cerro Merquín,Coronel,Escuadrón 2,Coronel,9.7,2021,18.1,14.9,22.1,20.6,3.2,1.5
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Cerro Merquín,Coronel,Escuadrón 1,Coronel,7.5,2021,18.1,19.1,22.1,20.9,1.0,1.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Cerro Merquín,Coronel,Lota urbana,Coronel,5.9,2021,18.1,25.8,22.1,20.2,7.7,1.9
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Cerro Merquín,Coronel,Lota rural,Coronel,8.8,2021,18.1,15.1,22.1,18.5,3.0,3.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Los Ángeles Oriente,Los Ángeles,21 de Mayo,Los Ángeles,3.4,2019 2020 2021,14.1,27.9,19.7,20.6,13.8,0.8
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Ñielol,Temuco,Las Encinas Temuco,Temuco,4.2,2019 2020 2021,17.6,24.6,21.8,21.8,7.0,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Ñielol,Temuco,Padre Las Casas II,Padre Las Casas,4.5,2019 2020 2021,17.6,37.1,21.8,21.9,19.5,0.0
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Las Encinas Temuco,Temuco,Padre Las Casas II,Padre Las Casas,2.5,2019 2020 2021,24.6,37.1,21.8,21.9,12.5,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Valdivia 2,Valdivia,Valdivia,Valdivia,2.4,2019 2020 2021,8.1,28.5,19.5,19.4,20.3,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Alerce,Puerto Montt,Puerto Varas,Puerto Varas,9.7,2021,25.2,31.9,18.6,21.8,6.7,3.2
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Coronel Norte,Coronel,Escuadrón 2,Coronel,8.4,2021,24.1,14.9,21.5,20.6,9.2,0.9
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Coronel Norte,Coronel,Escuadrón 1,Coronel,6.2,2021,24.1,19.1,21.5,20.9,5.0,0.6
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Coronel Norte,Coronel,Lota urbana,Coronel,7.2,2021,24.1,25.8,21.5,20.2,1.7,1.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Club de Empleados,Nacimiento,Lautaro,Nacimiento,2.0,2020 2021,27.6,44.1,18.9,18.9,16.5,0.1
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Escuadrón 2,Coronel,Escuadrón 1,Coronel,2.2,2021,14.9,19.1,20.6,20.9,4.2,0.3
+principal,Talca a Puerto Montt,SatPM V6.GL.03,Lota urbana,Coronel,Lota rural,Coronel,3.0,2021,25.8,15.1,20.2,18.5,10.7,1.7
+principal,resto,LGHAP v2,Bomberos,Tocopilla,Tres Marías,Tocopilla,5.7,2020 2021,13.9,9.4,15.5,16.0,4.5,0.5
+principal,resto,LGHAP v2,Bomberos,Tocopilla,Super Site,Tocopilla,3.2,2021,13.6,16.8,16.0,15.0,3.2,1.0
+principal,resto,LGHAP v2,Colegio Pedro Vergara Keller,Calama,Club Deportivo 23 de Marzo,Calama,2.1,2019 2020 2021,9.2,7.1,10.7,11.3,2.1,0.7
+principal,resto,LGHAP v2,Colegio Pedro Vergara Keller,Calama,Centro,Calama,2.2,2019 2020 2021,9.2,4.8,10.7,10.3,4.3,0.3
+principal,resto,LGHAP v2,Colegio Pedro Vergara Keller,Calama,Hospital del Cobre,Calama,2.7,2020 2021,9.7,11.6,12.0,12.0,1.9,0.0
+principal,resto,LGHAP v2,Club Deportivo 23 de Marzo,Calama,Centro,Calama,1.0,2019 2020 2021,7.1,4.8,11.3,10.3,2.3,1.0
+principal,resto,LGHAP v2,Club Deportivo 23 de Marzo,Calama,Hospital del Cobre,Calama,2.9,2020 2021,7.1,11.6,12.5,12.0,4.5,0.5
+principal,resto,LGHAP v2,Centro,Calama,Hospital del Cobre,Calama,2.0,2020 2021,4.6,11.6,11.5,12.0,7.0,0.5
+principal,resto,LGHAP v2,EME F,Huasco,21 de Mayo,Huasco,0.6,2019 2020 2021,14.5,10.4,14.0,14.0,4.2,0.0
+principal,resto,LGHAP v2,EME F,Huasco,Huasco 2,Huasco,0.4,2019 2020 2021,14.5,8.8,14.0,13.0,5.7,1.0
+principal,resto,LGHAP v2,EME F,Huasco,EME M,Huasco,0.5,2019 2020 2021,14.5,8.5,14.0,14.3,6.0,0.3
+principal,resto,LGHAP v2,21 de Mayo,Huasco,Huasco 2,Huasco,0.8,2019 2020 2021,10.4,8.8,14.0,13.0,1.5,1.0
+principal,resto,LGHAP v2,21 de Mayo,Huasco,EME M,Huasco,0.9,2019 2020 2021,10.4,8.5,14.0,14.3,1.8,0.3
+principal,resto,LGHAP v2,Huasco 2,Huasco,EME M,Huasco,0.1,2019 2020 2021,8.8,8.5,13.0,14.3,0.3,1.3
+principal,resto,LGHAP v2,La Serena,Coquimbo,Coquimbo,Coquimbo,9.5,2019 2020 2021,11.7,11.5,13.7,14.7,0.2,1.0
+principal,resto,LGHAP v2,Ventanas,Puchuncaví,La Greda,Puchuncaví,1.0,2019 2020 2021,15.2,15.4,15.0,15.0,0.1,0.0
+principal,resto,LGHAP v2,Ventanas,Puchuncaví,Los Maitenes,Puchuncaví,3.5,2019 2020 2021,15.2,12.0,15.0,15.3,3.3,0.3
+principal,resto,LGHAP v2,Ventanas,Puchuncaví,Quintero,Quintero,6.1,2019 2020 2021,15.2,16.2,15.0,14.0,1.0,1.0
+principal,resto,LGHAP v2,Ventanas,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,14.9,20.6,15.0,14.0,5.7,1.0
+principal,resto,LGHAP v2,Ventanas,Puchuncaví,Loncura,Quintero,6.1,2020 2021,14.9,15.2,15.0,16.0,0.3,1.0
+principal,resto,LGHAP v2,La Greda,Puchuncaví,Los Maitenes,Puchuncaví,2.6,2019 2020 2021,15.4,12.0,15.0,15.3,3.4,0.3
+principal,resto,LGHAP v2,La Greda,Puchuncaví,Quintero,Quintero,6.3,2019 2020 2021,15.4,16.2,15.0,14.0,0.8,1.0
+principal,resto,LGHAP v2,La Greda,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,15.4,20.6,15.0,14.0,5.2,1.0
+principal,resto,LGHAP v2,La Greda,Puchuncaví,Loncura,Quintero,5.6,2020 2021,15.4,15.2,15.0,16.0,0.2,1.0
+principal,resto,LGHAP v2,Los Maitenes,Puchuncaví,Quintero,Quintero,7.6,2019 2020 2021,12.0,16.2,15.3,14.0,4.2,1.3
+principal,resto,LGHAP v2,Los Maitenes,Puchuncaví,Centro Quintero,Quintero,7.7,2020 2021,11.6,20.6,15.5,14.0,9.0,1.5
+principal,resto,LGHAP v2,Los Maitenes,Puchuncaví,Loncura,Quintero,5.2,2020 2021,11.6,15.2,15.5,16.0,3.7,0.5
+principal,resto,LGHAP v2,Quintero,Quintero,Centro Quintero,Quintero,1.7,2020 2021,16.1,20.6,14.0,14.0,4.5,0.0
+principal,resto,LGHAP v2,Quintero,Quintero,Loncura,Quintero,4.4,2020 2021,16.1,15.2,14.0,16.0,0.9,2.0
+principal,resto,LGHAP v2,Concón,Concón,Concón 2,Concón,0.3,2019 2020 2021,12.2,13.9,13.3,13.3,1.7,0.0
+principal,resto,LGHAP v2,Viña del Mar,Viña del Mar,Valparaíso,Valparaíso,6.8,2019 2020 2021,13.6,13.7,13.7,13.7,0.1,0.0
+principal,resto,LGHAP v2,Quilicura,Quilicura,Cerro Navia,Cerro Navia,9.3,2019 2020 2021,24.1,28.9,24.7,33.7,4.8,9.0
+principal,resto,LGHAP v2,Independencia,Independencia,Cerro Navia,Cerro Navia,7.6,2019 2020,24.1,28.9,23.0,33.0,4.8,10.0
+principal,resto,LGHAP v2,Independencia,Independencia,Pudahuel,Pudahuel,9.3,2019 2020,24.1,25.7,23.0,25.0,1.6,2.0
+principal,resto,LGHAP v2,Independencia,Independencia,Parque O'Higgins,Santiago,4.7,2019 2020,24.1,23.4,23.0,20.5,0.8,2.5
+principal,resto,LGHAP v2,Independencia,Independencia,Cerrillos,Cerrillos,9.5,2019 2020,24.1,24.2,23.0,20.0,0.1,3.0
+principal,resto,LGHAP v2,Cerro Navia,Cerro Navia,Pudahuel,Pudahuel,1.8,2019 2020 2021,28.9,26.0,33.7,25.7,2.8,8.0
+principal,resto,LGHAP v2,Cerro Navia,Cerro Navia,Parque O'Higgins,Santiago,7.5,2019 2020 2021,28.9,23.3,33.7,21.0,5.6,12.7
+principal,resto,LGHAP v2,Cerro Navia,Cerro Navia,Cerrillos,Cerrillos,7.4,2019 2020,28.9,24.2,33.0,20.0,4.6,13.0
+principal,resto,LGHAP v2,Pudahuel,Pudahuel,Parque O'Higgins,Santiago,8.8,2019 2020 2021,26.0,23.3,25.7,21.0,2.8,4.7
+principal,resto,LGHAP v2,Pudahuel,Pudahuel,Cerrillos,Cerrillos,7.7,2019 2020,25.7,24.2,25.0,20.0,1.4,5.0
+principal,resto,LGHAP v2,Parque O'Higgins,Santiago,Cerrillos,Cerrillos,5.4,2019 2020,23.4,24.2,20.5,20.0,0.9,0.5
+principal,resto,LGHAP v2,Parque O'Higgins,Santiago,La Florida,La Florida,8.9,2019 2020 2021,23.3,23.3,21.0,23.3,0.1,2.3
+principal,resto,LGHAP v2,Parque O'Higgins,Santiago,El Bosque,El Bosque,9.6,2019 2020 2021,23.3,28.3,21.0,22.3,5.1,1.3
+principal,resto,LGHAP v2,Cerrillos,Cerrillos,El Bosque,El Bosque,6.5,2019 2020,24.2,27.4,20.0,22.0,3.2,2.0
+principal,resto,LGHAP v2,La Florida,La Florida,El Bosque,El Bosque,9.0,2019 2020 2021,23.3,28.3,23.3,22.3,5.0,1.0
+principal,resto,LGHAP v2,La Florida,La Florida,Puente Alto,Puente Alto,8.3,2019 2020 2021,23.3,21.8,23.3,23.0,1.5,0.3
+principal,resto,LGHAP v2,El Bosque,El Bosque,Puente Alto,Puente Alto,8.9,2019 2020 2021,28.3,21.8,22.3,23.0,6.5,0.7
+principal,resto,LGHAP v2,Rancagua II,Rancagua,Rancagua I,Rancagua,3.0,2019 2020 2021,25.6,24.5,24.7,23.7,1.1,1.0
+principal,resto,LGHAP v2,Coyhaique II,Coyhaique,Coyhaique,Coyhaique,0.9,2019 2020 2021,39.1,37.1,37.0,37.0,2.1,0.0
+principal,resto,LGHAP v2,Tres Marías,Tocopilla,Super Site,Tocopilla,2.8,2021,8.1,16.8,16.0,15.0,8.7,1.0
+principal,resto,LGHAP v2,Centro Quintero,Quintero,Loncura,Quintero,3.4,2020 2021,20.6,15.2,14.0,16.0,5.4,2.0
+principal,resto,LGHAP v2,Cuerpo de Bomberos,Quillota,San Pedro,Quillota,6.3,2020 2021,18.8,16.3,14.0,14.5,2.5,0.5
+principal,resto,SatPM V5.GL.07.02,Bomberos,Tocopilla,Tres Marías,Tocopilla,5.7,2020 2021,13.9,9.4,16.1,15.6,4.5,0.6
+principal,resto,SatPM V5.GL.07.02,Bomberos,Tocopilla,Super Site,Tocopilla,3.2,2021,13.6,16.8,17.7,16.8,3.2,0.9
+principal,resto,SatPM V5.GL.07.02,Colegio Pedro Vergara Keller,Calama,Club Deportivo 23 de Marzo,Calama,2.1,2019 2020 2021,9.2,7.1,9.4,10.1,2.1,0.7
+principal,resto,SatPM V5.GL.07.02,Colegio Pedro Vergara Keller,Calama,Centro,Calama,2.2,2019 2020 2021,9.2,4.8,9.4,10.3,4.3,0.9
+principal,resto,SatPM V5.GL.07.02,Colegio Pedro Vergara Keller,Calama,Hospital del Cobre,Calama,2.7,2020 2021,9.7,11.6,9.6,10.7,1.9,1.1
+principal,resto,SatPM V5.GL.07.02,Club Deportivo 23 de Marzo,Calama,Centro,Calama,1.0,2019 2020 2021,7.1,4.8,10.1,10.3,2.3,0.2
+principal,resto,SatPM V5.GL.07.02,Club Deportivo 23 de Marzo,Calama,Hospital del Cobre,Calama,2.9,2020 2021,7.1,11.6,10.3,10.7,4.5,0.3
+principal,resto,SatPM V5.GL.07.02,Centro,Calama,Hospital del Cobre,Calama,2.0,2020 2021,4.6,11.6,10.6,10.7,7.0,0.1
+principal,resto,SatPM V5.GL.07.02,EME F,Huasco,21 de Mayo,Huasco,0.6,2019 2020 2021,14.5,10.4,10.7,10.7,4.2,0.0
+principal,resto,SatPM V5.GL.07.02,EME F,Huasco,Huasco 2,Huasco,0.4,2019 2020 2021,14.5,8.8,10.7,10.8,5.7,0.1
+principal,resto,SatPM V5.GL.07.02,EME F,Huasco,EME M,Huasco,0.5,2019 2020 2021,14.5,8.5,10.7,10.6,6.0,0.1
+principal,resto,SatPM V5.GL.07.02,21 de Mayo,Huasco,Huasco 2,Huasco,0.8,2019 2020 2021,10.4,8.8,10.7,10.8,1.5,0.1
+principal,resto,SatPM V5.GL.07.02,21 de Mayo,Huasco,EME M,Huasco,0.9,2019 2020 2021,10.4,8.5,10.7,10.6,1.8,0.1
+principal,resto,SatPM V5.GL.07.02,Huasco 2,Huasco,EME M,Huasco,0.1,2019 2020 2021,8.8,8.5,10.8,10.6,0.3,0.2
+principal,resto,SatPM V5.GL.07.02,La Serena,Coquimbo,Coquimbo,Coquimbo,9.5,2019 2020 2021,11.7,11.5,13.8,12.7,0.2,1.1
+principal,resto,SatPM V5.GL.07.02,Ventanas,Puchuncaví,La Greda,Puchuncaví,1.0,2019 2020 2021,15.2,15.4,13.6,13.4,0.1,0.2
+principal,resto,SatPM V5.GL.07.02,Ventanas,Puchuncaví,Los Maitenes,Puchuncaví,3.5,2019 2020 2021,15.2,12.0,13.6,12.7,3.3,1.0
+principal,resto,SatPM V5.GL.07.02,Ventanas,Puchuncaví,Quintero,Quintero,6.1,2019 2020 2021,15.2,16.2,13.6,14.2,1.0,0.6
+principal,resto,SatPM V5.GL.07.02,Ventanas,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,14.9,20.6,13.7,14.4,5.7,0.7
+principal,resto,SatPM V5.GL.07.02,Ventanas,Puchuncaví,Loncura,Quintero,6.1,2020 2021,14.9,15.2,13.7,13.2,0.3,0.4
+principal,resto,SatPM V5.GL.07.02,La Greda,Puchuncaví,Los Maitenes,Puchuncaví,2.6,2019 2020 2021,15.4,12.0,13.4,12.7,3.4,0.7
+principal,resto,SatPM V5.GL.07.02,La Greda,Puchuncaví,Quintero,Quintero,6.3,2019 2020 2021,15.4,16.2,13.4,14.2,0.8,0.8
+principal,resto,SatPM V5.GL.07.02,La Greda,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,15.4,20.6,13.4,14.4,5.2,1.0
+principal,resto,SatPM V5.GL.07.02,La Greda,Puchuncaví,Loncura,Quintero,5.6,2020 2021,15.4,15.2,13.4,13.2,0.2,0.2
+principal,resto,SatPM V5.GL.07.02,Los Maitenes,Puchuncaví,Quintero,Quintero,7.6,2019 2020 2021,12.0,16.2,12.7,14.2,4.2,1.5
+principal,resto,SatPM V5.GL.07.02,Los Maitenes,Puchuncaví,Centro Quintero,Quintero,7.7,2020 2021,11.6,20.6,12.7,14.4,9.0,1.7
+principal,resto,SatPM V5.GL.07.02,Los Maitenes,Puchuncaví,Loncura,Quintero,5.2,2020 2021,11.6,15.2,12.7,13.2,3.7,0.6
+principal,resto,SatPM V5.GL.07.02,Quintero,Quintero,Centro Quintero,Quintero,1.7,2020 2021,16.1,20.6,14.1,14.4,4.5,0.3
+principal,resto,SatPM V5.GL.07.02,Quintero,Quintero,Loncura,Quintero,4.4,2020 2021,16.1,15.2,14.1,13.2,0.9,0.8
+principal,resto,SatPM V5.GL.07.02,Concón,Concón,Concón 2,Concón,0.3,2019 2020 2021,12.2,13.9,13.9,13.9,1.7,0.0
+principal,resto,SatPM V5.GL.07.02,Viña del Mar,Viña del Mar,Valparaíso,Valparaíso,6.8,2019 2020 2021,13.6,13.7,12.2,13.6,0.1,1.5
+principal,resto,SatPM V5.GL.07.02,Quilicura,Quilicura,Cerro Navia,Cerro Navia,9.3,2019 2020 2021,24.1,28.9,25.5,26.1,4.8,0.6
+principal,resto,SatPM V5.GL.07.02,Independencia,Independencia,Cerro Navia,Cerro Navia,7.6,2019 2020,24.1,28.9,25.3,25.6,4.8,0.2
+principal,resto,SatPM V5.GL.07.02,Independencia,Independencia,Pudahuel,Pudahuel,9.3,2019 2020,24.1,25.7,25.3,25.0,1.6,0.3
+principal,resto,SatPM V5.GL.07.02,Independencia,Independencia,Parque O'Higgins,Santiago,4.7,2019 2020,24.1,23.4,25.3,25.6,0.8,0.3
+principal,resto,SatPM V5.GL.07.02,Independencia,Independencia,Cerrillos,Cerrillos,9.5,2019 2020,24.1,24.2,25.3,25.7,0.1,0.4
+principal,resto,SatPM V5.GL.07.02,Cerro Navia,Cerro Navia,Pudahuel,Pudahuel,1.8,2019 2020 2021,28.9,26.0,26.1,25.6,2.8,0.5
+principal,resto,SatPM V5.GL.07.02,Cerro Navia,Cerro Navia,Parque O'Higgins,Santiago,7.5,2019 2020 2021,28.9,23.3,26.1,25.9,5.6,0.2
+principal,resto,SatPM V5.GL.07.02,Cerro Navia,Cerro Navia,Cerrillos,Cerrillos,7.4,2019 2020,28.9,24.2,25.6,25.7,4.6,0.1
+principal,resto,SatPM V5.GL.07.02,Pudahuel,Pudahuel,Parque O'Higgins,Santiago,8.8,2019 2020 2021,26.0,23.3,25.6,25.9,2.8,0.3
+principal,resto,SatPM V5.GL.07.02,Pudahuel,Pudahuel,Cerrillos,Cerrillos,7.7,2019 2020,25.7,24.2,25.0,25.7,1.4,0.7
+principal,resto,SatPM V5.GL.07.02,Parque O'Higgins,Santiago,Cerrillos,Cerrillos,5.4,2019 2020,23.4,24.2,25.6,25.7,0.9,0.1
+principal,resto,SatPM V5.GL.07.02,Parque O'Higgins,Santiago,La Florida,La Florida,8.9,2019 2020 2021,23.3,23.3,25.9,25.0,0.1,0.9
+principal,resto,SatPM V5.GL.07.02,Parque O'Higgins,Santiago,El Bosque,El Bosque,9.6,2019 2020 2021,23.3,28.3,25.9,25.6,5.1,0.3
+principal,resto,SatPM V5.GL.07.02,Cerrillos,Cerrillos,El Bosque,El Bosque,6.5,2019 2020,24.2,27.4,25.7,24.9,3.2,0.8
+principal,resto,SatPM V5.GL.07.02,La Florida,La Florida,El Bosque,El Bosque,9.0,2019 2020 2021,23.3,28.3,25.0,25.6,5.0,0.6
+principal,resto,SatPM V5.GL.07.02,La Florida,La Florida,Puente Alto,Puente Alto,8.3,2019 2020 2021,23.3,21.8,25.0,22.9,1.5,2.1
+principal,resto,SatPM V5.GL.07.02,El Bosque,El Bosque,Puente Alto,Puente Alto,8.9,2019 2020 2021,28.3,21.8,25.6,22.9,6.5,2.7
+principal,resto,SatPM V5.GL.07.02,Rancagua II,Rancagua,Rancagua I,Rancagua,3.0,2019 2020 2021,25.6,24.5,20.6,21.0,1.1,0.3
+principal,resto,SatPM V5.GL.07.02,Coyhaique II,Coyhaique,Coyhaique,Coyhaique,0.9,2019 2020 2021,39.1,37.1,27.7,27.8,2.1,0.1
+principal,resto,SatPM V5.GL.07.02,Tres Marías,Tocopilla,Super Site,Tocopilla,2.8,2021,8.1,16.8,17.1,16.8,8.7,0.3
+principal,resto,SatPM V5.GL.07.02,Centro Quintero,Quintero,Loncura,Quintero,3.4,2020 2021,20.6,15.2,14.4,13.2,5.4,1.1
+principal,resto,SatPM V5.GL.07.02,Cuerpo de Bomberos,Quillota,San Pedro,Quillota,6.3,2020 2021,18.8,16.3,16.4,15.6,2.5,0.8
+principal,resto,SatPM V6.GL.03,Bomberos,Tocopilla,Tres Marías,Tocopilla,5.7,2020 2021,13.9,9.4,16.2,15.9,4.5,0.3
+principal,resto,SatPM V6.GL.03,Bomberos,Tocopilla,Super Site,Tocopilla,3.2,2021,13.6,16.8,18.2,17.2,3.2,1.0
+principal,resto,SatPM V6.GL.03,Colegio Pedro Vergara Keller,Calama,Club Deportivo 23 de Marzo,Calama,2.1,2019 2020 2021,9.2,7.1,8.9,9.7,2.1,0.8
+principal,resto,SatPM V6.GL.03,Colegio Pedro Vergara Keller,Calama,Centro,Calama,2.2,2019 2020 2021,9.2,4.8,8.9,9.7,4.3,0.8
+principal,resto,SatPM V6.GL.03,Colegio Pedro Vergara Keller,Calama,Hospital del Cobre,Calama,2.7,2020 2021,9.7,11.6,9.8,10.6,1.9,0.8
+principal,resto,SatPM V6.GL.03,Club Deportivo 23 de Marzo,Calama,Centro,Calama,1.0,2019 2020 2021,7.1,4.8,9.7,9.7,2.3,0.0
+principal,resto,SatPM V6.GL.03,Club Deportivo 23 de Marzo,Calama,Hospital del Cobre,Calama,2.9,2020 2021,7.1,11.6,10.4,10.6,4.5,0.2
+principal,resto,SatPM V6.GL.03,Centro,Calama,Hospital del Cobre,Calama,2.0,2020 2021,4.6,11.6,10.3,10.6,7.0,0.2
+principal,resto,SatPM V6.GL.03,EME F,Huasco,21 de Mayo,Huasco,0.6,2019 2020 2021,14.5,10.4,12.8,12.8,4.2,0.0
+principal,resto,SatPM V6.GL.03,EME F,Huasco,Huasco 2,Huasco,0.4,2019 2020 2021,14.5,8.8,12.8,12.9,5.7,0.0
+principal,resto,SatPM V6.GL.03,EME F,Huasco,EME M,Huasco,0.5,2019 2020 2021,14.5,8.5,12.8,12.6,6.0,0.2
+principal,resto,SatPM V6.GL.03,21 de Mayo,Huasco,Huasco 2,Huasco,0.8,2019 2020 2021,10.4,8.8,12.8,12.9,1.5,0.0
+principal,resto,SatPM V6.GL.03,21 de Mayo,Huasco,EME M,Huasco,0.9,2019 2020 2021,10.4,8.5,12.8,12.6,1.8,0.2
+principal,resto,SatPM V6.GL.03,Huasco 2,Huasco,EME M,Huasco,0.1,2019 2020 2021,8.8,8.5,12.9,12.6,0.3,0.3
+principal,resto,SatPM V6.GL.03,La Serena,Coquimbo,Coquimbo,Coquimbo,9.5,2019 2020 2021,11.7,11.5,12.6,13.0,0.2,0.5
+principal,resto,SatPM V6.GL.03,Ventanas,Puchuncaví,La Greda,Puchuncaví,1.0,2019 2020 2021,15.2,15.4,15.7,15.0,0.1,0.7
+principal,resto,SatPM V6.GL.03,Ventanas,Puchuncaví,Los Maitenes,Puchuncaví,3.5,2019 2020 2021,15.2,12.0,15.7,13.8,3.3,1.9
+principal,resto,SatPM V6.GL.03,Ventanas,Puchuncaví,Quintero,Quintero,6.1,2019 2020 2021,15.2,16.2,15.7,17.6,1.0,1.9
+principal,resto,SatPM V6.GL.03,Ventanas,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,14.9,20.6,15.9,17.4,5.7,1.5
+principal,resto,SatPM V6.GL.03,Ventanas,Puchuncaví,Loncura,Quintero,6.1,2020 2021,14.9,15.2,15.9,14.9,0.3,1.0
+principal,resto,SatPM V6.GL.03,La Greda,Puchuncaví,Los Maitenes,Puchuncaví,2.6,2019 2020 2021,15.4,12.0,15.0,13.8,3.4,1.2
+principal,resto,SatPM V6.GL.03,La Greda,Puchuncaví,Quintero,Quintero,6.3,2019 2020 2021,15.4,16.2,15.0,17.6,0.8,2.6
+principal,resto,SatPM V6.GL.03,La Greda,Puchuncaví,Centro Quintero,Quintero,7.0,2020 2021,15.4,20.6,15.4,17.4,5.2,2.0
+principal,resto,SatPM V6.GL.03,La Greda,Puchuncaví,Loncura,Quintero,5.6,2020 2021,15.4,15.2,15.4,14.9,0.2,0.5
+principal,resto,SatPM V6.GL.03,Los Maitenes,Puchuncaví,Quintero,Quintero,7.6,2019 2020 2021,12.0,16.2,13.8,17.6,4.2,3.8
+principal,resto,SatPM V6.GL.03,Los Maitenes,Puchuncaví,Centro Quintero,Quintero,7.7,2020 2021,11.6,20.6,14.1,17.4,9.0,3.2
+principal,resto,SatPM V6.GL.03,Los Maitenes,Puchuncaví,Loncura,Quintero,5.2,2020 2021,11.6,15.2,14.1,14.9,3.7,0.7
+principal,resto,SatPM V6.GL.03,Quintero,Quintero,Centro Quintero,Quintero,1.7,2020 2021,16.1,20.6,17.1,17.4,4.5,0.3
+principal,resto,SatPM V6.GL.03,Quintero,Quintero,Loncura,Quintero,4.4,2020 2021,16.1,15.2,17.1,14.9,0.9,2.2
+principal,resto,SatPM V6.GL.03,Concón,Concón,Concón 2,Concón,0.3,2019 2020 2021,12.2,13.9,16.7,16.7,1.7,0.0
+principal,resto,SatPM V6.GL.03,Viña del Mar,Viña del Mar,Valparaíso,Valparaíso,6.8,2019 2020 2021,13.6,13.7,15.7,16.3,0.1,0.6
+principal,resto,SatPM V6.GL.03,Quilicura,Quilicura,Cerro Navia,Cerro Navia,9.3,2019 2020 2021,24.1,28.9,24.6,24.1,4.8,0.5
+principal,resto,SatPM V6.GL.03,Independencia,Independencia,Cerro Navia,Cerro Navia,7.6,2019 2020,24.1,28.9,23.6,23.3,4.8,0.3
+principal,resto,SatPM V6.GL.03,Independencia,Independencia,Pudahuel,Pudahuel,9.3,2019 2020,24.1,25.7,23.6,23.3,1.6,0.3
+principal,resto,SatPM V6.GL.03,Independencia,Independencia,Parque O'Higgins,Santiago,4.7,2019 2020,24.1,23.4,23.6,23.3,0.8,0.3
+principal,resto,SatPM V6.GL.03,Independencia,Independencia,Cerrillos,Cerrillos,9.5,2019 2020,24.1,24.2,23.6,23.5,0.1,0.1
+principal,resto,SatPM V6.GL.03,Cerro Navia,Cerro Navia,Pudahuel,Pudahuel,1.8,2019 2020 2021,28.9,26.0,24.1,24.2,2.8,0.1
+principal,resto,SatPM V6.GL.03,Cerro Navia,Cerro Navia,Parque O'Higgins,Santiago,7.5,2019 2020 2021,28.9,23.3,24.1,24.3,5.6,0.2
+principal,resto,SatPM V6.GL.03,Cerro Navia,Cerro Navia,Cerrillos,Cerrillos,7.4,2019 2020,28.9,24.2,23.3,23.5,4.6,0.2
+principal,resto,SatPM V6.GL.03,Pudahuel,Pudahuel,Parque O'Higgins,Santiago,8.8,2019 2020 2021,26.0,23.3,24.2,24.3,2.8,0.1
+principal,resto,SatPM V6.GL.03,Pudahuel,Pudahuel,Cerrillos,Cerrillos,7.7,2019 2020,25.7,24.2,23.3,23.5,1.4,0.2
+principal,resto,SatPM V6.GL.03,Parque O'Higgins,Santiago,Cerrillos,Cerrillos,5.4,2019 2020,23.4,24.2,23.3,23.5,0.9,0.2
+principal,resto,SatPM V6.GL.03,Parque O'Higgins,Santiago,La Florida,La Florida,8.9,2019 2020 2021,23.3,23.3,24.3,24.2,0.1,0.1
+principal,resto,SatPM V6.GL.03,Parque O'Higgins,Santiago,El Bosque,El Bosque,9.6,2019 2020 2021,23.3,28.3,24.3,24.4,5.1,0.1
+principal,resto,SatPM V6.GL.03,Cerrillos,Cerrillos,El Bosque,El Bosque,6.5,2019 2020,24.2,27.4,23.5,23.5,3.2,0.0
+principal,resto,SatPM V6.GL.03,La Florida,La Florida,El Bosque,El Bosque,9.0,2019 2020 2021,23.3,28.3,24.2,24.4,5.0,0.2
+principal,resto,SatPM V6.GL.03,La Florida,La Florida,Puente Alto,Puente Alto,8.3,2019 2020 2021,23.3,21.8,24.2,24.1,1.5,0.1
+principal,resto,SatPM V6.GL.03,El Bosque,El Bosque,Puente Alto,Puente Alto,8.9,2019 2020 2021,28.3,21.8,24.4,24.1,6.5,0.3
+principal,resto,SatPM V6.GL.03,Rancagua II,Rancagua,Rancagua I,Rancagua,3.0,2019 2020 2021,25.6,24.5,26.2,25.2,1.1,1.0
+principal,resto,SatPM V6.GL.03,Coyhaique II,Coyhaique,Coyhaique,Coyhaique,0.9,2019 2020 2021,39.1,37.1,34.9,34.7,2.1,0.1
+principal,resto,SatPM V6.GL.03,Tres Marías,Tocopilla,Super Site,Tocopilla,2.8,2021,8.1,16.8,17.6,17.2,8.7,0.4
+principal,resto,SatPM V6.GL.03,Centro Quintero,Quintero,Loncura,Quintero,3.4,2020 2021,20.6,15.2,17.4,14.9,5.4,2.5
+principal,resto,SatPM V6.GL.03,Cuerpo de Bomberos,Quillota,San Pedro,Quillota,6.3,2020 2021,18.8,16.3,16.2,15.4,2.5,0.8

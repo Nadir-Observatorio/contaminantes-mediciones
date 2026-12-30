@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Viento y sol en Chile</title>
+<meta name="description" content="Dónde están los parques eólicos y las centrales solares de Chile, quién vive cerca y sobre qué suelo están.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/viento-y-sol/">
+<meta property="og:title" content="Viento y sol en Chile">
+<meta property="og:description" content="Dónde están, quién vive cerca y sobre qué suelo.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Viento y sol</span></div>
+  <nav class="modos" aria-label="Vista"></nav>
+  <div class="vistas"><button data-vista="centrales">Centrales</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label>Región <select id="region"></select></label><label id="dis-l">Distancia <select id="dis"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de las centrales. Las cifras están en la vista Centrales."></div>
+    <canvas id="lienzo" role="img" aria-label="Gráfico de norte a sur. Las cifras están en la vista Centrales."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista"><button id="andar"></button><input type="range" id="anio" step="1" aria-label="Año"><output id="anio-n" for="anio"></output></div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la central"></aside>
+</main>
+
+<dialog id="v-centrales" class="vista" aria-labelledby="t-centrales">
+  <div class="vcab"><h2 id="t-centrales">Central por central</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Parques eólicos</h3>
+    <p>De norte a sur. Los parques a menos de 3 kilómetros uno de otro se cuentan juntos. Las personas van del mínimo al máximo posible con los datos del censo.</p>
+    <div class="caja" style="max-width:none"><table id="tabla-e" class="toca"><thead><tr><th>Parques</th><th class="izq">Región</th><th>Aerogeneradores</th><th>MW</th><th>Personas a 500 m</th><th>A 1 km</th><th>A 2 km</th><th>Procesos</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-e" class="boton">Descargar parques eólicos</button>
+    <h3>Centrales solares</h3>
+    <p>De mayor a menor potencia.</p>
+    <div class="caja" style="max-width:none"><table id="tabla-s" class="toca"><thead><tr><th>Central</th><th class="izq">Región</th><th>Desde</th><th>MW</th><th>Hectáreas</th><th>Procesos</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-s" class="boton">Descargar centrales solares</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Por qué mirarlas</h3>
+    <p>El viento y el sol producen electricidad sin quemar combustible, y eso evita humo y gases. También ocupan suelo, hacen ruido y sombra cerca de casas y chocan con aves y murciélagos. Este visor muestra dónde están y a quién tienen al lado. No dice si una central está bien o mal ubicada.</p>
+    <h3>Las centrales</h3>
+    <p>La lista es la del Coordinador Eléctrico Nacional al <span data-c="corte"></span>, con <span data-c="solares"></span> centrales solares y <span data-c="eolicos"></span> parques eólicos. No incluye los paneles en techos de casas y empresas ni las centrales en construcción. La potencia es la máxima bruta que declara cada una. <span data-c="sinanio"></span> centrales solares no tienen fecha de inicio y quedan fuera del gráfico de crecimiento.</p>
+    <h3>Los vecinos del viento</h3>
+    <ul>
+      <li>La posición de cada aerogenerador viene de OpenStreetMap. Son <span data-c="turbinas"></span> en <span data-c="conjuntos"></span> conjuntos, separados entre sí por más de 3 kilómetros. Se dejaron fuera <span data-c="sueltas"></span> aerogeneradores sueltos o en pares, que no forman un parque. En los parques más nuevos pueden faltar algunos por dibujar.</li>
+      <li><span data-c="sinlista"></span> conjuntos no calzan con ninguna central en funcionamiento de la lista oficial. Se muestran con su nombre cuando se pudo saber.</li>
+      <li>La población es la del Censo 2024. En el campo viene por entidades que pueden medir muchos kilómetros, así que no se sabe en qué punto vive cada persona. Por eso se da un mínimo, un máximo y una estimación que reparte la población por superficie.</li>
+      <li>Las distancias de 500 metros y 2 kilómetros vienen de la guía chilena para evaluar el ruido de los parques eólicos. Cuenta que otros países separan las viviendas de los aerogeneradores entre esas dos distancias. En Chile no son un límite legal. Vivir dentro de ellas no significa que el ruido supere la norma, que depende de medirlo en cada casa.</li>
+    </ul>
+    <h3>El suelo bajo los paneles</h3>
+    <ul>
+      <li>La superficie viene de <span data-c="panos"></span> paños de más de una hectárea dibujados en OpenStreetMap. <span data-c="con"></span> centrales tienen paños a menos de 500 metros de su punto oficial y <span data-c="sin"></span> no, porque aún no están dibujadas o su punto está corrido. En <span data-c="malas"></span> el reporte trae una coordenada que cae fuera del país o lejos de su región. La superficie real es mayor.</li>
+      <li>La clase de suelo es la capacidad de uso de los estudios agrológicos de Ciren, que va de I a VIII. Las clases I a IV admiten cultivo y las primeras tres son las mejores. Se usaron los estudios de Coquimbo, Valparaíso, Metropolitana, O'Higgins y Maule.</li>
+      <li>Esos estudios se hicieron a escala regional y su detalle es menor que el de un predio. <span data-c="nc"></span> hectáreas caen en zonas que el propio estudio dejó sin clasificar, casi todas en la Región Metropolitana y O'Higgins.</li>
+      <li>La clase describe el suelo y no si se estaba cultivando antes.</li>
+    </ul>
+    <h3>Los procesos</h3>
+    <p>Son los de la Superintendencia del Medio Ambiente al <span data-c="corte"></span>, <span data-c="prv"></span> en parques eólicos y <span data-c="prs"></span> en centrales solares. Se unen a la central por cercanía. Un proceso reúne cargos y puede terminar en absolución. Que una central no tenga procesos tampoco prueba que no tenga efectos.</p>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>El ruido medido en cada casa y las aves encontradas muertas. Existen en informes sueltos y no en una base pública.</li>
+      <li>La sombra de las aspas, que depende de la altura y del diámetro de cada modelo.</li>
+      <li>Las líneas eléctricas, los caminos y las baterías que acompañan a las centrales.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Aerogeneradores y paneles © colaboradores de OpenStreetMap, con licencia ODbL. Censo 2024 del INE, CC BY-SA 4.0. Relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="formas.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

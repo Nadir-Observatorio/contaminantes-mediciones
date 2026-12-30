@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Los lagos de Chile</title>
+<meta name="description" content="Hasta dónde se ve en el agua de los lagos y lagunas de Chile, y cuánto fósforo tienen, con datos de la Dirección General de Aguas.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/lagos/">
+<meta property="og:title" content="Los lagos de Chile">
+<meta property="og:description" content="Hasta dónde se ve en el agua y cuánto fósforo tiene.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Los lagos de Chile</span></div>
+  <nav class="modos" aria-label="Medida"><button data-modo="0">Transparencia</button><button data-modo="1">Fósforo</button></nav>
+  <div class="vistas"><button data-vista="lagos">Lagos</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label>Zona <select id="zona"></select></label><label>Lago <select id="lago"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de los lagos medidos. Las cifras están en la vista Lagos."></div>
+    <canvas id="lienzo" role="img" aria-label="Una columna por lago, de norte a sur. Las cifras están en la vista Lagos."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha del lago"></aside>
+</main>
+
+<dialog id="v-lagos" class="vista" aria-labelledby="t-lagos">
+  <div class="vcab"><h2 id="t-lagos">Lago por lago</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>De norte a sur. Transparencia desde 2021 y fósforo total desde 2014. El signo &lt; indica que más de la mitad de las mediciones quedó bajo lo que el laboratorio podía medir. Con pocos días de muestreo la mediana puede cambiar mucho.</p>
+    <div class="caja" style="max-width:none"><table id="tabla-l" class="toca"><thead><tr><th rowspan="2">Lago</th><th rowspan="2" class="izq">Región</th><th colspan="3">Transparencia, metros</th><th colspan="3">Fósforo total, µg/L</th></tr><tr><th style="text-align:right">Mediana</th><th>Rango</th><th>Días</th><th>Mediana</th><th>Rango</th><th>Días</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-l" class="boton">Descargar tabla</button> <button id="csv-m" class="boton">Descargar mediciones</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Quién mide</h3>
+    <p>La Dirección General de Aguas visita los lagos en bote y publica cada resultado. Aquí se usan <span data-c="transparencia"></span> mediciones de transparencia en <span data-c="lagosT"></span> lagos y lagunas, desde 2021, y <span data-c="fosforo"></span> de fósforo total en <span data-c="lagosP"></span>, desde 2014.</p>
+    <h3>Transparencia</h3>
+    <p>Se baja un disco blanco, llamado disco Secchi, y se anota a qué profundidad deja de verse. Algas, barro y color natural del agua la reducen. En una laguna muy baja el disco puede llegar al fondo antes de perderse, y el registro no lo indica.</p>
+    <h3>Fósforo</h3>
+    <p>Llega con el arrastre de los suelos, los fertilizantes, las aguas servidas y las pisciculturas. También hay fósforo natural, sobre todo donde los suelos son volcánicos. Este visor no separa cuánto viene de cada origen.</p>
+    <h3>Los colores</h3>
+    <p>Los cortes son 10, 35 y 100 microgramos de fósforo por litro, y 1,5, 3, 6 y 12 metros de transparencia. Se eligieron para ordenar los colores. No son una norma y no clasifican los lagos, porque la mayoría se mide pocas veces al año y casi siempre entre primavera y verano.</p>
+    <h3>Cómo se prepararon los datos</h3>
+    <ul>
+      <li>El registro trae dos parámetros con el nombre "fósforo total". El código 6311 es el total y el 6310 el disuelto. Se comprobó con los valores que publicó la Superintendencia del Medio Ambiente para el lago Villarrica en 2019. Aquí se usa solo el total.</li>
+      <li>Hasta 2013 el fósforo se informaba en microgramos y desde 2014 en miligramos, aunque el rótulo no cambia. Se llevó todo a microgramos. Se descartaron <span data-c="descartes"></span> valores antiguos que venían en otra unidad o con un límite de laboratorio demasiado alto.</li>
+      <li>Cuando un día hay muestras a varias profundidades, se usa la mediana.</li>
+      <li>El <span data-c="bajos"></span> % de los días con fósforo desde 2014 quedó bajo lo que el laboratorio podía medir, que varía entre 3 y 8 microgramos. En los lagos del sur esto es lo habitual. Por eso no se dice si uno tiene menos que otro.</li>
+      <li>Las <span data-c="antes"></span> mediciones de fósforo de 1986 a 2013 solo aparecen en la ficha de cada lago. Los métodos cambiaron, y un salto entre las dos épocas no prueba un cambio del lago. En diciembre de 2008 varios lagos del sur aparecen con valores cerca de cien veces más altos que lo habitual en la misma visita. Parece un problema de medición y se muestran tal como vienen.</li>
+      <li>Tres lagunas del Biobío traen una coordenada que corresponde a otro lugar. Se usó la de otra estación de la misma laguna.</li>
+      <li>Se excluyeron los ríos, esteros y desagües que llevan el nombre de un lago.</li>
+    </ul>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>La clorofila, que mide las algas directamente. No viene en este registro.</li>
+      <li><span data-c="pocos"></span> lagos y lagunas se han medido en uno o dos días. Su dato es apenas una primera señal.</li>
+      <li>Los lagos de Magallanes, los salares y la mayoría de las lagunas altoandinas no tienen estas mediciones.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Lagos de la Biblioteca del Congreso Nacional, base de 2008, relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales y el borde de un lago puede haber cambiado.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

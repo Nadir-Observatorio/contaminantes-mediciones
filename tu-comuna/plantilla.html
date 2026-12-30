@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qué se ha medido en tu comuna</title>
+<meta name="description" content="Busca tu comuna y mira qué se ha medido ahí en doce mapas de contaminantes, qué no se ha medido y a quién acudir.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/tu-comuna/">
+<meta property="og:title" content="Qué se ha medido en tu comuna">
+<meta property="og:description" content="Aire, ruido, relaves, pozos, ríos, lagos y mar, comuna por comuna.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cabeza"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a></header>
+<main>
+<section class="busca" id="busca">
+  <h1>¿Qué se ha medido en tu comuna?</h1>
+  <div class="caja">
+    <label for="q">Escribe tu comuna</label>
+    <div class="campo"><input id="q" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" placeholder="Por ejemplo, Copiapó"><button id="aqui" type="button" hidden>Usar mi ubicación</button></div>
+    <ul id="lista" role="listbox" hidden></ul>
+    <p id="aviso" role="status"></p>
+  </div>
+</section>
+<div id="sale" hidden>
+  <section class="silueta"><div class="cual"><h2 id="nombre" tabindex="-1"></h2><p id="resumen"></p><div class="llaves" id="llaves" role="group" aria-label="Qué puntos mostrar"></div><p class="rojo" id="rojo"><i></i><span></span></p></div><div class="dibujo"><canvas id="dibujo" role="img"></canvas><div id="globo" hidden></div></div></section>
+  <section class="hay"><h2>Lo que se ha medido o registrado</h2><div id="temas"></div></section>
+  <section class="nohay"><h2>Lo que no aparece medido aquí</h2><p>Ningún mapa tiene un punto de esto en la comuna. No quiere decir que no haya un problema. Quiere decir que no se sabe.</p><ul id="falta"></ul></section>
+  <section class="acudir"><h2>A quién acudir</h2><ul class="acciones" id="acciones"></ul></section>
+  <div id="junto"></div>
+  <section class="notas"><h2>Cómo se armó</h2>
+    <p>Cada mapa conserva su propia regla y su propia fuente. Aquí solo se ordenan por comuna y no se suman en una nota ni en un ranking.</p>
+    <ul>
+      <li>Un punto cuenta en la comuna donde está. En el mar y los lagos, en la más cercana.</li>
+      <li>La ubicación oficial de algunos puntos falla por cientos de metros. Cerca de un límite pueden quedar en la comuna vecina.</li>
+      <li><span id="fuera"></span> pozos quedaron fuera porque su comuna y su ubicación no calzan en el registro.</li>
+      <li>Las distancias van desde el límite de la comuna, en línea recta.</li>
+    </ul>
+    <p>Límites comunales de la división político administrativa, simplificados para el dibujo. Las fuentes de cada dato están en su mapa. Hecho por Camilo López Barra, geógrafo. Código con licencia MIT.</p>
+    <h3>Dónde está escrito</h3><ul class="docs" id="leyes"></ul>
+  </section>
+</div>
+</main>
+<script src="datos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

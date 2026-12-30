@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agua de Chile, metales y sales desde 1965</title>
+<meta name="description" content="Metales, sales y pH en ríos, pozos y lagos de Chile, por cuenca, subcuenca y año, con la base nacional de la Dirección General de Aguas.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/rios/">
+<meta property="og:title" content="Agua de Chile, metales y sales">
+<meta property="og:description" content="Dónde y desde cuándo el agua supera la norma de riego, de Arica a Tierra del Fuego.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Calidad del agua</span></div>
+  <nav class="modos" aria-label="Escala"><button data-modo="pais">Todo Chile</button><button data-modo="cuenca">Por cuenca</button></nav>
+  <div class="vistas"><button data-vista="datos">Datos</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="mandos2"><label class="especie">Agua <select id="agua"></select></label><label class="especie">Medida <select id="medida"></select></label><label class="especie" id="caja-cuenca">Cuenca <select id="cuenca"></select></label><label class="especie" id="caja-sub">Subcuenca <select id="sub"></select></label></div>
+  </div>
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de las estaciones de calidad de agua en ríos. Los valores están en la vista Datos."></div>
+    <canvas id="lienzo" role="img" aria-label="Mediciones por año, ordenadas de norte a sur o de cordillera a mar"></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+  <div class="pista" id="pista">
+    <button id="tocar" aria-label="Reproducir"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path id="icono" d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button>
+    <input id="mes" type="range" step="1" aria-label="Período de cinco años">
+    <output id="fecha" for="mes"></output>
+  </div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+  <aside class="panel" id="panel" aria-label="Cuencas"></aside>
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la estación"></aside>
+</main>
+
+<dialog id="v-datos" class="vista" aria-labelledby="t-datos">
+  <div class="vcab"><h2 id="t-datos">Datos</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="cuerpo-datos"></div>
+</dialog>
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>De dónde salen los datos</h3>
+    <p>De la base nacional de calidad de aguas de la Dirección General de Aguas, que se descarga completa desde <a href="https://mapas2.mop.gob.cl/">su mapa de estaciones</a>. Trae <span data-c="filas"></span> registros y la última muestra es del <span data-c="ultima"></span>. Este visor usa doce medidas, con <span data-c="mediciones"></span> mediciones en <span data-c="rios"></span> estaciones de ríos y canales, <span data-c="pozos"></span> pozos y vertientes y <span data-c="lagos"></span> estaciones de lagos y embalses. Las cuencas, subcuencas y subsubcuencas son las de la misma base. Quedaron fuera <span data-c="sin_tipo"></span> puntos cuyo nombre no permite saber qué son.</p>
+    <p>Los pozos con nombre de una persona o una empresa aparecen solo con su comuna. El código permite encontrarlos en la base.</p>
+    <h3>Cómo se limpió</h3>
+    <p>Se siguieron criterios del <a href="https://repositoriodirplan.mop.gob.cl/biblioteca/bitstreams/fc497ad3-1522-447d-95a4-2fbd4b68a2a4/download">Mapa Hidroquímico de Chile</a>, el estudio de la propia DGA de 2019. Se dejaron fuera <span data-c="marca_dudosa"></span> registros con marca dudosa, <span data-c="ceros"></span> valores en cero, <span data-c="ph_imposible"></span> valores de pH imposibles y <span data-c="duplicados"></span> duplicados. Los valores extremos no se borran, porque aquí se usan medianas y un dato aislado casi no las mueve. En los lagos se usa la muestra más cercana a la superficie.</p>
+    <h3>Cuando el laboratorio no alcanza a medir</h3>
+    <p>Si el laboratorio informa menos que su límite de detección, el valor cuenta como la mitad de ese límite. El problema aparece cuando el límite es más alto que la norma. Pasó por años con el boro y el molibdeno, y en algunos períodos con el mercurio. En esos meses solo se conocen los valores altos, y usarlos exageraría el resultado.</p>
+    <p>Por eso, si un período tiene muestras de meses en que sí se podía medir bajo la norma, el visor usa solo esas. En el boro ocurre desde fines de 2024. Si no las hay y la mediana cae bajo un límite demasiado alto, queda sin dato y el visor lo dice.</p>
+    <h3>Qué muestra cada cosa</h3>
+    <p>Los puntos del mapa son la mediana de los cinco años elegidos, con tres muestras o más. En los pozos basta una, porque la red los visita pocas veces. En la vista de todo Chile, cada cuadro es la estación con la mediana anual más alta de esa franja de latitud, así que una sola estación puede teñir una franja. En la vista por cuenca hay una fila por estación, ordenadas por altura.</p>
+    <p>El porcentaje por año usa solo estaciones comparables, es decir, las que tienen muestras en al menos ocho de cada diez años desde 2005. La red creció mucho y sin esa condición el porcentaje mediría la red y no el agua. Los años en que el laboratorio no alcanzaba a medir quedan sin porcentaje.</p>
+    <h3>Con qué se compara</h3>
+    <p>Con la norma chilena <a href="https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf">NCh 1333</a> para agua de riego. Es una referencia común para comparar ríos. No dice si el agua se puede beber y no significa que un río incumpla una obligación.</p>
+    <div class="caja"><table class="iz" id="normas"><thead><tr><th>Medida</th><th>Referencia de riego</th></tr></thead><tbody></tbody></table></div>
+    <h3>De dónde viene cada elemento</h3>
+    <p>El origen por cuenca y por medida sale del estudio "Diagnóstico y clasificación de los cursos y cuerpos de agua según objetivos de calidad", que la DGA encargó y terminó en 2004. Tiene un informe por cuenca que explica qué factores naturales y humanos influyen en cada elemento. Aquí se resume cada explicación en una de tres categorías, natural, mixta o sobre todo humana. Es la interpretación de ese estudio y tiene más de veinte años. No mide cuánto aporta cada fuente.</p>
+    <p>Informes usados. <span id="informes"></span>.</p>
+    <p>Otros estudios citados.</p>
+    <ul id="refs"></ul>
+    <h3>Límites</h3>
+    <p>La red mide pocas veces al año, así que un episodio corto puede no aparecer. La base dejó de traer manganeso en 2020. Cerca de la costa, las sales pueden venir del mar. En los lagos la base casi no trae metales, así que solo se muestran la conductividad y el pH. Lo que más los afecta son los nutrientes, que este visor no trata. La ubicación de las estaciones es la que trae la base, con un error de cientos de metros.</p>
+    <h3>Base cartográfica</h3>
+    <p>Relieve de GEBCO 2024 en la versión publicada en Zenodo (10.5281/zenodo.15741950, CC BY 4.0). Red hidrográfica de la Biblioteca del Congreso Nacional de Chile, límites regionales de Sernageomin y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

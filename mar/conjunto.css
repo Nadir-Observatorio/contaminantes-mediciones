@@ -1,0 +1,133 @@
+/* Lo que comparten los mapas de la serie */
+.marca a+a{font-weight:400;font-size:1rem;color:#D5DDE7;border-left:1px solid #3A4E69;padding-left:.7rem}
+#riesgo{margin-top:.45rem;padding-left:.7rem;border-left:4px solid #13233A;font-size:1rem;line-height:1.35;max-width:62rem;color:var(--tinta)}
+#riesgo b{font-weight:600;margin-right:.15rem}
+#riesgo button{background:none;border:0;padding:0;color:#086A88;text-decoration:underline;text-underline-offset:.2em;text-align:left}
+#riesgo button:hover{color:var(--tinta)}
+.con-ficha #riesgo{display:none}
+#v-riesgo .texto>*{max-width:72rem}
+.riesgo-n{font-size:1.25rem;color:var(--tinta2);margin-bottom:.9rem!important}
+.cadena{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin-bottom:1.4rem}
+.cadena section{border-top:5px solid #7FA9C0;padding-top:.7rem}
+.cadena section:nth-child(2){border-color:#C98A2B}.cadena section:nth-child(3){border-color:#8E1230}
+.cadena h3{margin:0 0 .35rem!important}
+.cadena p{margin:0}
+.otras{display:grid;grid-template-columns:minmax(8rem,14rem) 1fr;gap:.55rem 1.4rem;margin:0}
+.otras dt{font-weight:500}.otras dd{margin:0;max-width:44rem}
+@media(max-width:1180px){.marca span{display:none}}
+@media(min-width:861px) and (max-height:760px){#riesgo{font-size:.95rem}}
+@media(max-width:860px),(max-aspect-ratio:1/1){
+  .con-ficha #riesgo{display:block}
+  .cabeza{height:auto!important;min-height:var(--cab);flex-wrap:wrap;row-gap:0;padding-top:.25rem}
+  .marca{min-height:2.5rem;gap:.55rem}.marca a{font-size:1rem!important}.marca a+a{font-size:.95rem!important;padding-left:.55rem}
+  .modos{order:3;width:100%;margin:0;justify-content:flex-start;gap:1.05rem;overflow-x:auto;scrollbar-width:none}
+  .modos button{padding:.6rem .1rem!important;white-space:nowrap!important;min-height:2.5rem}
+  .vistas{margin-left:auto}.vistas button{min-height:2.5rem;padding:.4rem .3rem!important;font-size:.95rem}
+  .modos button{font-size:.95rem}
+  #riesgo button{padding:.35rem 0}
+  .cadena{grid-template-columns:1fr;gap:1.1rem}
+  .otras{grid-template-columns:1fr;gap:.1rem}.otras dd{margin-bottom:.7rem}
+}
+.vcab{gap:1rem}.vcab .cerrar{flex:none;white-space:nowrap}
+@media(max-width:860px),(max-aspect-ratio:1/1){#v-riesgo .vcab h2{font-size:1.35rem;line-height:1.15}#riesgo button{display:block}}
+/* Pantallas bajas, como la de un notebook. El enlace sobra porque Riesgo está en la barra, y la página puede bajar un poco antes que aplastar los gráficos */
+@media(min-width:861px) and (max-height:800px) and (min-aspect-ratio:1/1){#lectura{font-size:.97rem;line-height:1.36}#riesgo{font-size:.94rem;margin-top:.35rem}#riesgo button{display:none}#app{min-height:43rem}}
+
+/* ---------- Aspecto. Colores en conjunto.js, uno por mapa ---------- */
+.paisaje{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.cabeza{background:var(--c1)}
+.marca a+a,.marca span{border-color:rgba(255,255,255,.35)!important;color:#fff}
+.modos{align-items:center;gap:.3rem}
+.modos button{color:#fff;border:0;border-radius:2px;padding:.4rem .85rem .45rem}
+.modos button:hover{background:rgba(255,255,255,.16)}
+.modos button[aria-pressed=true]{background:var(--ac);color:#14131F;font-weight:600}
+.vistas button{font-weight:500;text-decoration-color:rgba(255,255,255,.6)}.vistas button:hover{text-decoration-color:var(--ac)}
+.cabeza :focus-visible,.portada :focus-visible,.vcab :focus-visible{outline-color:#fff}
+#app .portada{color:#fff;isolation:isolate}
+#frase{font-weight:600!important;font-size:clamp(1.8rem,1.1rem + 1.5vw,2.75rem)!important;line-height:1.04!important;letter-spacing:-.025em;max-width:24ch;text-wrap:balance;padding:0!important}
+#app #lectura{color:#fff;margin-top:.55rem;font-size:1.05rem;line-height:1.4;max-width:38rem}
+#lectura.corta{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#leer{background:none;border:0;padding:.15rem 0;color:var(--ac);font-weight:500;text-decoration:underline;text-underline-offset:.22em}
+#riesgo{color:#fff;border:0;padding:0;margin-top:.5rem;max-width:39rem;font-size:1.02rem}
+#riesgo b{background:var(--ac);color:#14131F;padding:.1rem .5rem .15rem;border-radius:2px;margin-right:.4rem}
+#riesgo button,#riesgo button:hover{color:var(--ac);font-weight:500}
+.portada .elegir,.portada .especie,.portada .mandos2{color:#fff}
+.portada .especie{position:static;margin-top:.7rem;font-size:1rem}.mandos2 .especie{margin-top:0;flex:0 1 auto}.mandos2{margin-top:.7rem}
+.portada .elegir{margin-top:.7rem}
+.portada select,.portada .boton{border-color:transparent;font-weight:500}
+.pista button{background:var(--c2)}.pista button:hover{background:var(--c1)}.pista input{accent-color:var(--c2)}
+.panel h2{font-weight:600;letter-spacing:-.02em}
+#ficha{border-top:6px solid var(--c2)}
+.nota{border-left-color:var(--c2)}
+/* Vistas */
+.vcab{position:relative;isolation:isolate;color:#fff;min-height:11rem;align-items:flex-end;padding:1.6rem clamp(1rem,4vw,3.5rem) 1.4rem}
+.vcab h2{font-weight:600;font-size:clamp(1.9rem,1.3rem + 2vw,3.2rem);line-height:1.04;letter-spacing:-.028em;max-width:20ch;text-wrap:balance}
+.vcab .cerrar{align-self:flex-start;background:var(--ac);color:#14131F;border:0;font-weight:600;padding:.6rem 1.1rem .65rem}.vcab .cerrar:hover{background:#fff}
+.texto{padding-inline:clamp(1rem,4vw,3.5rem);padding-top:1.6rem}
+.texto h3{font-weight:600;letter-spacing:-.01em}
+.texto a,.fuentes a{color:var(--c1);text-underline-offset:.2em}
+#v-riesgo .texto{padding:0 0 3rem}
+#v-riesgo .texto>*{max-width:none;margin-inline:clamp(1rem,4vw,3.5rem)}
+.vcab p{font-size:clamp(1.15rem,1rem + .5vw,1.4rem);line-height:1.35;max-width:36rem;margin:.6rem 0 0;font-weight:500}#v-riesgo .cadena{margin-top:1.8rem}
+.cadena{gap:0;margin-bottom:0}
+.cadena section{border:0;padding:1.5rem 1.6rem 1.7rem;color:#fff;font-size:1.08rem}
+.cadena section:nth-child(1){background:color-mix(in srgb,var(--c2) 78%,#fff)}.cadena section:nth-child(2){background:var(--c2)}.cadena section:nth-child(3){background:var(--c1)}
+.cadena section:nth-child(1){color:#14131F;background:color-mix(in srgb,var(--c2) 26%,#fff)}
+.cadena h3{font-size:1.45rem!important;line-height:1.1;margin-bottom:.6rem!important}
+.alto{background:var(--ac);color:#14131F;padding:1.4rem 1.6rem 1.5rem;margin-bottom:2.2rem}
+.alto h3{margin:0 0 .35rem!important}.alto p{margin:0!important;max-width:60rem!important;font-size:1.08rem}
+.otras{grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem 2.2rem}
+.otras div{border-top:3px solid var(--c2);padding-top:.5rem}.otras dt{font-weight:600;font-size:1.1rem}.otras dd{margin:.1rem 0 0!important}
+.docs{columns:22rem;column-gap:2.5rem}.docs li{break-inside:avoid}
+thead th{color:var(--tinta);font-weight:600;border-bottom:2px solid var(--c2)}
+@media(min-width:861px) and (min-aspect-ratio:1/1){
+  #app .portada{left:var(--mapa);right:0;top:0;padding:1.15rem 1.75rem 1.1rem 2rem}
+  #app.con-ficha .portada,.con-ficha #app .portada,#app .con-ficha .portada{right:var(--panel)}
+  #app.con-ficha #lectura,#app.con-ficha #leer{display:none}
+  .portada>.especie select{max-width:16rem;flex:none}.portada .mandos2{max-width:38rem}
+  /* Con panel fijo, la franja de color cruza todo y el panel parte debajo */
+  #app.en-episodio .panel{top:var(--ap,0)}
+
+  #app{min-height:47rem}
+}
+@media(min-width:861px) and (max-height:800px) and (min-aspect-ratio:1/1){#riesgo button{display:inline}}
+@media(max-width:860px),(max-aspect-ratio:1/1){
+  #app .portada{position:relative;top:0;left:0;right:0;width:auto;padding:1.3rem 1.1rem 6.6rem}
+  #frase{font-size:2.05rem!important}#lectura.corta{-webkit-line-clamp:3}#app #lectura{font-size:1.05rem}
+  .modos{gap:.25rem}.modos button{padding:.45rem .7rem!important;min-height:2.3rem;margin-block:.15rem .35rem}
+  #leer{padding:.35rem 0}
+  .vcab{flex-direction:column-reverse;align-items:flex-start;min-height:13rem;justify-content:flex-end;gap:1.2rem;padding:1.1rem 1.1rem 1.4rem}
+  #v-riesgo .vcab h2,.vcab h2{font-size:2rem;line-height:1.05;max-width:none}
+  .cadena section,.alto{padding:1.2rem 1.1rem 1.3rem}#v-riesgo .cadena,#v-riesgo .alto{margin-inline:0}#v-riesgo .cadena{margin-top:0}
+}
+
+/* ---------- ¿Y ahora qué? ---------- */
+.vistas .sigue{background:var(--ac);color:#14131F;text-decoration:none;font-weight:600;padding:.4rem .85rem .45rem;border-radius:2px;white-space:nowrap}.vistas .sigue:hover{background:#fff}
+.sigue-m{display:none}
+#hacer-cuerpo>h3{font-size:1.5rem;margin:2.4rem 0 .8rem}#hacer-cuerpo>h3:first-child{margin-top:.4rem}
+#hacer-cuerpo>*{max-width:76rem}
+#hacer-cuerpo .deja{max-width:76rem;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.deja li{background:var(--c1);color:#fff;padding:1.4rem 1.6rem 1.6rem;font-size:1.22rem;line-height:1.32;font-weight:500;margin:0}
+.deja li:nth-child(2){background:var(--c2)}.deja li:nth-child(3){background:color-mix(in srgb,var(--c2) 26%,#fff);color:#14131F}
+.falta{border:2px dashed color-mix(in srgb,var(--c2) 60%,#fff);padding:1.1rem 1.6rem 1.3rem;margin-top:0;border-top:0}
+.falta h3{margin:0 0 .3rem!important;font-size:1.2rem}.falta ul{margin:0;padding-left:1.1rem}.falta li{margin:.2rem 0}
+.quien{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+.quien section{border-top:5px solid var(--c2);padding-top:.7rem}.quien span{font-weight:500;color:var(--c1)}
+.quien h4,.acciones h4{margin:.1rem 0 .3rem;font-size:1.22rem;font-weight:600;line-height:1.15;letter-spacing:-.01em}.quien p,.acciones p{margin:0}
+.perfil{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.perfil button{border:2px solid var(--c1);background:none;color:var(--c1);font:500 1.05rem/1.2 inherit;font-family:inherit;padding:.55rem 1rem .6rem;border-radius:2px;min-height:2.75rem;cursor:pointer}
+.perfil button[aria-pressed=true]{background:var(--c1);color:#fff}
+#hacer-cuerpo .acciones{max-width:76rem;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
+.acciones li{background:color-mix(in srgb,var(--c2) 9%,#fff);padding:1.2rem 1.4rem 1.4rem;margin:0;display:flex;flex-direction:column;align-items:flex-start;overflow-wrap:anywhere}
+.acciones .ir{margin-top:auto;padding-top:.7rem;font-weight:600}
+.comuna{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;background:var(--ac);color:#14131F!important;text-decoration:none;padding:1.2rem 1.6rem 1.3rem;margin-top:2.4rem}
+.comuna b{font-weight:600;font-size:1.5rem;letter-spacing:-.015em}.comuna:hover{background:#fff}
+.junto{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2.5rem;background:var(--c1);color:#fff;padding:1.4rem 1.6rem 1.6rem}
+.junto h3{margin:0 0 .25rem!important;font-size:1.4rem}.junto p{margin:0;max-width:38rem}.junto .correo{color:var(--ac)!important;font-weight:600;font-size:1.15rem;overflow-wrap:anywhere}
+@media(max-width:860px),(max-aspect-ratio:1/1){
+  .vistas .sigue{display:none}
+  .sigue-m{display:inline-block;margin-top:.7rem;background:var(--ac);color:#14131F;border:0;border-radius:2px;font-weight:600;font-size:1.05rem;padding:.65rem 1.1rem .7rem}
+  #hacer-cuerpo .deja,.quien{grid-template-columns:1fr}.deja li{padding:1.05rem 1.1rem 1.15rem;font-size:1.12rem}.quien{gap:1.1rem}
+  .falta,.junto,.comuna{padding-inline:1.1rem}#hacer-cuerpo .deja,.falta,.comuna,.junto{margin-inline:-1.1rem}
+  .perfil{flex-direction:column}.perfil button{text-align:left}
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El agua de los pozos de Chile</title>
+<meta name="description" content="Arsénico y nitrato en el agua de los pozos de Chile, comparados con el máximo para beber, con datos de la Dirección General de Aguas.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/pozos/">
+<meta property="og:title" content="El agua de los pozos de Chile">
+<meta property="og:description" content="Cuánto arsénico y nitrato tiene, pozo por pozo.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>El agua de los pozos</span></div>
+  <nav class="modos" aria-label="Medida"></nav>
+  <div class="vistas"><button data-vista="pozos">Pozos</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label>Región <select id="zona"></select></label><label>Pozo <select id="pozo"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de los pozos medidos. Las cifras están en la vista Pozos."></div>
+    <canvas id="lienzo" role="img" aria-label="Una columna por pozo, de norte a sur. Las cifras están en la vista Pozos."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha del pozo"></aside>
+</main>
+
+<dialog id="v-pozos" class="vista" aria-labelledby="t-pozos">
+  <div class="vcab"><h2 id="t-pozos">Pozo por pozo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>De norte a sur. Medianas desde 2022, en miligramos por litro. En rojo, las que superan el máximo para beber, 0,01 de arsénico y 50 de nitrato. Con una o dos mediciones la mediana puede cambiar mucho. Dudosa quiere decir que la comuna del registro y las coordenadas del pozo no calzan.</p>
+    <p><label class="marcar"><input type="checkbox" id="solo"> Ver solo los que superan un máximo</label></p>
+    <div class="caja" style="max-width:none"><table id="tabla-p" class="toca"><thead><tr><th rowspan="2">Pozo</th><th rowspan="2" class="izq">Comuna</th><th rowspan="2" class="izq">Región</th><th colspan="2">Arsénico</th><th colspan="2">Nitrato</th></tr><tr><th style="text-align:right">Mediana</th><th>Mediciones</th><th>Mediana</th><th>Mediciones</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-p" class="boton">Descargar tabla</button> <button id="csv-m" class="boton">Descargar mediciones</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Quién mide</h3>
+    <p>La Dirección General de Aguas toma muestras en pozos y vertientes y publica cada resultado. La mayoría de los pozos es de sistemas de agua potable rural, conocidos como APR. Aquí se usan <span data-c="mas"></span> mediciones de arsénico en <span data-c="pas"></span> puntos y <span data-c="mno3"></span> de nitrato en <span data-c="pno3"></span>, desde enero de 2022 hasta el <span data-c="corte"></span>.</p>
+    <h3>Es agua del pozo</h3>
+    <p>La muestra dice cómo está el agua subterránea. El agua que llega a las casas puede venir tratada, mezclada con la de otro pozo o de otra fuente. Este mapa no lo sabe.</p>
+    <h3>El máximo para beber</h3>
+    <p>El reglamento chileno fija 0,01 miligramos de arsénico y 50 de nitrato por litro en el agua para consumo humano. Son los mismos valores que recomienda la Organización Mundial de la Salud. Los demás cortes de color solo ordenan la lectura.</p>
+    <h3>Cómo se prepararon los datos</h3>
+    <ul>
+      <li>Cada pozo se resume con la mediana de sus mediciones desde 2022. Las anteriores aparecen en su ficha. Si un día trae varias, cuenta la mediana del día.</li>
+      <li>Un valor bajo lo que el laboratorio puede medir cuenta como cero al ordenar. Se dejaron fuera <span data-c="ciegas"></span> muestras de arsénico en que ese límite era mayor que el máximo para beber.</li>
+      <li>La base entrega el nitrato en cuatro códigos y con dos unidades, aunque el rótulo no lo dice. Unos valores vienen como nitrato y otros como el nitrógeno que contiene, que es 4,4 veces menor. Se descubrió al comparar los mismos pozos entre un código y otro, y se llevó todo a nitrato.</li>
+      <li>El atlas de calidad del agua que la misma dirección publicó en 2020 llama a esa medida nitrógeno de nitrato, y no nitrato.</li>
+      <li>Quedaron fuera <span data-c="sinunidad"></span> de <span data-c="leidas"></span> mediciones de nitrato desde 2014 porque no fue posible saber su unidad. Entre ellas están todas las del código 6240 de 2021 y varios lotes de 2024 del Maule, Biobío y Los Lagos que vienen miles de veces más altos.</li>
+      <li>Los pozos de agua potable rural llevan su nombre público. Los demás se nombran por su comuna y un número, porque muchos llevan el nombre de una persona o de una empresa.</li>
+      <li>La comuna de cada pozo es la de sus coordenadas. En <span data-c="corregidas"></span> pozos el registro anota una comuna vecina y se corrigió. Otros <span data-c="vacias"></span> venían sin comuna y se completó.</li>
+      <li>En <span data-c="dudosas"></span> pozos la comuna del registro queda lejos del punto, o el nombre del pozo contradice sus coordenadas. Se muestran donde dicen las coordenadas, con un aviso de ubicación dudosa.</li>
+    </ul>
+    <h3>Conexiones de agua potable rural</h3>
+    <p>La vista Riesgo busca cada sistema en el registro nacional por su nombre y a menos de 8 kilómetros. Si el nombre no calza, no se cuenta. El registro trae el número de conexiones y no dice de qué año es esa cuenta.</p>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li><span data-c="unaAs"></span> puntos tienen una sola medición de arsénico y <span data-c="unaNo3"></span> una sola de nitrato desde 2022.</li>
+      <li>La mayoría de los pozos particulares no está en esta red. Que un lugar no aparezca no significa que su agua esté limpia.</li>
+      <li>Aysén y Magallanes no tienen pozos en este registro.</li>
+      <li>De dónde viene cada sustancia. En Chile el arsénico natural viene sobre todo de volcanes y aguas termales, y después de los yacimientos. El nitrato puede venir de fertilizantes, guano, fosas sépticas y aguas servidas.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

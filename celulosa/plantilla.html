@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Celulosa y río Cruces</title>
+<meta name="description" content="Los cisnes del santuario del río Cruces, la calidad del agua río arriba y río abajo de la planta de celulosa, y lo que declaran descargar las plantas de Chile.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/celulosa/">
+<meta property="og:title" content="Celulosa y río Cruces">
+<meta property="og:description" content="Los cisnes, el agua y las descargas, con sus fuentes.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Celulosa</span></div>
+  <nav class="modos" aria-label="Vista"><button data-modo="rio">El río Cruces</button><button data-modo="plantas">Las plantas</button></nav>
+  <div class="vistas"><button data-vista="anios">Datos</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app" class="rio">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label id="caja-medida">En el agua <select id="medida"></select></label><label id="caja-carga">Contaminante <select id="carga"></select></label><button id="cronologia" class="boton">Lo que pasó en el río</button></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de estaciones y plantas. Las cifras están en la vista Datos."></div>
+    <canvas id="lienzo" role="img" aria-label="Línea de tiempo. Las cifras están en la vista Datos."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista"><label for="anio">Año</label><input type="range" id="anio" step="1"><output id="anio-n" for="anio"></output><button id="quitar" hidden>Quitar año</button></div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Centrar</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Detalle"></aside>
+</main>
+
+<dialog id="v-anios" class="vista" aria-labelledby="t-anios">
+  <div class="vcab"><h2 id="t-anios">Año por año</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>Promedio mensual de cisnes en el santuario, y mediana de cada medida río arriba y río abajo de la planta. Entre paréntesis, el número de muestras. Hasta 2003 la planta no existía y "río abajo" corresponde solo a Rucaco.</p>
+    <div class="caja"><table id="tabla-a" class="toca"><thead><tr><th rowspan="2">Año</th><th rowspan="2">Cisnes al mes</th><th rowspan="2">Mínimo y máximo</th><th colspan="2">Sulfato, mg/L</th><th colspan="2">Conductividad, µS/cm</th><th colspan="2">Cloruro, mg/L</th></tr><tr><th style="text-align:right">Arriba</th><th>Abajo</th><th>Arriba</th><th>Abajo</th><th>Arriba</th><th>Abajo</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-c" class="boton">Descargar cisnes</button> <button id="csv-m" class="boton">Descargar agua</button> <button id="csv-p" class="boton">Descargar plantas</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Los cisnes</h3>
+    <p>Los guardaparques cuentan las aves del santuario una vez al mes. El informe de diciembre de 2025 trae todos los censos desde enero de 2000. Se copiaron los 312 valores y se comprobó que el promedio de cada año coincide con el que publica el informe. Otros anexos traen cifras algo distintas para algunos meses de 2019.</p>
+    <p>El censo cuenta los cisnes que están ese día. Si baja, pueden haber muerto o haberse ido a otro humedal.</p>
+    <h3>El agua</h3>
+    <p>Son <span data-c="muestras"></span> resultados de siete estaciones de la Dirección General de Aguas. Dos están río arriba de la planta y cuatro río abajo. La séptima, Punucapa, recibe la marea y se muestra solo en el mapa.</p>
+    <p>Para saber cómo estaba el río antes de 2004 solo sirve Rucaco. Tiene <span data-c="antes"></span> muestras de sulfato anteriores a la planta y <span data-c="despues"></span> posteriores. Las estaciones que están más arriba se miden desde 2005 y permiten comparar los mismos años.</p>
+    <div id="medidas"></div>
+    <h3>Qué se puede concluir</h3>
+    <p>El agua lleva más sales río abajo de la planta que río arriba, y en Rucaco lleva más desde 2004 que antes. Las muestras no dicen qué parte viene de la planta y qué parte de otras actividades del mismo tramo, como la ciudad de San José de la Mariquina.</p>
+    <p>El gráfico tampoco prueba por qué se fueron los cisnes. Sobre eso hay estudios y dos sentencias con resultados distintos, y están en la cronología. La demanda por los peces de 2014 siguió a la Corte Suprema. Al 28 de diciembre de 2026 el Tercer Tribunal Ambiental no publica ese fallo. Si ya existe, este texto debe corregirse.</p>
+    <h3>Las plantas</h3>
+    <p>Son las ocho plantas de pulpa del registro, con <span data-c="declaraciones"></span> cifras anuales de 2006 a 2024. No están las papeleras ni las fábricas de cartulina. Cada empresa declara lo que descarga y la cifra se muestra como viene.</p>
+    <p>El registro tiene saltos que no se explican por la producción. En 2020, por ejemplo, cuatro plantas aparecen con decenas de miles de toneladas de fósforo. Se marcan como dudosos los <span data-c="raros"></span> valores que superan cinco veces lo declarado en los años vecinos. No se corrigen y no entran en las sumas. Otros errores más chicos pueden seguir ahí.</p>
+    <p>La planta Arauco no trae sulfato ni cloruro en casi ningún año, porque la norma para descargas al mar no siempre los exige.</p>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>Los compuestos clorados, conocidos como AOX. La norma de 2025 los limita, pero la base usada no los trae.</li>
+      <li>El luchecillo, la planta que comen los cisnes. No encontramos una serie pública de su superficie.</li>
+      <li>Las emisiones al aire y las plantaciones forestales, que no se tratan aquí.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Cauces y cuerpos de agua de la Biblioteca del Congreso Nacional, relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales. El círculo del santuario marca su ubicación aproximada, no su borde.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿caso,radio_km,zona,producto,estaciones,ciudades,pares,diferencia_medida_mediana,diferencia_satelite_mediana,pares_medidos_10_o_mas,pares_satelite_10_o_mas,parte_dentro_de_ciudad,correlacion_estaciones,correlacion_ciudades
+principal,10.0,Talca a Puerto Montt,LGHAP v2,40,18,50,6.7,2.0,12,0,0.53,-0.04,0.08
+principal,10.0,Talca a Puerto Montt,SatPM V5.GL.07.02,40,18,50,6.7,0.6,12,0,0.53,0.3,0.45
+principal,10.0,Talca a Puerto Montt,SatPM V6.GL.03,40,18,50,6.7,0.5,12,0,0.53,0.33,0.49
+principal,10.0,resto,LGHAP v2,51,24,53,2.8,1.0,0,3,0.05,0.81,0.75
+principal,10.0,resto,SatPM V5.GL.07.02,51,24,53,2.8,0.5,0,0,0.05,0.91,0.92
+principal,10.0,resto,SatPM V6.GL.03,51,24,53,2.8,0.3,0,0,0.05,0.96,0.97
+radio 5 km,5.0,Talca a Puerto Montt,LGHAP v2,40,24,24,6.3,2.0,10,0,0.47,-0.04,0.18
+radio 5 km,5.0,Talca a Puerto Montt,SatPM V5.GL.07.02,40,24,24,6.3,0.5,10,0,0.47,0.3,0.49
+radio 5 km,5.0,Talca a Puerto Montt,SatPM V6.GL.03,40,24,24,6.3,0.3,10,0,0.47,0.33,0.45
+radio 5 km,5.0,resto,LGHAP v2,51,34,25,2.8,0.5,0,0,0.04,0.81,0.75
+radio 5 km,5.0,resto,SatPM V5.GL.07.02,51,34,25,2.8,0.3,0,0,0.04,0.91,0.92
+radio 5 km,5.0,resto,SatPM V6.GL.03,51,34,25,2.8,0.3,0,0,0.04,0.96,0.97
+radio 15 km,15.0,Talca a Puerto Montt,LGHAP v2,40,14,60,6.3,2.0,13,0,0.54,-0.04,-0.06
+radio 15 km,15.0,Talca a Puerto Montt,SatPM V5.GL.07.02,40,14,60,6.3,0.7,13,0,0.54,0.3,0.37
+radio 15 km,15.0,Talca a Puerto Montt,SatPM V6.GL.03,40,14,60,6.3,0.6,13,0,0.54,0.33,0.45
+radio 15 km,15.0,resto,LGHAP v2,51,21,67,2.3,1.0,0,4,0.07,0.81,0.76
+radio 15 km,15.0,resto,SatPM V5.GL.07.02,51,21,67,2.3,0.6,0,0,0.07,0.91,0.93
+radio 15 km,15.0,resto,SatPM V6.GL.03,51,21,67,2.3,0.4,0,0,0.07,0.96,0.98
+2022 a 2024,10.0,Talca a Puerto Montt,SatPM V5.GL.07.02,44,20,55,7.7,0.6,17,0,0.48,0.39,0.51
+2022 a 2024,10.0,Talca a Puerto Montt,SatPM V6.GL.03,44,20,55,7.7,0.7,17,0,0.48,0.33,0.39
+2022 a 2024,10.0,resto,SatPM V5.GL.07.02,52,26,49,2.3,0.4,1,0,0.05,0.88,0.91
+2022 a 2024,10.0,resto,SatPM V6.GL.03,52,26,49,2.3,0.9,1,0,0.05,0.91,0.94
+sin Valdivia 2,10.0,Talca a Puerto Montt,LGHAP v2,39,18,49,6.7,2.0,11,0,0.49,0.01,0.1
+sin Valdivia 2,10.0,Talca a Puerto Montt,SatPM V5.GL.07.02,39,18,49,6.7,0.6,11,0,0.49,0.41,0.57
+sin Valdivia 2,10.0,Talca a Puerto Montt,SatPM V6.GL.03,39,18,49,6.7,0.5,11,0,0.49,0.37,0.54
+sin Valdivia 2,10.0,resto,LGHAP v2,51,24,53,2.8,1.0,0,3,0.05,0.81,0.75
+sin Valdivia 2,10.0,resto,SatPM V5.GL.07.02,51,24,53,2.8,0.5,0,0,0.05,0.91,0.92
+sin Valdivia 2,10.0,resto,SatPM V6.GL.03,51,24,53,2.8,0.3,0,0,0.05,0.96,0.97
+sin Gran Concepción,10.0,Talca a Puerto Montt,LGHAP v2,23,13,12,11.3,2.8,7,0,0.58,-0.27,-0.22
+sin Gran Concepción,10.0,Talca a Puerto Montt,SatPM V5.GL.07.02,23,13,12,11.3,0.7,7,0,0.58,0.11,0.23
+sin Gran Concepción,10.0,Talca a Puerto Montt,SatPM V6.GL.03,23,13,12,11.3,0.2,7,0,0.58,0.13,0.26
+sin Gran Concepción,10.0,resto,LGHAP v2,51,24,53,2.8,1.0,0,3,0.05,0.81,0.75
+sin Gran Concepción,10.0,resto,SatPM V5.GL.07.02,51,24,53,2.8,0.5,0,0,0.05,0.91,0.92
+sin Gran Concepción,10.0,resto,SatPM V6.GL.03,51,24,53,2.8,0.3,0,0,0.05,0.96,0.97
+solo validados,10.0,Talca a Puerto Montt,LGHAP v2,27,17,12,9.0,2.5,6,0,0.55,0.09,0.41
+solo validados,10.0,Talca a Puerto Montt,SatPM V5.GL.07.02,27,17,12,9.0,0.7,6,0,0.55,0.48,0.71
+solo validados,10.0,Talca a Puerto Montt,SatPM V6.GL.03,27,17,12,9.0,0.2,6,0,0.55,0.41,0.58
+solo validados,10.0,resto,LGHAP v2,35,20,27,2.6,1.0,0,3,0.03,0.83,0.75
+solo validados,10.0,resto,SatPM V5.GL.07.02,35,20,27,2.6,0.4,0,0,0.03,0.92,0.93
+solo validados,10.0,resto,SatPM V6.GL.03,35,20,27,2.6,0.2,0,0,0.03,0.97,0.98

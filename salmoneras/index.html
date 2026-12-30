@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salmoneras y fondo marino, 2015 a 2024</title>
+<meta name="description" content="Diez años de informes sobre el fondo marino bajo los centros de cultivo de salmones, entre Puerto Montt y el cabo de Hornos, centro por centro.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/salmoneras/">
+<meta property="og:title" content="Salmoneras y fondo marino">
+<meta property="og:description" content="Dónde el fondo quedó en condición anaeróbica, dónde se repite y cómo avanzaron las concesiones hacia el sur.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Salmoneras y fondo marino</span></div>
+  <nav class="modos" aria-label="Vista"><button data-modo="fondo">El fondo</button><button data-modo="expansion">Las concesiones</button></nav>
+  <div class="vistas"><button data-vista="barrios">Barrios</button><button data-vista="anios">Años</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <label class="especie">Zona <select id="zona"></select></label>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de los centros de cultivo de salmones. Las cifras están en las vistas Barrios y Años."></div>
+    <canvas id="lienzo" role="img" aria-label="Resultado de cada centro por latitud y año"></canvas>
+    <div id="toque"></div>
+    <div class="periodos" id="periodos" role="group" aria-label="Año que se muestra en el mapa"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista">
+    <button id="tocar" aria-label="Reproducir"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path id="icono" d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button>
+    <input id="anio" type="range" step="1" aria-label="Año">
+    <output id="fecha" for="anio"></output>
+  </div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver toda la zona</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha del barrio"></aside>
+</main>
+
+<dialog id="v-barrios" class="vista" aria-labelledby="t-barrios">
+  <div class="vcab"><h2 id="t-barrios">Barrio por barrio</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>Un barrio es una agrupación oficial de concesiones que descansan y siembran en fechas coordinadas. La tabla cuenta los resultados que se pudieron leer en los mapas oficiales de 2015 a 2024. Un mismo centro puede aportar varios.</p>
+    <p id="t-concentra"></p>
+    <div class="caja"><table id="tabla-b" class="toca"><thead></thead><tbody></tbody></table></div>
+    <button id="csv-b" class="boton">Descargar tabla</button> <button id="csv-l" class="boton">Descargar lecturas por centro</button>
+  </div>
+</dialog>
+
+<dialog id="v-anios" class="vista" aria-labelledby="t-anios">
+  <div class="vcab"><h2 id="t-anios">Año por año</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>Son las cifras que publican los informes oficiales, contadas por informe ambiental. Incluyen también cultivos de moluscos, sobre todo en Los Lagos en 2015, 2016 y 2018, que casi siempre resultan aeróbicos y bajan el porcentaje de esos años.</p>
+    <div class="caja"><table id="tabla-a"><thead></thead><tbody></tbody></table></div>
+    <button id="csv-a" class="boton">Descargar tabla</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Qué se mide bajo una salmonera</h3>
+    <p>El alimento que no se come y las fecas caen al fondo. Cada ciclo productivo, unos dos meses antes de la cosecha, se toman muestras bajo el centro. Con ellas se hace el informe ambiental, conocido como INFA, que termina en uno de dos resultados, aeróbico o anaeróbico.</p>
+    <h3>Qué significa anaeróbico</h3>
+    <p>Que el fondo superó el límite en alguna de las variables que corresponden a su tipo de centro. Los límites son materia orgánica hasta 9 %, pH desde 7,1, potencial redox desde 50 milivoltios y oxígeno desde 2,5 miligramos por litro a un metro del fondo. En algunos tipos de centro lo que decide es un registro visual, que busca cubiertas de bacterias o burbujas de gas en el fondo.</p>
+    <p>No quiere decir que el agua se quedó sin oxígeno. De los <span data-c="anOx"></span> centros anaeróbicos de 2023 y 2024 con oxígeno leído en el mapa, <span data-c="anBajo"></span> tenían menos de 2,5 miligramos por litro. El resto calificó así por otra de las variables.</p>
+    <p>Un centro con resultado anaeróbico no puede volver a sembrar hasta que otro informe acredite que el fondo se recuperó.</p>
+    <h3>De dónde sale cada dato</h3>
+    <p>Los porcentajes por año son los que publica la Subsecretaría de Pesca y Acuicultura en sus informes ambientales de la acuicultura.</p>
+    <ul id="informes"></ul>
+    <p>Las concesiones, sus fechas y los barrios vienen de su <a id="geoportal">geoportal</a>, descargados el <span data-c="fecha"></span>.</p>
+    <h3>Cómo se obtuvo el resultado de cada centro</h3>
+    <p>Los informes no entregan una lista de centros con su resultado. Traen mapas con un punto verde o rojo por centro. Aquí se midió la posición de cada punto y se asignó a la concesión que está en ese lugar. El error habitual es de <span data-c="error"></span> metros, y en 95 de cada 100 casos es menor que <span data-c="error95"></span>.</p>
+    <p>Cuando había dos concesiones casi a la misma distancia, el punto se descartó. Quedaron <span data-c="lecturas"></span> resultados de <span data-c="con"></span> centros de salmones, de un total de <span data-c="total"></span> concesiones vigentes. Es una lectura de mapas y no reemplaza el informe de cada centro.</p>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>El mapa de Magallanes publicado para 2022 repite el de 2021, así que ese año no se muestra en esa región. Su porcentaje sí es el oficial.</li>
+      <li>El mapa de 2023 y 2024 junta los dos años en un solo punto por centro.</li>
+      <li>Un centro sin punto puede no haber operado ese año, no haber tenido informe o haber quedado entre los descartados.</li>
+      <li>Las concesiones que caducaron o cambiaron de lugar no están en la capa actual, y sus resultados antiguos tampoco.</li>
+      <li>No están los informes anteriores a 2015.</li>
+    </ul>
+    <h3>Cómo leer el gráfico</h3>
+    <p>El mapa y el gráfico comparten la latitud. Cada columna es el mismo mapa, angostado, para un año distinto. Un punto rojo a cierta altura está en el mismo lugar que el centro del mapa a esa altura. Al acercar el mapa, las columnas se acercan con él.</p>
+    <h3>Las concesiones por año</h3>
+    <p>Se usa el año de la resolución que otorga cada concesión vigente. Las que ya no existen no aparecen, por lo que el pasado se ve con menos centros de los que tuvo. <span data-c="sinAnio"></span> concesiones no tienen fecha y no entran en esa vista.</p>
+    <h3>Base cartográfica</h3>
+    <p>Relieve y fondo marino de GEBCO 2024 en la versión publicada en Zenodo (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin y ríos, lagos, rutas y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

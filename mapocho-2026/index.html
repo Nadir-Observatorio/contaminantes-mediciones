@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapocho 2026, los derrames de Los Bronces punto por punto</title>
+<meta name="description" content="Cobre, manganeso, arsénico y pH en el río San Francisco y el Mapocho alto, antes, durante y después de los derrames de noviembre y diciembre de 2026, con el histórico desde 1974.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/mapocho-2026/">
+<meta property="og:title" content="Mapocho 2026">
+<meta property="og:description" content="Qué se midió en el río, dónde y cuándo, desde la faena Los Bronces hasta la entrada a Santiago.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Mapocho 2026</span></div>
+  <nav class="modos" aria-label="Período"><button data-modo="derrame">Los derrames</button><button data-modo="anio">Todo 2026</button><button data-modo="historia">Desde 1974</button></nav>
+  <div class="vistas"><button data-vista="datos">Datos</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <label class="especie" id="caja-especie">Medida <select id="especie"></select></label>
+  </div>
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa del río San Francisco y el Mapocho alto con los puntos de medición. Los valores están en la vista Datos."></div>
+    <canvas id="lienzo" role="img" aria-label="Una fila por punto de medición, ordenadas aguas abajo, con las mediciones en el tiempo"></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+  <div class="pista" id="pista">
+    <button id="tocar" aria-label="Reproducir"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path id="icono" d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button>
+    <input id="mes" type="range" aria-label="Momento">
+    <output id="fecha" for="mes"></output>
+  </div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo el tramo</button><button id="lamina" class="largo">Descargar lámina</button></div>
+  <aside class="panel" id="episodio" hidden aria-label="Cronología"></aside>
+  <aside class="panel" id="ficha" hidden aria-label="Ficha del punto"></aside>
+</main>
+
+<dialog id="v-datos" class="vista" aria-labelledby="t-datos">
+  <div class="vcab"><h2 id="t-datos">Datos</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="cuerpo-datos"></div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Quién midió</h3>
+    <p><span class="redondo"></span><b>Laboratorio de la faena.</b> Muestras que la operadora de Los Bronces encarga a laboratorios y entrega a la Superintendencia del Medio Ambiente. Están en el <a href="https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536">expediente MP-016-2026</a>. Se usan las cifras ordenadas por Javiera Alvarez en <a href="https://github.com/javieraalvarezh/mapocho-bronces">mapocho-bronces</a> (CC BY 4.0). Van del 9 de enero al 22 de diciembre de 2026.</p>
+    <p><span class="rombo"></span><b>Dirección General de Aguas.</b> Informes de su Laboratorio Ambiental de 2026, la base nacional de calidad de aguas hasta diciembre de 2025 y el registro continuo de la estación Los Almendros, que es preliminar. El registro continuo viene de la recopilación de <a href="https://mineriatransparente.cl/">Minería Transparente</a> (CC BY 4.0), y los extractos de laboratorio y de la base histórica, del proyecto <a href="https://github.com/miguelcarcamov/mapocho_sim">mapocho_sim</a>.</p>
+    <p>Los caudales de descarga son los que declaró la propia faena, casi todos calculados por balance y no medidos. Los reunió <a href="https://github.com/gaolivaresm/mapocho-2026">Guillermo A. Olivares</a> (CC BY 4.0) desde el expediente.</p>
+    <h3>Cuánto coinciden</h3>
+    <p>Las cifras de cobre y manganeso del laboratorio de la faena se compararon con una segunda extracción de los mismos documentos, hecha por otro equipo. Las 1.056 que se podían comparar son idénticas, así que no hay errores de copia. Eso no dice si la muestra representa bien al río.</p>
+    <p>Para eso sirve la DGA, que mide por su cuenta. Esta tabla junta cada muestra de la DGA con la más cercana de la faena, a menos de doce horas.</p>
+    <div class="caja"><table class="comparar" id="pares"><thead><tr><th>Punto</th><th>Fecha</th><th>Medida</th><th>DGA</th><th>Faena</th><th>Diferencia de hora</th></tr></thead><tbody></tbody></table></div>
+    <p>Los dos muestran el alza y la baja en las mismas fechas, pero no los mismos valores. En <span data-c="menos"></span> de <span data-c="total"></span> pares la DGA registra menos que la faena. El río cambia en horas, las muestras no son simultáneas y los laboratorios son distintos, así que aquí no se atribuye la diferencia a una causa. Se muestran las dos series.</p>
+    <h3>Con qué se compara</h3>
+    <p>Con la norma chilena <a href="https://ciperchile.cl/pdfs/11-2013/norovirus/NCh1333-1978_Mod-1987.pdf">NCh 1333</a> para agua de riego, que fija 0,2 miligramos por litro para cobre y para manganeso, 0,1 para arsénico y un pH entre 5,5 y 9. Es una referencia para el agua del río. No describe el agua potable, que se trata antes de repartirse y tiene su propia norma.</p>
+    <h3>De dónde viene el cobre</h3>
+    <p>No todo es de la minería. El estero Yerba Loca trae <a href="https://doi.org/10.1016/j.scitotenv.2021.147266">drenaje ácido natural</a> de su cuenca y no recibe las descargas de la faena. Por eso tiene su propia fila. Antes de los derrames, las aguas de los dos cauces ya se mezclaban en Los Almendros. Esta página no calcula cuánto aporta cada uno.</p>
+    <h3>Lo que hay que saber del mapa</h3>
+    <p>El color del río repite la última medición del punto de aguas arriba, si tiene menos de 36 horas en la vista de los derrames o de diez días en la de todo el año. Es una guía visual y no una medición de ese tramo. Donde no hay dato reciente queda gris. Bajo la faena, una parte del San Francisco corre por un túnel y ahí el trazado es aproximado.</p>
+    <p>Las horas de laboratorio se muestran como las imprime cada informe. Los de la faena dicen UTC-4, una hora menos que la hora oficial de diciembre. En la base histórica se dejaron fuera <span data-c="fuera"></span> valores de pH imposibles, y hay valores aislados muy altos, como el de cobre de julio de 1994 en el San Francisco, que no se pueden comprobar y se muestran igual.</p>
+    <h3>Estado del caso</h3>
+    <p>El proceso está abierto. La autoridad formuló cargos, que no son una sanción, y la investigación penal sigue en curso. Esta página muestra mediciones y hechos con fuente. No determina responsabilidades ni reemplaza a la autoridad sanitaria. Cronología revisada el 30 de diciembre de 2026.</p>
+    <h3>Fuentes de la cronología</h3>
+    <ul id="refs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve del Copernicus DEM de 30 metros, © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto bajo COPERNICUS por la Unión Europea y la ESA. Red hidrográfica de la Biblioteca del Congreso Nacional de Chile.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

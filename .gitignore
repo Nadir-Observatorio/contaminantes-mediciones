@@ -1,0 +1,4 @@
+__pycache__/
+datos.json
+excluir.txt
+*.tif

@@ -1,0 +1,1349 @@
+﻿producto,anio,id,estacion,comuna,region,latitud,longitud,medido,satelite
+LGHAP v2,2019,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.1,16.0
+LGHAP v2,2019,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.5,16.0
+LGHAP v2,2019,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,15.1,14.0
+LGHAP v2,2019,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.2,8.0
+LGHAP v2,2019,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.1,9.0
+LGHAP v2,2019,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,5.3,8.0
+LGHAP v2,2019,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,9.5,8.0
+LGHAP v2,2019,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,11.9,13.0
+LGHAP v2,2019,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,12.2,26.0
+LGHAP v2,2019,205,EME F,Huasco,Atacama,-28.4664,-71.2216,11.1,15.0
+LGHAP v2,2019,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,14.3,15.0
+LGHAP v2,2019,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,9.2,14.0
+LGHAP v2,2019,175,EME M,Huasco,Atacama,-28.4703,-71.2188,9.8,15.0
+LGHAP v2,2019,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,13.3,15.0
+LGHAP v2,2019,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,11.9,16.0
+LGHAP v2,2019,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,15.8,15.0
+LGHAP v2,2019,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.2,15.0
+LGHAP v2,2019,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.7,15.0
+LGHAP v2,2019,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,14.0
+LGHAP v2,2019,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,14.0,13.0
+LGHAP v2,2019,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.2,13.0
+LGHAP v2,2019,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.0,13.0
+LGHAP v2,2019,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.0,13.0
+LGHAP v2,2019,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,24.1,24.0
+LGHAP v2,2019,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,20.1,26.0
+LGHAP v2,2019,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,25.9,24.0
+LGHAP v2,2019,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,30.2,34.0
+LGHAP v2,2019,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,27.2,26.0
+LGHAP v2,2019,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,25.5,22.0
+LGHAP v2,2019,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,25.3,21.0
+LGHAP v2,2019,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,25.2,24.0
+LGHAP v2,2019,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.4,23.0
+LGHAP v2,2019,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.4,23.0
+LGHAP v2,2019,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,22.0,18.0
+LGHAP v2,2019,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,26.8,24.0
+LGHAP v2,2019,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.5,23.0
+LGHAP v2,2019,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,23.6,21.0
+LGHAP v2,2019,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,20.3,20.0
+LGHAP v2,2019,269,Curicó,Curicó,Maule,-34.9749,-71.234,24.5,19.0
+LGHAP v2,2019,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.1,20.0
+LGHAP v2,2019,276,La Florida,Talca,Maule,-35.4352,-71.6781,23.8,18.0
+LGHAP v2,2019,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,19.8,19.0
+LGHAP v2,2019,181,Linares,Linares,Maule,-35.837,-71.5929,27.8,19.0
+LGHAP v2,2019,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,14.7,15.0
+LGHAP v2,2019,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,31.4,18.0
+LGHAP v2,2019,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.5,18.0
+LGHAP v2,2019,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,21.0,16.0
+LGHAP v2,2019,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,21.5,17.0
+LGHAP v2,2019,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.2,15.0
+LGHAP v2,2019,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.8,15.0
+LGHAP v2,2019,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,14.0
+LGHAP v2,2019,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.7,14.0
+LGHAP v2,2019,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.6,18.0
+LGHAP v2,2019,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,13.1,16.0
+LGHAP v2,2019,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.5,16.0
+LGHAP v2,2019,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.5,18.0
+LGHAP v2,2019,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,11.7,15.0
+LGHAP v2,2019,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,15.3,19.0
+LGHAP v2,2019,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,29.5,15.0
+LGHAP v2,2019,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,22.1,19.0
+LGHAP v2,2019,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.3,22.0
+LGHAP v2,2019,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,22.9,20.0
+LGHAP v2,2019,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.3,16.0
+LGHAP v2,2019,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,24.0
+LGHAP v2,2019,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.5,20.0
+LGHAP v2,2019,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,24.5,19.0
+LGHAP v2,2019,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.4,22.0
+LGHAP v2,2019,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.7,21.0
+LGHAP v2,2019,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.2,21.0
+LGHAP v2,2019,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.7,34.0
+LGHAP v2,2019,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,40.9,39.0
+LGHAP v2,2019,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,39.2,39.0
+LGHAP v2,2019,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,22.0
+LGHAP v2,2020,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.8,16.0
+LGHAP v2,2020,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,10.3,16.0
+LGHAP v2,2020,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,10.7,16.0
+LGHAP v2,2020,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,14.2,15.0
+LGHAP v2,2020,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.5,12.0
+LGHAP v2,2020,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.6,12.0
+LGHAP v2,2020,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.3,13.0
+LGHAP v2,2020,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.8,12.0
+LGHAP v2,2020,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,8.9,11.0
+LGHAP v2,2020,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,9.4,14.0
+LGHAP v2,2020,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.5,24.0
+LGHAP v2,2020,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.2,13.0
+LGHAP v2,2020,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,9.4,13.0
+LGHAP v2,2020,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.6,12.0
+LGHAP v2,2020,175,EME M,Huasco,Atacama,-28.4703,-71.2188,8.9,13.0
+LGHAP v2,2020,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,12.0
+LGHAP v2,2020,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,10.6,13.0
+LGHAP v2,2020,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.7,15.0
+LGHAP v2,2020,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,13.6,14.0
+LGHAP v2,2020,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,14.5,14.0
+LGHAP v2,2020,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,11.2,14.0
+LGHAP v2,2020,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,13.0
+LGHAP v2,2020,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.5,13.0
+LGHAP v2,2020,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,15.7,15.0
+LGHAP v2,2020,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,18.2,13.0
+LGHAP v2,2020,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,10.2,12.0
+LGHAP v2,2020,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.3,12.0
+LGHAP v2,2020,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,15.5,13.0
+LGHAP v2,2020,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,12.3,13.0
+LGHAP v2,2020,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,12.9,13.0
+LGHAP v2,2020,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,22.6,23.0
+LGHAP v2,2020,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,15.5,24.0
+LGHAP v2,2020,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,22.4,22.0
+LGHAP v2,2020,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,27.6,32.0
+LGHAP v2,2020,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,24.2,24.0
+LGHAP v2,2020,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,21.3,19.0
+LGHAP v2,2020,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,23.2,19.0
+LGHAP v2,2020,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,21.0,21.0
+LGHAP v2,2020,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,26.5,21.0
+LGHAP v2,2020,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.9,22.0
+LGHAP v2,2020,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,25.1,24.0
+LGHAP v2,2020,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,23.0,23.0
+LGHAP v2,2020,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.6,22.0
+LGHAP v2,2020,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,27.6,21.0
+LGHAP v2,2020,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.7,20.0
+LGHAP v2,2020,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,15.0,24.0
+LGHAP v2,2020,276,La Florida,Talca,Maule,-35.4352,-71.6781,26.5,22.0
+LGHAP v2,2020,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,16.7,23.0
+LGHAP v2,2020,181,Linares,Linares,Maule,-35.837,-71.5929,26.9,24.0
+LGHAP v2,2020,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,12.8,16.0
+LGHAP v2,2020,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,26.1,19.0
+LGHAP v2,2020,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,13.5,17.0
+LGHAP v2,2020,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,19.8,16.0
+LGHAP v2,2020,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,20.1,16.0
+LGHAP v2,2020,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,14.0
+LGHAP v2,2020,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.0,15.0
+LGHAP v2,2020,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,14.0
+LGHAP v2,2020,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.6,14.0
+LGHAP v2,2020,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.3,18.0
+LGHAP v2,2020,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,16.6,16.0
+LGHAP v2,2020,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,19.0,17.0
+LGHAP v2,2020,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,35.7,16.0
+LGHAP v2,2020,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,17.9,16.0
+LGHAP v2,2020,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.7,16.0
+LGHAP v2,2020,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.8,13.0
+LGHAP v2,2020,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,17.6,18.0
+LGHAP v2,2020,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,29.1,14.0
+LGHAP v2,2020,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,43.9,17.0
+LGHAP v2,2020,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,17.5,20.0
+LGHAP v2,2020,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.2,18.0
+LGHAP v2,2020,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,36.3,15.0
+LGHAP v2,2020,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,22.0
+LGHAP v2,2020,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.4,19.0
+LGHAP v2,2020,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.3,18.0
+LGHAP v2,2020,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.5,21.0
+LGHAP v2,2020,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,24.9,21.0
+LGHAP v2,2020,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.0,21.0
+LGHAP v2,2020,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.9,32.0
+LGHAP v2,2020,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,39.5,37.0
+LGHAP v2,2020,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,38.1,37.0
+LGHAP v2,2020,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,20.0
+LGHAP v2,2021,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.4,16.0
+LGHAP v2,2021,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.9,17.0
+LGHAP v2,2021,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,8.1,16.0
+LGHAP v2,2021,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,16.8,15.0
+LGHAP v2,2021,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.6,16.0
+LGHAP v2,2021,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,10.8,12.0
+LGHAP v2,2021,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.5,12.0
+LGHAP v2,2021,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.9,12.0
+LGHAP v2,2021,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.4,11.0
+LGHAP v2,2021,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,5.7,11.0
+LGHAP v2,2021,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.6,15.0
+LGHAP v2,2021,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.9,25.0
+LGHAP v2,2021,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.3,14.0
+LGHAP v2,2021,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,7.4,14.0
+LGHAP v2,2021,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.7,13.0
+LGHAP v2,2021,175,EME M,Huasco,Atacama,-28.4703,-71.2188,6.9,15.0
+LGHAP v2,2021,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,11.5,14.0
+LGHAP v2,2021,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,12.1,15.0
+LGHAP v2,2021,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.5,17.0
+LGHAP v2,2021,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,16.3,16.0
+LGHAP v2,2021,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,16.4,16.0
+LGHAP v2,2021,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.0,17.0
+LGHAP v2,2021,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.0,15.0
+LGHAP v2,2021,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.8,15.0
+LGHAP v2,2021,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,14.8,17.0
+LGHAP v2,2021,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,19.4,15.0
+LGHAP v2,2021,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.4,15.0
+LGHAP v2,2021,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,13.3,15.0
+LGHAP v2,2021,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,17.1,16.0
+LGHAP v2,2021,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.5,15.0
+LGHAP v2,2021,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.2,15.0
+LGHAP v2,2021,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,25.5,27.0
+LGHAP v2,2021,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.1,27.0
+LGHAP v2,2021,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,28.8,35.0
+LGHAP v2,2021,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,26.7,27.0
+LGHAP v2,2021,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,23.0,22.0
+LGHAP v2,2021,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,23.8,25.0
+LGHAP v2,2021,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,30.1,23.0
+LGHAP v2,2021,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,22.2,24.0
+LGHAP v2,2021,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,24.9,26.0
+LGHAP v2,2021,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,26.0,25.0
+LGHAP v2,2021,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,18.9,24.0
+LGHAP v2,2021,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,22.6,24.0
+LGHAP v2,2021,269,Curicó,Curicó,Maule,-34.9749,-71.234,25.9,24.0
+LGHAP v2,2021,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.3,30.0
+LGHAP v2,2021,276,La Florida,Talca,Maule,-35.4352,-71.6781,29.8,28.0
+LGHAP v2,2021,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,20.9,30.0
+LGHAP v2,2021,181,Linares,Linares,Maule,-35.837,-71.5929,29.7,32.0
+LGHAP v2,2021,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,20.8,27.0
+LGHAP v2,2021,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,28.4,23.0
+LGHAP v2,2021,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,20.7,19.0
+LGHAP v2,2021,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,29.0,23.0
+LGHAP v2,2021,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,16.1,20.0
+LGHAP v2,2021,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,20.9,19.0
+LGHAP v2,2021,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,23.6,20.0
+LGHAP v2,2021,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.7,18.0
+LGHAP v2,2021,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.4,18.0
+LGHAP v2,2021,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,26.0,17.0
+LGHAP v2,2021,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.4,16.0
+LGHAP v2,2021,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.4,20.0
+LGHAP v2,2021,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,14.3,18.0
+LGHAP v2,2021,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.2,19.0
+LGHAP v2,2021,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,14.9,22.0
+LGHAP v2,2021,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,19.1,23.0
+LGHAP v2,2021,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.7,20.0
+LGHAP v2,2021,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,24.1,19.0
+LGHAP v2,2021,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,18.1,19.0
+LGHAP v2,2021,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,25.8,19.0
+LGHAP v2,2021,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,15.1,21.0
+LGHAP v2,2021,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.3,16.0
+LGHAP v2,2021,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,27.4,15.0
+LGHAP v2,2021,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.9,19.0
+LGHAP v2,2021,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,26.1,14.0
+LGHAP v2,2021,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,44.3,17.0
+LGHAP v2,2021,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,19.0,21.0
+LGHAP v2,2021,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.8,19.0
+LGHAP v2,2021,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.7,16.0
+LGHAP v2,2021,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.4,22.0
+LGHAP v2,2021,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,26.5,19.0
+LGHAP v2,2021,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.8,18.0
+LGHAP v2,2021,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,35.8,21.0
+LGHAP v2,2021,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,31.9,22.0
+LGHAP v2,2021,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,25.2,21.0
+LGHAP v2,2021,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,24.0,22.0
+LGHAP v2,2021,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,23.0,30.0
+LGHAP v2,2021,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,37.0,35.0
+LGHAP v2,2021,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,33.9,35.0
+LGHAP v2,2021,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.4,21.0
+SatPM V6.GL.03,2019,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.1,12.0
+SatPM V6.GL.03,2019,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.5,12.8
+SatPM V6.GL.03,2019,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,15.1,20.3
+SatPM V6.GL.03,2019,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.2,7.2
+SatPM V6.GL.03,2019,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.1,8.4
+SatPM V6.GL.03,2019,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,5.3,8.6
+SatPM V6.GL.03,2019,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,9.5,6.9
+SatPM V6.GL.03,2019,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,11.9,14.4
+SatPM V6.GL.03,2019,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,12.2,13.3
+SatPM V6.GL.03,2019,205,EME F,Huasco,Atacama,-28.4664,-71.2216,11.1,11.9
+SatPM V6.GL.03,2019,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,14.3,11.9
+SatPM V6.GL.03,2019,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,9.2,11.9
+SatPM V6.GL.03,2019,175,EME M,Huasco,Atacama,-28.4703,-71.2188,9.8,11.6
+SatPM V6.GL.03,2019,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,13.3,12.1
+SatPM V6.GL.03,2019,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,11.9,12.8
+SatPM V6.GL.03,2019,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,15.8,15.2
+SatPM V6.GL.03,2019,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.2,14.2
+SatPM V6.GL.03,2019,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.7,13.1
+SatPM V6.GL.03,2019,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,18.5
+SatPM V6.GL.03,2019,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,14.0,15.9
+SatPM V6.GL.03,2019,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.2,15.9
+SatPM V6.GL.03,2019,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.0,15.0
+SatPM V6.GL.03,2019,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.0,15.7
+SatPM V6.GL.03,2019,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,24.1,25.0
+SatPM V6.GL.03,2019,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,20.1,20.1
+SatPM V6.GL.03,2019,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,25.9,24.5
+SatPM V6.GL.03,2019,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,30.2,24.9
+SatPM V6.GL.03,2019,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,27.2,25.2
+SatPM V6.GL.03,2019,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,25.5,24.1
+SatPM V6.GL.03,2019,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,25.3,24.7
+SatPM V6.GL.03,2019,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,25.2,23.6
+SatPM V6.GL.03,2019,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.4,24.6
+SatPM V6.GL.03,2019,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.4,23.3
+SatPM V6.GL.03,2019,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,22.0,19.2
+SatPM V6.GL.03,2019,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,26.8,24.6
+SatPM V6.GL.03,2019,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.5,23.4
+SatPM V6.GL.03,2019,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,23.6,21.6
+SatPM V6.GL.03,2019,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,20.3,20.1
+SatPM V6.GL.03,2019,269,Curicó,Curicó,Maule,-34.9749,-71.234,24.5,20.3
+SatPM V6.GL.03,2019,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.1,19.2
+SatPM V6.GL.03,2019,276,La Florida,Talca,Maule,-35.4352,-71.6781,23.8,19.4
+SatPM V6.GL.03,2019,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,19.8,19.1
+SatPM V6.GL.03,2019,181,Linares,Linares,Maule,-35.837,-71.5929,27.8,18.7
+SatPM V6.GL.03,2019,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,14.7,18.7
+SatPM V6.GL.03,2019,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,31.4,19.1
+SatPM V6.GL.03,2019,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.5,15.2
+SatPM V6.GL.03,2019,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,21.0,15.5
+SatPM V6.GL.03,2019,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,21.5,15.5
+SatPM V6.GL.03,2019,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.2,16.0
+SatPM V6.GL.03,2019,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.8,15.0
+SatPM V6.GL.03,2019,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,15.0
+SatPM V6.GL.03,2019,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.7,15.3
+SatPM V6.GL.03,2019,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.6,15.3
+SatPM V6.GL.03,2019,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,13.1,14.7
+SatPM V6.GL.03,2019,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.5,14.4
+SatPM V6.GL.03,2019,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.5,14.9
+SatPM V6.GL.03,2019,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,11.7,14.9
+SatPM V6.GL.03,2019,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,15.3,19.2
+SatPM V6.GL.03,2019,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,29.5,20.1
+SatPM V6.GL.03,2019,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,22.1,13.5
+SatPM V6.GL.03,2019,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.3,22.9
+SatPM V6.GL.03,2019,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,22.9,22.9
+SatPM V6.GL.03,2019,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.3,23.2
+SatPM V6.GL.03,2019,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,17.9
+SatPM V6.GL.03,2019,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.5,18.2
+SatPM V6.GL.03,2019,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,24.5,17.3
+SatPM V6.GL.03,2019,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.4,19.9
+SatPM V6.GL.03,2019,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.7,17.5
+SatPM V6.GL.03,2019,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.2,17.4
+SatPM V6.GL.03,2019,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.7,24.1
+SatPM V6.GL.03,2019,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,40.9,35.7
+SatPM V6.GL.03,2019,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,39.2,35.6
+SatPM V6.GL.03,2019,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,4.8
+SatPM V6.GL.03,2020,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.8,11.5
+SatPM V6.GL.03,2020,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,10.3,13.5
+SatPM V6.GL.03,2020,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,10.7,14.2
+SatPM V6.GL.03,2020,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,14.2,14.3
+SatPM V6.GL.03,2020,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.5,9.0
+SatPM V6.GL.03,2020,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.6,9.8
+SatPM V6.GL.03,2020,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.3,9.9
+SatPM V6.GL.03,2020,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.8,9.8
+SatPM V6.GL.03,2020,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,8.9,7.2
+SatPM V6.GL.03,2020,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,9.4,12.2
+SatPM V6.GL.03,2020,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.5,11.3
+SatPM V6.GL.03,2020,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.2,11.0
+SatPM V6.GL.03,2020,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,9.4,11.0
+SatPM V6.GL.03,2020,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.6,11.2
+SatPM V6.GL.03,2020,175,EME M,Huasco,Atacama,-28.4703,-71.2188,8.9,11.3
+SatPM V6.GL.03,2020,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,12.0
+SatPM V6.GL.03,2020,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,10.6,11.6
+SatPM V6.GL.03,2020,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.7,8.9
+SatPM V6.GL.03,2020,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,13.6,14.3
+SatPM V6.GL.03,2020,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,14.5,13.9
+SatPM V6.GL.03,2020,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,11.2,13.1
+SatPM V6.GL.03,2020,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,14.5
+SatPM V6.GL.03,2020,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.5,15.0
+SatPM V6.GL.03,2020,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,15.7,13.9
+SatPM V6.GL.03,2020,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,18.2,14.9
+SatPM V6.GL.03,2020,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,10.2,15.3
+SatPM V6.GL.03,2020,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.3,15.3
+SatPM V6.GL.03,2020,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,15.5,14.3
+SatPM V6.GL.03,2020,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,12.3,14.4
+SatPM V6.GL.03,2020,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,12.9,14.7
+SatPM V6.GL.03,2020,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,22.6,21.6
+SatPM V6.GL.03,2020,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,15.5,18.2
+SatPM V6.GL.03,2020,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,22.4,22.7
+SatPM V6.GL.03,2020,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,27.6,21.7
+SatPM V6.GL.03,2020,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,24.2,21.4
+SatPM V6.GL.03,2020,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,21.3,22.5
+SatPM V6.GL.03,2020,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,23.2,22.3
+SatPM V6.GL.03,2020,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,21.0,22.6
+SatPM V6.GL.03,2020,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,26.5,22.3
+SatPM V6.GL.03,2020,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.9,22.1
+SatPM V6.GL.03,2020,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,25.1,23.9
+SatPM V6.GL.03,2020,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,23.0,23.3
+SatPM V6.GL.03,2020,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.6,20.2
+SatPM V6.GL.03,2020,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,27.6,19.2
+SatPM V6.GL.03,2020,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.7,19.2
+SatPM V6.GL.03,2020,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,15.0,18.2
+SatPM V6.GL.03,2020,276,La Florida,Talca,Maule,-35.4352,-71.6781,26.5,17.7
+SatPM V6.GL.03,2020,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,16.7,18.3
+SatPM V6.GL.03,2020,181,Linares,Linares,Maule,-35.837,-71.5929,26.9,17.1
+SatPM V6.GL.03,2020,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,12.8,17.2
+SatPM V6.GL.03,2020,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,26.1,17.4
+SatPM V6.GL.03,2020,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,13.5,14.3
+SatPM V6.GL.03,2020,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,19.8,13.4
+SatPM V6.GL.03,2020,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,20.1,13.6
+SatPM V6.GL.03,2020,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,13.7
+SatPM V6.GL.03,2020,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.0,13.7
+SatPM V6.GL.03,2020,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,13.9
+SatPM V6.GL.03,2020,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.6,15.1
+SatPM V6.GL.03,2020,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.3,14.5
+SatPM V6.GL.03,2020,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,16.6,14.3
+SatPM V6.GL.03,2020,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,19.0,14.3
+SatPM V6.GL.03,2020,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,35.7,15.1
+SatPM V6.GL.03,2020,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,17.9,15.3
+SatPM V6.GL.03,2020,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.7,17.3
+SatPM V6.GL.03,2020,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.8,18.3
+SatPM V6.GL.03,2020,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,17.6,13.8
+SatPM V6.GL.03,2020,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,29.1,17.0
+SatPM V6.GL.03,2020,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,43.9,16.9
+SatPM V6.GL.03,2020,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,17.5,18.0
+SatPM V6.GL.03,2020,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.2,17.8
+SatPM V6.GL.03,2020,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,36.3,17.6
+SatPM V6.GL.03,2020,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,16.8
+SatPM V6.GL.03,2020,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.4,16.5
+SatPM V6.GL.03,2020,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.3,16.4
+SatPM V6.GL.03,2020,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.5,17.5
+SatPM V6.GL.03,2020,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,24.9,16.3
+SatPM V6.GL.03,2020,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.0,14.5
+SatPM V6.GL.03,2020,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.9,22.8
+SatPM V6.GL.03,2020,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,39.5,33.9
+SatPM V6.GL.03,2020,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,38.1,33.9
+SatPM V6.GL.03,2020,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,8.8
+SatPM V6.GL.03,2021,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.4,12.4
+SatPM V6.GL.03,2021,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.9,14.1
+SatPM V6.GL.03,2021,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,8.1,17.6
+SatPM V6.GL.03,2021,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,16.8,17.2
+SatPM V6.GL.03,2021,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.6,18.2
+SatPM V6.GL.03,2021,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,10.8,10.6
+SatPM V6.GL.03,2021,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.5,11.3
+SatPM V6.GL.03,2021,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.9,10.9
+SatPM V6.GL.03,2021,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.4,10.8
+SatPM V6.GL.03,2021,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,5.7,8.1
+SatPM V6.GL.03,2021,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.6,13.3
+SatPM V6.GL.03,2021,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.9,12.4
+SatPM V6.GL.03,2021,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.3,15.6
+SatPM V6.GL.03,2021,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,7.4,15.6
+SatPM V6.GL.03,2021,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.7,15.5
+SatPM V6.GL.03,2021,175,EME M,Huasco,Atacama,-28.4703,-71.2188,6.9,14.9
+SatPM V6.GL.03,2021,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,11.5,13.6
+SatPM V6.GL.03,2021,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,12.1,14.7
+SatPM V6.GL.03,2021,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.5,7.4
+SatPM V6.GL.03,2021,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,16.3,17.5
+SatPM V6.GL.03,2021,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,16.4,16.8
+SatPM V6.GL.03,2021,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.0,15.2
+SatPM V6.GL.03,2021,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.0,19.7
+SatPM V6.GL.03,2021,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.8,19.8
+SatPM V6.GL.03,2021,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,14.8,15.8
+SatPM V6.GL.03,2021,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,19.4,17.6
+SatPM V6.GL.03,2021,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.4,18.8
+SatPM V6.GL.03,2021,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,13.3,18.8
+SatPM V6.GL.03,2021,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,17.1,16.5
+SatPM V6.GL.03,2021,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.5,17.8
+SatPM V6.GL.03,2021,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.2,18.6
+SatPM V6.GL.03,2021,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,25.5,27.3
+SatPM V6.GL.03,2021,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.1,20.8
+SatPM V6.GL.03,2021,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,28.8,25.7
+SatPM V6.GL.03,2021,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,26.7,25.9
+SatPM V6.GL.03,2021,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,23.0,26.2
+SatPM V6.GL.03,2021,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,23.8,26.3
+SatPM V6.GL.03,2021,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,30.1,26.3
+SatPM V6.GL.03,2021,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,22.2,26.9
+SatPM V6.GL.03,2021,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,24.9,30.1
+SatPM V6.GL.03,2021,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,26.0,28.9
+SatPM V6.GL.03,2021,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,18.9,25.3
+SatPM V6.GL.03,2021,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,22.6,22.8
+SatPM V6.GL.03,2021,269,Curicó,Curicó,Maule,-34.9749,-71.234,25.9,24.3
+SatPM V6.GL.03,2021,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.3,23.3
+SatPM V6.GL.03,2021,276,La Florida,Talca,Maule,-35.4352,-71.6781,29.8,22.3
+SatPM V6.GL.03,2021,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,20.9,23.7
+SatPM V6.GL.03,2021,181,Linares,Linares,Maule,-35.837,-71.5929,29.7,23.6
+SatPM V6.GL.03,2021,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,20.8,20.4
+SatPM V6.GL.03,2021,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,28.4,19.5
+SatPM V6.GL.03,2021,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,20.7,23.8
+SatPM V6.GL.03,2021,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,29.0,24.0
+SatPM V6.GL.03,2021,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,16.1,19.9
+SatPM V6.GL.03,2021,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,20.9,20.9
+SatPM V6.GL.03,2021,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,23.6,20.6
+SatPM V6.GL.03,2021,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.7,21.1
+SatPM V6.GL.03,2021,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.4,18.9
+SatPM V6.GL.03,2021,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,26.0,19.0
+SatPM V6.GL.03,2021,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.4,19.4
+SatPM V6.GL.03,2021,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.4,19.3
+SatPM V6.GL.03,2021,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,14.3,19.3
+SatPM V6.GL.03,2021,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.2,17.1
+SatPM V6.GL.03,2021,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,14.9,20.6
+SatPM V6.GL.03,2021,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,19.1,20.9
+SatPM V6.GL.03,2021,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.7,16.9
+SatPM V6.GL.03,2021,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,24.1,21.5
+SatPM V6.GL.03,2021,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,18.1,22.1
+SatPM V6.GL.03,2021,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,25.8,20.2
+SatPM V6.GL.03,2021,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,15.1,18.5
+SatPM V6.GL.03,2021,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.3,22.7
+SatPM V6.GL.03,2021,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,27.4,23.3
+SatPM V6.GL.03,2021,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.9,14.9
+SatPM V6.GL.03,2021,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,26.1,20.8
+SatPM V6.GL.03,2021,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,44.3,21.0
+SatPM V6.GL.03,2021,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,19.0,24.6
+SatPM V6.GL.03,2021,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.8,24.6
+SatPM V6.GL.03,2021,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.7,24.8
+SatPM V6.GL.03,2021,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.4,23.8
+SatPM V6.GL.03,2021,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,26.5,23.5
+SatPM V6.GL.03,2021,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.8,22.3
+SatPM V6.GL.03,2021,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,35.8,28.6
+SatPM V6.GL.03,2021,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,31.9,21.8
+SatPM V6.GL.03,2021,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,25.2,18.6
+SatPM V6.GL.03,2021,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,24.0,18.2
+SatPM V6.GL.03,2021,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,23.0,25.8
+SatPM V6.GL.03,2021,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,37.0,35.0
+SatPM V6.GL.03,2021,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,33.9,34.7
+SatPM V6.GL.03,2021,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.4,5.9
+SatPM V6.GL.03,2022,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.6,13.8
+SatPM V6.GL.03,2022,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,13.2,18.0
+SatPM V6.GL.03,2022,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,6.4,20.5
+SatPM V6.GL.03,2022,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,14.3,19.9
+SatPM V6.GL.03,2022,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,12.8,21.6
+SatPM V6.GL.03,2022,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,9.5,9.7
+SatPM V6.GL.03,2022,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,7.5,10.9
+SatPM V6.GL.03,2022,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.6,10.7
+SatPM V6.GL.03,2022,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,5.3,10.7
+SatPM V6.GL.03,2022,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,6.2,9.6
+SatPM V6.GL.03,2022,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.7,14.5
+SatPM V6.GL.03,2022,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,10.0,14.6
+SatPM V6.GL.03,2022,205,EME F,Huasco,Atacama,-28.4664,-71.2216,15.1,16.3
+SatPM V6.GL.03,2022,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,6.4,16.3
+SatPM V6.GL.03,2022,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,7.4,16.1
+SatPM V6.GL.03,2022,175,EME M,Huasco,Atacama,-28.4703,-71.2188,6.3,15.9
+SatPM V6.GL.03,2022,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.8,14.5
+SatPM V6.GL.03,2022,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,10.6,15.1
+SatPM V6.GL.03,2022,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.7,6.3
+SatPM V6.GL.03,2022,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,14.6,21.2
+SatPM V6.GL.03,2022,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.5,19.4
+SatPM V6.GL.03,2022,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,11.4,16.8
+SatPM V6.GL.03,2022,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,13.3,24.4
+SatPM V6.GL.03,2022,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,18.8,24.6
+SatPM V6.GL.03,2022,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,12.0,17.8
+SatPM V6.GL.03,2022,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,16.8,17.7
+SatPM V6.GL.03,2022,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,13.4,20.9
+SatPM V6.GL.03,2022,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.0,20.9
+SatPM V6.GL.03,2022,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,17.0,16.5
+SatPM V6.GL.03,2022,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,13.4,19.2
+SatPM V6.GL.03,2022,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,13.8,20.9
+SatPM V6.GL.03,2022,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,24.8,27.5
+SatPM V6.GL.03,2022,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.6,22.2
+SatPM V6.GL.03,2022,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,28.4,27.6
+SatPM V6.GL.03,2022,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,25.1,27.5
+SatPM V6.GL.03,2022,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,23.7,28.3
+SatPM V6.GL.03,2022,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,25.7,26.9
+SatPM V6.GL.03,2022,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.6,27.6
+SatPM V6.GL.03,2022,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.7,25.9
+SatPM V6.GL.03,2022,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,23.7,19.8
+SatPM V6.GL.03,2022,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,29.3,28.5
+SatPM V6.GL.03,2022,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.7,28.5
+SatPM V6.GL.03,2022,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.8,26.4
+SatPM V6.GL.03,2022,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,22.9,25.0
+SatPM V6.GL.03,2022,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.4,25.6
+SatPM V6.GL.03,2022,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,15.0,22.5
+SatPM V6.GL.03,2022,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.1,24.1
+SatPM V6.GL.03,2022,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,17.2,25.8
+SatPM V6.GL.03,2022,181,Linares,Linares,Maule,-35.837,-71.5929,25.9,23.2
+SatPM V6.GL.03,2022,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,16.1,20.2
+SatPM V6.GL.03,2022,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,21.7,18.8
+SatPM V6.GL.03,2022,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,16.0,23.4
+SatPM V6.GL.03,2022,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,25.7,24.3
+SatPM V6.GL.03,2022,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.3,19.2
+SatPM V6.GL.03,2022,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,17.8,19.6
+SatPM V6.GL.03,2022,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,23.6,19.2
+SatPM V6.GL.03,2022,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,19.5
+SatPM V6.GL.03,2022,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,14.4,19.1
+SatPM V6.GL.03,2022,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,28.1,19.9
+SatPM V6.GL.03,2022,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.5,19.5
+SatPM V6.GL.03,2022,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.6,20.9
+SatPM V6.GL.03,2022,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,13.7,20.7
+SatPM V6.GL.03,2022,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,15.6,17.3
+SatPM V6.GL.03,2022,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,11.0,19.4
+SatPM V6.GL.03,2022,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,16.8,18.9
+SatPM V6.GL.03,2022,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,20.0,16.7
+SatPM V6.GL.03,2022,285,Lagunillas,Coronel,Biobío,-36.9845,-73.1532,20.7,19.4
+SatPM V6.GL.03,2022,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,28.7,20.1
+SatPM V6.GL.03,2022,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,14.8,20.9
+SatPM V6.GL.03,2022,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,25.6,19.0
+SatPM V6.GL.03,2022,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,12.7,18.4
+SatPM V6.GL.03,2022,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,12.1,23.0
+SatPM V6.GL.03,2022,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,24.8,24.5
+SatPM V6.GL.03,2022,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.2,16.5
+SatPM V6.GL.03,2022,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,16.2,21.8
+SatPM V6.GL.03,2022,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,36.6,22.1
+SatPM V6.GL.03,2022,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.9,23.7
+SatPM V6.GL.03,2022,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.2,25.5
+SatPM V6.GL.03,2022,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,36.3,27.6
+SatPM V6.GL.03,2022,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.2,23.1
+SatPM V6.GL.03,2022,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,28.7,26.1
+SatPM V6.GL.03,2022,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,27.5,23.4
+SatPM V6.GL.03,2022,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,39.4,30.9
+SatPM V6.GL.03,2022,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,37.2,25.1
+SatPM V6.GL.03,2022,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.8,21.9
+SatPM V6.GL.03,2022,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.4,20.8
+SatPM V6.GL.03,2022,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,24.3,30.5
+SatPM V6.GL.03,2022,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,41.4,35.6
+SatPM V6.GL.03,2022,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,36.9,35.8
+SatPM V6.GL.03,2022,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.0,5.1
+SatPM V6.GL.03,2023,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,10.6,13.1
+SatPM V6.GL.03,2023,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,9.3,14.7
+SatPM V6.GL.03,2023,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,5.2,20.9
+SatPM V6.GL.03,2023,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,13.6,19.3
+SatPM V6.GL.03,2023,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.5,22.5
+SatPM V6.GL.03,2023,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,9.3,10.5
+SatPM V6.GL.03,2023,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,7.3,11.5
+SatPM V6.GL.03,2023,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.0,11.6
+SatPM V6.GL.03,2023,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,6.1,11.4
+SatPM V6.GL.03,2023,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,8.0,11.5
+SatPM V6.GL.03,2023,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,11.4,14.7
+SatPM V6.GL.03,2023,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,10.5,13.7
+SatPM V6.GL.03,2023,205,EME F,Huasco,Atacama,-28.4664,-71.2216,19.0,18.2
+SatPM V6.GL.03,2023,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,11.2,18.2
+SatPM V6.GL.03,2023,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,7.3,17.9
+SatPM V6.GL.03,2023,175,EME M,Huasco,Atacama,-28.4703,-71.2188,8.1,16.8
+SatPM V6.GL.03,2023,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,14.9
+SatPM V6.GL.03,2023,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,12.1,16.4
+SatPM V6.GL.03,2023,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.6,10.7
+SatPM V6.GL.03,2023,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,18.3,20.9
+SatPM V6.GL.03,2023,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,14.8,19.7
+SatPM V6.GL.03,2023,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,13.6,17.9
+SatPM V6.GL.03,2023,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,12.8,23.6
+SatPM V6.GL.03,2023,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,17.4,23.1
+SatPM V6.GL.03,2023,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,11.2,18.8
+SatPM V6.GL.03,2023,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,16.2,18.9
+SatPM V6.GL.03,2023,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.1,20.2
+SatPM V6.GL.03,2023,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,12.4,20.2
+SatPM V6.GL.03,2023,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,16.8,18.4
+SatPM V6.GL.03,2023,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,11.8,18.2
+SatPM V6.GL.03,2023,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,15.0,20.3
+SatPM V6.GL.03,2023,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,22.8,27.1
+SatPM V6.GL.03,2023,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,19.1,21.9
+SatPM V6.GL.03,2023,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,26.5,27.8
+SatPM V6.GL.03,2023,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,25.1,27.2
+SatPM V6.GL.03,2023,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,22.9,27.9
+SatPM V6.GL.03,2023,290,Cerrillos II,Cerrillos,Metropolitana,-33.4946,-70.6933,25.0,28.0
+SatPM V6.GL.03,2023,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,24.5,26.7
+SatPM V6.GL.03,2023,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.1,27.4
+SatPM V6.GL.03,2023,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.1,26.2
+SatPM V6.GL.03,2023,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,21.6,22.4
+SatPM V6.GL.03,2023,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,22.9,29.7
+SatPM V6.GL.03,2023,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.3,29.4
+SatPM V6.GL.03,2023,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,20.6,27.4
+SatPM V6.GL.03,2023,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,24.1,25.9
+SatPM V6.GL.03,2023,269,Curicó,Curicó,Maule,-34.9749,-71.234,23.0,26.2
+SatPM V6.GL.03,2023,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,16.2,23.4
+SatPM V6.GL.03,2023,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.6,24.0
+SatPM V6.GL.03,2023,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,16.8,25.5
+SatPM V6.GL.03,2023,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,17.2,24.0
+SatPM V6.GL.03,2023,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,27.4,22.6
+SatPM V6.GL.03,2023,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,18.7,26.0
+SatPM V6.GL.03,2023,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,29.2,26.2
+SatPM V6.GL.03,2023,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.9,20.3
+SatPM V6.GL.03,2023,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,18.4,20.7
+SatPM V6.GL.03,2023,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,19.7,21.1
+SatPM V6.GL.03,2023,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.7,22.7
+SatPM V6.GL.03,2023,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.3,21.1
+SatPM V6.GL.03,2023,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,27.2,21.4
+SatPM V6.GL.03,2023,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,12.0,22.6
+SatPM V6.GL.03,2023,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,11.9,21.8
+SatPM V6.GL.03,2023,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.3,17.2
+SatPM V6.GL.03,2023,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,9.8,20.8
+SatPM V6.GL.03,2023,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,15.3,21.2
+SatPM V6.GL.03,2023,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,23.5,18.9
+SatPM V6.GL.03,2023,285,Lagunillas,Coronel,Biobío,-36.9845,-73.1532,22.9,21.2
+SatPM V6.GL.03,2023,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,31.3,21.0
+SatPM V6.GL.03,2023,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,16.2,21.6
+SatPM V6.GL.03,2023,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,10.9,17.7
+SatPM V6.GL.03,2023,119,Laja,Laja,Biobío,-37.2678,-72.7109,28.8,22.4
+SatPM V6.GL.03,2023,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,14.4,25.3
+SatPM V6.GL.03,2023,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.4,26.7
+SatPM V6.GL.03,2023,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.9,14.8
+SatPM V6.GL.03,2023,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,29.4,23.9
+SatPM V6.GL.03,2023,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,42.8,24.9
+SatPM V6.GL.03,2023,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.6,24.9
+SatPM V6.GL.03,2023,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,21.1,25.5
+SatPM V6.GL.03,2023,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,32.9,28.0
+SatPM V6.GL.03,2023,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.5,22.9
+SatPM V6.GL.03,2023,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,20.6,18.2
+SatPM V6.GL.03,2023,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,29.9,29.1
+SatPM V6.GL.03,2023,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,30.3,19.0
+SatPM V6.GL.03,2023,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,21.8,16.0
+SatPM V6.GL.03,2023,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,19.9,17.9
+SatPM V6.GL.03,2023,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,18.6,21.2
+SatPM V6.GL.03,2023,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,39.1,35.3
+SatPM V6.GL.03,2023,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,35.4,34.7
+SatPM V6.GL.03,2023,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,3.8,3.1
+SatPM V6.GL.03,2024,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,9.9,13.2
+SatPM V6.GL.03,2024,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,7.2,13.6
+SatPM V6.GL.03,2024,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,5.6,19.1
+SatPM V6.GL.03,2024,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,30.5,18.4
+SatPM V6.GL.03,2024,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.4,20.7
+SatPM V6.GL.03,2024,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.2,11.4
+SatPM V6.GL.03,2024,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,9.3,12.0
+SatPM V6.GL.03,2024,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.8,12.4
+SatPM V6.GL.03,2024,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,6.6,12.1
+SatPM V6.GL.03,2024,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,7.8,9.3
+SatPM V6.GL.03,2024,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.9,17.5
+SatPM V6.GL.03,2024,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,9.1,12.9
+SatPM V6.GL.03,2024,205,EME F,Huasco,Atacama,-28.4664,-71.2216,12.7,16.7
+SatPM V6.GL.03,2024,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,7.2,16.7
+SatPM V6.GL.03,2024,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,5.8,16.2
+SatPM V6.GL.03,2024,175,EME M,Huasco,Atacama,-28.4703,-71.2188,7.7,15.6
+SatPM V6.GL.03,2024,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,9.2,14.8
+SatPM V6.GL.03,2024,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,9.6,16.3
+SatPM V6.GL.03,2024,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.5,10.0
+SatPM V6.GL.03,2024,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,18.4,20.3
+SatPM V6.GL.03,2024,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.3,19.1
+SatPM V6.GL.03,2024,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.6,16.2
+SatPM V6.GL.03,2024,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,15.3,23.2
+SatPM V6.GL.03,2024,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,15.6,23.1
+SatPM V6.GL.03,2024,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,11.4,18.2
+SatPM V6.GL.03,2024,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,17.1,16.0
+SatPM V6.GL.03,2024,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.0,20.9
+SatPM V6.GL.03,2024,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,18.7,14.9
+SatPM V6.GL.03,2024,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,12.2,20.6
+SatPM V6.GL.03,2024,297,Quilpué Gimnasio,Quilpué,Valparaíso,-33.0475,-71.439,14.0,17.3
+SatPM V6.GL.03,2024,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,20.8,25.9
+SatPM V6.GL.03,2024,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,17.5,21.0
+SatPM V6.GL.03,2024,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,24.8,25.2
+SatPM V6.GL.03,2024,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,23.6,24.9
+SatPM V6.GL.03,2024,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,20.2,26.3
+SatPM V6.GL.03,2024,290,Cerrillos II,Cerrillos,Metropolitana,-33.4946,-70.6933,23.9,25.9
+SatPM V6.GL.03,2024,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,21.8,26.4
+SatPM V6.GL.03,2024,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,26.2,25.8
+SatPM V6.GL.03,2024,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,19.7,26.0
+SatPM V6.GL.03,2024,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,19.8,18.2
+SatPM V6.GL.03,2024,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,23.9,26.8
+SatPM V6.GL.03,2024,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,21.1,26.7
+SatPM V6.GL.03,2024,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.8,24.4
+SatPM V6.GL.03,2024,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,18.9,22.7
+SatPM V6.GL.03,2024,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.3,23.8
+SatPM V6.GL.03,2024,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,14.0,22.2
+SatPM V6.GL.03,2024,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.1,21.8
+SatPM V6.GL.03,2024,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,17.3,22.5
+SatPM V6.GL.03,2024,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,15.6,19.7
+SatPM V6.GL.03,2024,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,17.8,22.6
+SatPM V6.GL.03,2024,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,25.3,23.1
+SatPM V6.GL.03,2024,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.2,19.5
+SatPM V6.GL.03,2024,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,20.4,20.8
+SatPM V6.GL.03,2024,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,24.9,21.0
+SatPM V6.GL.03,2024,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,21.7
+SatPM V6.GL.03,2024,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.5,19.1
+SatPM V6.GL.03,2024,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,31.9,18.9
+SatPM V6.GL.03,2024,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.6,19.2
+SatPM V6.GL.03,2024,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.8,19.0
+SatPM V6.GL.03,2024,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,15.5,16.9
+SatPM V6.GL.03,2024,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,18.9,20.4
+SatPM V6.GL.03,2024,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.6,17.3
+SatPM V6.GL.03,2024,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,32.5,20.6
+SatPM V6.GL.03,2024,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,16.1,21.1
+SatPM V6.GL.03,2024,119,Laja,Laja,Biobío,-37.2678,-72.7109,21.7,19.6
+SatPM V6.GL.03,2024,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,12.0,23.1
+SatPM V6.GL.03,2024,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,24.7,24.0
+SatPM V6.GL.03,2024,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,23.9,16.9
+SatPM V6.GL.03,2024,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,25.3,22.2
+SatPM V6.GL.03,2024,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,47.7,22.5
+SatPM V6.GL.03,2024,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,17.5,24.1
+SatPM V6.GL.03,2024,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,24.0,23.8
+SatPM V6.GL.03,2024,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,27.2,23.8
+SatPM V6.GL.03,2024,304,Villarrica,Villarrica,La Araucanía,-39.2895,-72.2224,31.1,20.6
+SatPM V6.GL.03,2024,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,23.3,21.4
+SatPM V6.GL.03,2024,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,23.7,23.4
+SatPM V6.GL.03,2024,298,Universidad de Los Lagos,Osorno,Los Lagos,-40.5818,-73.173,42.7,23.8
+SatPM V6.GL.03,2024,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,29.9,24.5
+SatPM V6.GL.03,2024,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,31.1,23.7
+SatPM V6.GL.03,2024,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.0,21.8
+SatPM V6.GL.03,2024,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,20.0,20.6
+SatPM V6.GL.03,2024,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,20.3,31.7
+SatPM V6.GL.03,2024,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,41.4,35.5
+SatPM V6.GL.03,2024,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,41.5,35.5
+SatPM V6.GL.03,2024,296,Cochrane,Cochrane,Aysén,-47.2548,-72.5714,45.8,37.0
+SatPM V6.GL.03,2024,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.5,7.7
+SatPM V5.GL.07.02,2019,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.1,11.0
+SatPM V5.GL.07.02,2019,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.5,12.8
+SatPM V5.GL.07.02,2019,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,15.1,20.7
+SatPM V5.GL.07.02,2019,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.2,8.9
+SatPM V5.GL.07.02,2019,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.1,9.6
+SatPM V5.GL.07.02,2019,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,5.3,9.7
+SatPM V5.GL.07.02,2019,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,9.5,7.9
+SatPM V5.GL.07.02,2019,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,11.9,15.6
+SatPM V5.GL.07.02,2019,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,12.2,11.1
+SatPM V5.GL.07.02,2019,205,EME F,Huasco,Atacama,-28.4664,-71.2216,11.1,10.9
+SatPM V5.GL.07.02,2019,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,14.3,10.9
+SatPM V5.GL.07.02,2019,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,9.2,11.0
+SatPM V5.GL.07.02,2019,175,EME M,Huasco,Atacama,-28.4703,-71.2188,9.8,10.8
+SatPM V5.GL.07.02,2019,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,13.3,14.4
+SatPM V5.GL.07.02,2019,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,11.9,13.3
+SatPM V5.GL.07.02,2019,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,15.8,13.5
+SatPM V5.GL.07.02,2019,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.2,13.4
+SatPM V5.GL.07.02,2019,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.7,12.7
+SatPM V5.GL.07.02,2019,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,14.4
+SatPM V5.GL.07.02,2019,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,14.0,13.9
+SatPM V5.GL.07.02,2019,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.2,13.9
+SatPM V5.GL.07.02,2019,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.0,12.4
+SatPM V5.GL.07.02,2019,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.0,14.0
+SatPM V5.GL.07.02,2019,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,24.1,25.4
+SatPM V5.GL.07.02,2019,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,20.1,22.7
+SatPM V5.GL.07.02,2019,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,25.9,26.3
+SatPM V5.GL.07.02,2019,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,30.2,26.0
+SatPM V5.GL.07.02,2019,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,27.2,25.3
+SatPM V5.GL.07.02,2019,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,25.5,26.3
+SatPM V5.GL.07.02,2019,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,25.3,26.0
+SatPM V5.GL.07.02,2019,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,25.2,25.2
+SatPM V5.GL.07.02,2019,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.4,25.0
+SatPM V5.GL.07.02,2019,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.4,22.0
+SatPM V5.GL.07.02,2019,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,22.0,18.5
+SatPM V5.GL.07.02,2019,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,26.8,21.2
+SatPM V5.GL.07.02,2019,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.5,20.9
+SatPM V5.GL.07.02,2019,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,23.6,20.8
+SatPM V5.GL.07.02,2019,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,20.3,18.8
+SatPM V5.GL.07.02,2019,269,Curicó,Curicó,Maule,-34.9749,-71.234,24.5,20.0
+SatPM V5.GL.07.02,2019,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.1,18.2
+SatPM V5.GL.07.02,2019,276,La Florida,Talca,Maule,-35.4352,-71.6781,23.8,18.8
+SatPM V5.GL.07.02,2019,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,19.8,18.7
+SatPM V5.GL.07.02,2019,181,Linares,Linares,Maule,-35.837,-71.5929,27.8,21.1
+SatPM V5.GL.07.02,2019,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,14.7,20.4
+SatPM V5.GL.07.02,2019,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,31.4,20.0
+SatPM V5.GL.07.02,2019,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.5,17.5
+SatPM V5.GL.07.02,2019,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,21.0,17.3
+SatPM V5.GL.07.02,2019,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,21.5,17.4
+SatPM V5.GL.07.02,2019,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.2,17.1
+SatPM V5.GL.07.02,2019,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.8,16.8
+SatPM V5.GL.07.02,2019,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,17.2
+SatPM V5.GL.07.02,2019,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.7,16.6
+SatPM V5.GL.07.02,2019,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.6,17.6
+SatPM V5.GL.07.02,2019,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,13.1,17.3
+SatPM V5.GL.07.02,2019,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.5,17.0
+SatPM V5.GL.07.02,2019,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.5,18.0
+SatPM V5.GL.07.02,2019,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,11.7,18.4
+SatPM V5.GL.07.02,2019,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,15.3,18.0
+SatPM V5.GL.07.02,2019,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,29.5,19.0
+SatPM V5.GL.07.02,2019,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,22.1,17.2
+SatPM V5.GL.07.02,2019,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.3,24.6
+SatPM V5.GL.07.02,2019,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,22.9,25.3
+SatPM V5.GL.07.02,2019,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.3,26.0
+SatPM V5.GL.07.02,2019,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,25.5
+SatPM V5.GL.07.02,2019,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.5,23.6
+SatPM V5.GL.07.02,2019,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,24.5,25.6
+SatPM V5.GL.07.02,2019,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.4,27.6
+SatPM V5.GL.07.02,2019,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.7,21.8
+SatPM V5.GL.07.02,2019,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.2,23.9
+SatPM V5.GL.07.02,2019,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.7,25.2
+SatPM V5.GL.07.02,2019,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,40.9,29.5
+SatPM V5.GL.07.02,2019,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,39.2,29.6
+SatPM V5.GL.07.02,2019,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,9.8
+SatPM V5.GL.07.02,2020,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.8,8.6
+SatPM V5.GL.07.02,2020,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,10.3,10.1
+SatPM V5.GL.07.02,2020,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,10.7,14.0
+SatPM V5.GL.07.02,2020,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,14.2,14.6
+SatPM V5.GL.07.02,2020,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.5,8.6
+SatPM V5.GL.07.02,2020,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.6,10.3
+SatPM V5.GL.07.02,2020,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.3,9.9
+SatPM V5.GL.07.02,2020,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.8,10.2
+SatPM V5.GL.07.02,2020,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,8.9,8.3
+SatPM V5.GL.07.02,2020,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,9.4,11.9
+SatPM V5.GL.07.02,2020,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.5,10.3
+SatPM V5.GL.07.02,2020,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.2,10.2
+SatPM V5.GL.07.02,2020,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,9.4,10.2
+SatPM V5.GL.07.02,2020,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.6,10.3
+SatPM V5.GL.07.02,2020,175,EME M,Huasco,Atacama,-28.4703,-71.2188,8.9,10.1
+SatPM V5.GL.07.02,2020,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,12.7
+SatPM V5.GL.07.02,2020,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,10.6,11.6
+SatPM V5.GL.07.02,2020,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.7,8.2
+SatPM V5.GL.07.02,2020,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,13.6,12.6
+SatPM V5.GL.07.02,2020,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,14.5,12.4
+SatPM V5.GL.07.02,2020,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,11.2,11.9
+SatPM V5.GL.07.02,2020,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.3,13.5
+SatPM V5.GL.07.02,2020,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.5,13.7
+SatPM V5.GL.07.02,2020,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,15.7,12.4
+SatPM V5.GL.07.02,2020,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,18.2,15.8
+SatPM V5.GL.07.02,2020,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,10.2,13.4
+SatPM V5.GL.07.02,2020,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.3,13.4
+SatPM V5.GL.07.02,2020,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,15.5,15.1
+SatPM V5.GL.07.02,2020,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,12.3,11.4
+SatPM V5.GL.07.02,2020,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,12.9,12.7
+SatPM V5.GL.07.02,2020,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,22.6,24.3
+SatPM V5.GL.07.02,2020,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,15.5,19.4
+SatPM V5.GL.07.02,2020,272,Independencia,Independencia,Metropolitana,-33.4223,-70.6511,22.4,24.3
+SatPM V5.GL.07.02,2020,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,27.6,25.1
+SatPM V5.GL.07.02,2020,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,24.2,24.7
+SatPM V5.GL.07.02,2020,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,21.3,24.9
+SatPM V5.GL.07.02,2020,206,Cerrillos,Cerrillos,Metropolitana,-33.4958,-70.7042,23.2,25.4
+SatPM V5.GL.07.02,2020,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,21.0,24.0
+SatPM V5.GL.07.02,2020,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,26.5,24.7
+SatPM V5.GL.07.02,2020,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.9,22.5
+SatPM V5.GL.07.02,2020,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,25.1,20.4
+SatPM V5.GL.07.02,2020,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,23.0,21.0
+SatPM V5.GL.07.02,2020,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.6,20.1
+SatPM V5.GL.07.02,2020,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,27.6,17.2
+SatPM V5.GL.07.02,2020,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.7,18.0
+SatPM V5.GL.07.02,2020,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,15.0,16.9
+SatPM V5.GL.07.02,2020,276,La Florida,Talca,Maule,-35.4352,-71.6781,26.5,17.9
+SatPM V5.GL.07.02,2020,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,16.7,17.5
+SatPM V5.GL.07.02,2020,181,Linares,Linares,Maule,-35.837,-71.5929,26.9,19.4
+SatPM V5.GL.07.02,2020,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,12.8,16.7
+SatPM V5.GL.07.02,2020,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,26.1,16.3
+SatPM V5.GL.07.02,2020,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,13.5,15.6
+SatPM V5.GL.07.02,2020,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,19.8,16.6
+SatPM V5.GL.07.02,2020,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,20.1,16.8
+SatPM V5.GL.07.02,2020,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,16.4
+SatPM V5.GL.07.02,2020,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,16.0,16.1
+SatPM V5.GL.07.02,2020,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,25.5,15.9
+SatPM V5.GL.07.02,2020,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.6,15.5
+SatPM V5.GL.07.02,2020,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.3,16.5
+SatPM V5.GL.07.02,2020,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,16.6,16.5
+SatPM V5.GL.07.02,2020,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,19.0,16.0
+SatPM V5.GL.07.02,2020,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,35.7,17.4
+SatPM V5.GL.07.02,2020,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,17.9,17.5
+SatPM V5.GL.07.02,2020,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.7,14.9
+SatPM V5.GL.07.02,2020,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.8,15.9
+SatPM V5.GL.07.02,2020,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,17.6,14.7
+SatPM V5.GL.07.02,2020,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,29.1,17.2
+SatPM V5.GL.07.02,2020,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,43.9,16.9
+SatPM V5.GL.07.02,2020,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,17.5,24.5
+SatPM V5.GL.07.02,2020,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.2,23.7
+SatPM V5.GL.07.02,2020,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,36.3,25.0
+SatPM V5.GL.07.02,2020,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.0,23.7
+SatPM V5.GL.07.02,2020,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,29.4,21.8
+SatPM V5.GL.07.02,2020,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.3,24.0
+SatPM V5.GL.07.02,2020,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,33.5,24.8
+SatPM V5.GL.07.02,2020,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,24.9,23.2
+SatPM V5.GL.07.02,2020,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.0,24.2
+SatPM V5.GL.07.02,2020,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,22.9,24.0
+SatPM V5.GL.07.02,2020,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,39.5,27.8
+SatPM V5.GL.07.02,2020,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,38.1,28.1
+SatPM V5.GL.07.02,2020,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.6,10.1
+SatPM V5.GL.07.02,2021,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.4,9.6
+SatPM V5.GL.07.02,2021,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,11.9,11.4
+SatPM V5.GL.07.02,2021,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,8.1,17.1
+SatPM V5.GL.07.02,2021,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,16.8,16.8
+SatPM V5.GL.07.02,2021,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.6,17.7
+SatPM V5.GL.07.02,2021,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,10.8,10.6
+SatPM V5.GL.07.02,2021,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,11.5,11.0
+SatPM V5.GL.07.02,2021,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.9,10.7
+SatPM V5.GL.07.02,2021,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,4.4,10.9
+SatPM V5.GL.07.02,2021,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,5.7,9.6
+SatPM V5.GL.07.02,2021,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.6,13.2
+SatPM V5.GL.07.02,2021,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,11.9,11.8
+SatPM V5.GL.07.02,2021,205,EME F,Huasco,Atacama,-28.4664,-71.2216,16.3,10.9
+SatPM V5.GL.07.02,2021,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,7.4,10.9
+SatPM V5.GL.07.02,2021,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,8.7,11.0
+SatPM V5.GL.07.02,2021,175,EME M,Huasco,Atacama,-28.4703,-71.2188,6.9,10.9
+SatPM V5.GL.07.02,2021,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,11.5,14.2
+SatPM V5.GL.07.02,2021,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,12.1,13.1
+SatPM V5.GL.07.02,2021,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.5,7.7
+SatPM V5.GL.07.02,2021,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,16.3,14.8
+SatPM V5.GL.07.02,2021,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,16.4,14.4
+SatPM V5.GL.07.02,2021,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.0,13.4
+SatPM V5.GL.07.02,2021,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,16.0,14.7
+SatPM V5.GL.07.02,2021,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,20.8,15.1
+SatPM V5.GL.07.02,2021,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,14.8,14.1
+SatPM V5.GL.07.02,2021,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,19.4,17.0
+SatPM V5.GL.07.02,2021,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.4,14.3
+SatPM V5.GL.07.02,2021,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,13.3,14.3
+SatPM V5.GL.07.02,2021,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,17.1,16.0
+SatPM V5.GL.07.02,2021,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,14.5,12.7
+SatPM V5.GL.07.02,2021,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,14.2,14.2
+SatPM V5.GL.07.02,2021,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,25.5,26.9
+SatPM V5.GL.07.02,2021,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.1,22.2
+SatPM V5.GL.07.02,2021,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,28.8,27.2
+SatPM V5.GL.07.02,2021,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,26.7,26.9
+SatPM V5.GL.07.02,2021,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,23.0,26.5
+SatPM V5.GL.07.02,2021,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,23.8,25.7
+SatPM V5.GL.07.02,2021,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,30.1,27.0
+SatPM V5.GL.07.02,2021,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,22.2,24.1
+SatPM V5.GL.07.02,2021,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,24.9,20.3
+SatPM V5.GL.07.02,2021,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,26.0,21.0
+SatPM V5.GL.07.02,2021,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,18.9,20.2
+SatPM V5.GL.07.02,2021,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,22.6,17.7
+SatPM V5.GL.07.02,2021,269,Curicó,Curicó,Maule,-34.9749,-71.234,25.9,19.4
+SatPM V5.GL.07.02,2021,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,17.3,19.8
+SatPM V5.GL.07.02,2021,276,La Florida,Talca,Maule,-35.4352,-71.6781,29.8,20.3
+SatPM V5.GL.07.02,2021,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,20.9,20.2
+SatPM V5.GL.07.02,2021,181,Linares,Linares,Maule,-35.837,-71.5929,29.7,22.2
+SatPM V5.GL.07.02,2021,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,20.8,20.7
+SatPM V5.GL.07.02,2021,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,28.4,22.8
+SatPM V5.GL.07.02,2021,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,20.7,22.1
+SatPM V5.GL.07.02,2021,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,29.0,21.9
+SatPM V5.GL.07.02,2021,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,16.1,17.9
+SatPM V5.GL.07.02,2021,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,20.9,20.5
+SatPM V5.GL.07.02,2021,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,23.6,20.1
+SatPM V5.GL.07.02,2021,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.7,19.1
+SatPM V5.GL.07.02,2021,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.4,19.4
+SatPM V5.GL.07.02,2021,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,26.0,19.5
+SatPM V5.GL.07.02,2021,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,14.4,17.6
+SatPM V5.GL.07.02,2021,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.4,20.4
+SatPM V5.GL.07.02,2021,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,14.3,19.7
+SatPM V5.GL.07.02,2021,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.2,18.7
+SatPM V5.GL.07.02,2021,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,14.9,19.8
+SatPM V5.GL.07.02,2021,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,19.1,21.2
+SatPM V5.GL.07.02,2021,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.7,19.1
+SatPM V5.GL.07.02,2021,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,24.1,22.2
+SatPM V5.GL.07.02,2021,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,18.1,22.2
+SatPM V5.GL.07.02,2021,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,25.8,22.4
+SatPM V5.GL.07.02,2021,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,15.1,20.5
+SatPM V5.GL.07.02,2021,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.3,15.1
+SatPM V5.GL.07.02,2021,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,27.4,16.6
+SatPM V5.GL.07.02,2021,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.9,18.3
+SatPM V5.GL.07.02,2021,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,26.1,17.5
+SatPM V5.GL.07.02,2021,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,44.3,17.6
+SatPM V5.GL.07.02,2021,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,19.0,25.2
+SatPM V5.GL.07.02,2021,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.8,25.3
+SatPM V5.GL.07.02,2021,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,37.7,27.1
+SatPM V5.GL.07.02,2021,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.4,24.7
+SatPM V5.GL.07.02,2021,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,26.5,24.4
+SatPM V5.GL.07.02,2021,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,25.8,24.4
+SatPM V5.GL.07.02,2021,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,35.8,25.3
+SatPM V5.GL.07.02,2021,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,31.9,22.1
+SatPM V5.GL.07.02,2021,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,25.2,21.5
+SatPM V5.GL.07.02,2021,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,24.0,21.8
+SatPM V5.GL.07.02,2021,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,23.0,24.7
+SatPM V5.GL.07.02,2021,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,37.0,25.9
+SatPM V5.GL.07.02,2021,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,33.9,25.7
+SatPM V5.GL.07.02,2021,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.4,8.9
+SatPM V5.GL.07.02,2022,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,11.6,10.3
+SatPM V5.GL.07.02,2022,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,13.2,14.3
+SatPM V5.GL.07.02,2022,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,6.4,19.6
+SatPM V5.GL.07.02,2022,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,14.3,19.4
+SatPM V5.GL.07.02,2022,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,12.8,20.4
+SatPM V5.GL.07.02,2022,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,9.5,9.4
+SatPM V5.GL.07.02,2022,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,7.5,9.8
+SatPM V5.GL.07.02,2022,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.6,9.8
+SatPM V5.GL.07.02,2022,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,5.3,9.8
+SatPM V5.GL.07.02,2022,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,6.2,10.3
+SatPM V5.GL.07.02,2022,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.7,14.7
+SatPM V5.GL.07.02,2022,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,10.0,12.8
+SatPM V5.GL.07.02,2022,205,EME F,Huasco,Atacama,-28.4664,-71.2216,15.1,10.5
+SatPM V5.GL.07.02,2022,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,6.4,10.5
+SatPM V5.GL.07.02,2022,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,7.4,10.6
+SatPM V5.GL.07.02,2022,175,EME M,Huasco,Atacama,-28.4703,-71.2188,6.3,10.6
+SatPM V5.GL.07.02,2022,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.8,15.9
+SatPM V5.GL.07.02,2022,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,10.6,14.8
+SatPM V5.GL.07.02,2022,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.7,8.1
+SatPM V5.GL.07.02,2022,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,14.6,16.9
+SatPM V5.GL.07.02,2022,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.5,16.4
+SatPM V5.GL.07.02,2022,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,11.4,15.2
+SatPM V5.GL.07.02,2022,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,13.3,17.4
+SatPM V5.GL.07.02,2022,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,18.8,17.5
+SatPM V5.GL.07.02,2022,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,12.0,15.9
+SatPM V5.GL.07.02,2022,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,16.8,17.8
+SatPM V5.GL.07.02,2022,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,13.4,16.3
+SatPM V5.GL.07.02,2022,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,14.0,16.3
+SatPM V5.GL.07.02,2022,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,17.0,16.8
+SatPM V5.GL.07.02,2022,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,13.4,13.7
+SatPM V5.GL.07.02,2022,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,13.8,14.9
+SatPM V5.GL.07.02,2022,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,24.8,29.0
+SatPM V5.GL.07.02,2022,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.6,25.7
+SatPM V5.GL.07.02,2022,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,28.4,28.8
+SatPM V5.GL.07.02,2022,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,25.1,28.3
+SatPM V5.GL.07.02,2022,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,23.7,28.6
+SatPM V5.GL.07.02,2022,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,25.7,27.0
+SatPM V5.GL.07.02,2022,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.6,28.1
+SatPM V5.GL.07.02,2022,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.7,25.6
+SatPM V5.GL.07.02,2022,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,23.7,21.1
+SatPM V5.GL.07.02,2022,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,29.3,21.9
+SatPM V5.GL.07.02,2022,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.7,22.4
+SatPM V5.GL.07.02,2022,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.8,21.9
+SatPM V5.GL.07.02,2022,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,22.9,18.6
+SatPM V5.GL.07.02,2022,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.4,18.7
+SatPM V5.GL.07.02,2022,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,15.0,18.1
+SatPM V5.GL.07.02,2022,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.1,18.6
+SatPM V5.GL.07.02,2022,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,17.2,18.5
+SatPM V5.GL.07.02,2022,181,Linares,Linares,Maule,-35.837,-71.5929,25.9,21.4
+SatPM V5.GL.07.02,2022,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,16.1,18.6
+SatPM V5.GL.07.02,2022,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,21.7,20.1
+SatPM V5.GL.07.02,2022,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,16.0,20.2
+SatPM V5.GL.07.02,2022,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,25.7,20.1
+SatPM V5.GL.07.02,2022,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.3,16.6
+SatPM V5.GL.07.02,2022,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,17.8,18.7
+SatPM V5.GL.07.02,2022,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,23.6,18.9
+SatPM V5.GL.07.02,2022,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,18.4
+SatPM V5.GL.07.02,2022,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,14.4,18.4
+SatPM V5.GL.07.02,2022,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,28.1,18.7
+SatPM V5.GL.07.02,2022,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.5,16.9
+SatPM V5.GL.07.02,2022,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.6,19.1
+SatPM V5.GL.07.02,2022,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,13.7,19.2
+SatPM V5.GL.07.02,2022,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,15.6,16.8
+SatPM V5.GL.07.02,2022,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,11.0,20.2
+SatPM V5.GL.07.02,2022,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,16.8,21.8
+SatPM V5.GL.07.02,2022,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,20.0,16.9
+SatPM V5.GL.07.02,2022,285,Lagunillas,Coronel,Biobío,-36.9845,-73.1532,20.7,22.6
+SatPM V5.GL.07.02,2022,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,28.7,22.5
+SatPM V5.GL.07.02,2022,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,14.8,22.5
+SatPM V5.GL.07.02,2022,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,25.6,22.4
+SatPM V5.GL.07.02,2022,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,12.7,21.1
+SatPM V5.GL.07.02,2022,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,12.1,15.2
+SatPM V5.GL.07.02,2022,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,24.8,16.1
+SatPM V5.GL.07.02,2022,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.2,18.6
+SatPM V5.GL.07.02,2022,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,16.2,17.4
+SatPM V5.GL.07.02,2022,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,36.6,17.0
+SatPM V5.GL.07.02,2022,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.9,25.6
+SatPM V5.GL.07.02,2022,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,25.2,25.4
+SatPM V5.GL.07.02,2022,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,36.3,26.7
+SatPM V5.GL.07.02,2022,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.2,27.0
+SatPM V5.GL.07.02,2022,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,28.7,25.7
+SatPM V5.GL.07.02,2022,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,27.5,26.5
+SatPM V5.GL.07.02,2022,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,39.4,27.9
+SatPM V5.GL.07.02,2022,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,37.2,26.4
+SatPM V5.GL.07.02,2022,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.8,25.8
+SatPM V5.GL.07.02,2022,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,28.4,25.5
+SatPM V5.GL.07.02,2022,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,24.3,24.2
+SatPM V5.GL.07.02,2022,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,41.4,27.7
+SatPM V5.GL.07.02,2022,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,36.9,27.7
+SatPM V5.GL.07.02,2022,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.0,10.4
+SatPM V5.GL.07.02,2023,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,10.6,10.9
+SatPM V5.GL.07.02,2023,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,9.3,12.4
+SatPM V5.GL.07.02,2023,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,5.2,18.5
+SatPM V5.GL.07.02,2023,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,13.6,18.4
+SatPM V5.GL.07.02,2023,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.5,19.6
+SatPM V5.GL.07.02,2023,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,9.3,9.7
+SatPM V5.GL.07.02,2023,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,7.3,9.8
+SatPM V5.GL.07.02,2023,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,7.0,9.4
+SatPM V5.GL.07.02,2023,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,6.1,9.5
+SatPM V5.GL.07.02,2023,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,8.0,9.5
+SatPM V5.GL.07.02,2023,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,11.4,14.6
+SatPM V5.GL.07.02,2023,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,10.5,13.2
+SatPM V5.GL.07.02,2023,205,EME F,Huasco,Atacama,-28.4664,-71.2216,19.0,11.0
+SatPM V5.GL.07.02,2023,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,11.2,11.0
+SatPM V5.GL.07.02,2023,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,7.3,11.1
+SatPM V5.GL.07.02,2023,175,EME M,Huasco,Atacama,-28.4703,-71.2188,8.1,11.1
+SatPM V5.GL.07.02,2023,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,16.3
+SatPM V5.GL.07.02,2023,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,12.1,15.6
+SatPM V5.GL.07.02,2023,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.6,7.6
+SatPM V5.GL.07.02,2023,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,18.3,18.6
+SatPM V5.GL.07.02,2023,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,14.8,18.3
+SatPM V5.GL.07.02,2023,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,13.6,16.4
+SatPM V5.GL.07.02,2023,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,12.8,17.8
+SatPM V5.GL.07.02,2023,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,17.4,18.2
+SatPM V5.GL.07.02,2023,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,11.2,17.4
+SatPM V5.GL.07.02,2023,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,16.2,17.7
+SatPM V5.GL.07.02,2023,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.1,16.8
+SatPM V5.GL.07.02,2023,202,Concón 2,Concón,Valparaíso,-32.9262,-71.5124,12.4,16.8
+SatPM V5.GL.07.02,2023,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,16.8,16.9
+SatPM V5.GL.07.02,2023,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,11.8,14.1
+SatPM V5.GL.07.02,2023,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,15.0,15.9
+SatPM V5.GL.07.02,2023,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,22.8,27.2
+SatPM V5.GL.07.02,2023,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,19.1,24.1
+SatPM V5.GL.07.02,2023,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,26.5,27.3
+SatPM V5.GL.07.02,2023,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,25.1,26.8
+SatPM V5.GL.07.02,2023,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,22.9,27.6
+SatPM V5.GL.07.02,2023,290,Cerrillos II,Cerrillos,Metropolitana,-33.4946,-70.6933,25.0,28.0
+SatPM V5.GL.07.02,2023,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,24.5,28.0
+SatPM V5.GL.07.02,2023,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,28.1,27.8
+SatPM V5.GL.07.02,2023,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.1,25.2
+SatPM V5.GL.07.02,2023,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,21.6,19.9
+SatPM V5.GL.07.02,2023,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,22.9,21.3
+SatPM V5.GL.07.02,2023,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,24.3,21.4
+SatPM V5.GL.07.02,2023,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,20.6,21.7
+SatPM V5.GL.07.02,2023,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,24.1,19.1
+SatPM V5.GL.07.02,2023,269,Curicó,Curicó,Maule,-34.9749,-71.234,23.0,19.5
+SatPM V5.GL.07.02,2023,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,16.2,18.5
+SatPM V5.GL.07.02,2023,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.6,18.9
+SatPM V5.GL.07.02,2023,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,16.8,18.8
+SatPM V5.GL.07.02,2023,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,17.2,20.7
+SatPM V5.GL.07.02,2023,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,27.4,24.4
+SatPM V5.GL.07.02,2023,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,18.7,23.4
+SatPM V5.GL.07.02,2023,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,29.2,23.1
+SatPM V5.GL.07.02,2023,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.9,18.9
+SatPM V5.GL.07.02,2023,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,18.4,20.6
+SatPM V5.GL.07.02,2023,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,19.7,20.4
+SatPM V5.GL.07.02,2023,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.7,19.7
+SatPM V5.GL.07.02,2023,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.3,19.7
+SatPM V5.GL.07.02,2023,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,27.2,20.0
+SatPM V5.GL.07.02,2023,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,12.0,17.4
+SatPM V5.GL.07.02,2023,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,11.9,20.4
+SatPM V5.GL.07.02,2023,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,17.3,17.6
+SatPM V5.GL.07.02,2023,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,9.8,21.7
+SatPM V5.GL.07.02,2023,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,15.3,23.2
+SatPM V5.GL.07.02,2023,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,23.5,19.3
+SatPM V5.GL.07.02,2023,285,Lagunillas,Coronel,Biobío,-36.9845,-73.1532,22.9,23.9
+SatPM V5.GL.07.02,2023,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,31.3,23.7
+SatPM V5.GL.07.02,2023,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,16.2,23.8
+SatPM V5.GL.07.02,2023,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,10.9,22.6
+SatPM V5.GL.07.02,2023,119,Laja,Laja,Biobío,-37.2678,-72.7109,28.8,18.9
+SatPM V5.GL.07.02,2023,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,14.4,17.8
+SatPM V5.GL.07.02,2023,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.4,18.8
+SatPM V5.GL.07.02,2023,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,20.9,19.3
+SatPM V5.GL.07.02,2023,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,29.4,19.4
+SatPM V5.GL.07.02,2023,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,42.8,18.5
+SatPM V5.GL.07.02,2023,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.6,24.5
+SatPM V5.GL.07.02,2023,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,21.1,24.2
+SatPM V5.GL.07.02,2023,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,32.9,24.8
+SatPM V5.GL.07.02,2023,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,8.5,25.0
+SatPM V5.GL.07.02,2023,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,20.6,24.1
+SatPM V5.GL.07.02,2023,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,29.9,25.6
+SatPM V5.GL.07.02,2023,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,30.3,21.1
+SatPM V5.GL.07.02,2023,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,21.8,19.9
+SatPM V5.GL.07.02,2023,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,19.9,20.8
+SatPM V5.GL.07.02,2023,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,18.6,23.5
+SatPM V5.GL.07.02,2023,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,39.1,29.0
+SatPM V5.GL.07.02,2023,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,35.4,29.0
+SatPM V5.GL.07.02,2023,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,3.8,9.5
+SatPM V5.GL.07.02,2024,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,9.9,10.1
+SatPM V5.GL.07.02,2024,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,7.2,11.2
+SatPM V5.GL.07.02,2024,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,5.6,19.8
+SatPM V5.GL.07.02,2024,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,30.5,19.7
+SatPM V5.GL.07.02,2024,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,13.4,20.9
+SatPM V5.GL.07.02,2024,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.2,10.0
+SatPM V5.GL.07.02,2024,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,9.3,10.4
+SatPM V5.GL.07.02,2024,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.8,10.1
+SatPM V5.GL.07.02,2024,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,6.6,10.0
+SatPM V5.GL.07.02,2024,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,7.8,10.9
+SatPM V5.GL.07.02,2024,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.9,15.7
+SatPM V5.GL.07.02,2024,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,9.1,12.9
+SatPM V5.GL.07.02,2024,205,EME F,Huasco,Atacama,-28.4664,-71.2216,12.7,9.5
+SatPM V5.GL.07.02,2024,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,7.2,9.5
+SatPM V5.GL.07.02,2024,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,5.8,9.6
+SatPM V5.GL.07.02,2024,175,EME M,Huasco,Atacama,-28.4703,-71.2188,7.7,9.6
+SatPM V5.GL.07.02,2024,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,9.2,15.7
+SatPM V5.GL.07.02,2024,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,9.6,14.8
+SatPM V5.GL.07.02,2024,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,5.5,8.0
+SatPM V5.GL.07.02,2024,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,18.4,17.8
+SatPM V5.GL.07.02,2024,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.3,17.6
+SatPM V5.GL.07.02,2024,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,12.6,15.9
+SatPM V5.GL.07.02,2024,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,15.3,17.9
+SatPM V5.GL.07.02,2024,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,15.6,18.5
+SatPM V5.GL.07.02,2024,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,11.4,16.9
+SatPM V5.GL.07.02,2024,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,17.1,17.3
+SatPM V5.GL.07.02,2024,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,12.0,16.4
+SatPM V5.GL.07.02,2024,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,18.7,16.6
+SatPM V5.GL.07.02,2024,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,12.2,13.1
+SatPM V5.GL.07.02,2024,297,Quilpué Gimnasio,Quilpué,Valparaíso,-33.0475,-71.439,14.0,14.9
+SatPM V5.GL.07.02,2024,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,20.8,27.1
+SatPM V5.GL.07.02,2024,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,17.5,23.2
+SatPM V5.GL.07.02,2024,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,24.8,27.7
+SatPM V5.GL.07.02,2024,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,23.6,27.0
+SatPM V5.GL.07.02,2024,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,20.2,27.9
+SatPM V5.GL.07.02,2024,290,Cerrillos II,Cerrillos,Metropolitana,-33.4946,-70.6933,23.9,28.2
+SatPM V5.GL.07.02,2024,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,21.8,27.2
+SatPM V5.GL.07.02,2024,260,El Bosque,El Bosque,Metropolitana,-33.5499,-70.6765,26.2,27.5
+SatPM V5.GL.07.02,2024,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,19.7,26.1
+SatPM V5.GL.07.02,2024,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,19.8,19.6
+SatPM V5.GL.07.02,2024,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,23.9,21.0
+SatPM V5.GL.07.02,2024,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,21.1,22.0
+SatPM V5.GL.07.02,2024,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,21.8,20.7
+SatPM V5.GL.07.02,2024,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,18.9,18.4
+SatPM V5.GL.07.02,2024,269,Curicó,Curicó,Maule,-34.9749,-71.234,22.3,18.2
+SatPM V5.GL.07.02,2024,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,14.0,18.1
+SatPM V5.GL.07.02,2024,276,La Florida,Talca,Maule,-35.4352,-71.6781,24.1,18.5
+SatPM V5.GL.07.02,2024,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,17.3,18.6
+SatPM V5.GL.07.02,2024,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,15.6,21.3
+SatPM V5.GL.07.02,2024,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,17.8,22.6
+SatPM V5.GL.07.02,2024,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,25.3,22.5
+SatPM V5.GL.07.02,2024,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,15.2,17.7
+SatPM V5.GL.07.02,2024,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,20.4,21.1
+SatPM V5.GL.07.02,2024,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,24.9,20.8
+SatPM V5.GL.07.02,2024,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,20.9,20.3
+SatPM V5.GL.07.02,2024,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.5,19.5
+SatPM V5.GL.07.02,2024,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,31.9,20.2
+SatPM V5.GL.07.02,2024,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,13.6,17.1
+SatPM V5.GL.07.02,2024,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,12.8,20.3
+SatPM V5.GL.07.02,2024,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,15.5,18.3
+SatPM V5.GL.07.02,2024,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,18.9,21.5
+SatPM V5.GL.07.02,2024,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,21.6,20.6
+SatPM V5.GL.07.02,2024,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,32.5,23.2
+SatPM V5.GL.07.02,2024,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,16.1,23.7
+SatPM V5.GL.07.02,2024,119,Laja,Laja,Biobío,-37.2678,-72.7109,21.7,17.5
+SatPM V5.GL.07.02,2024,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,12.0,16.6
+SatPM V5.GL.07.02,2024,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,24.7,17.5
+SatPM V5.GL.07.02,2024,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,23.9,20.1
+SatPM V5.GL.07.02,2024,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,25.3,17.9
+SatPM V5.GL.07.02,2024,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,47.7,17.3
+SatPM V5.GL.07.02,2024,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,17.5,24.1
+SatPM V5.GL.07.02,2024,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,24.0,23.9
+SatPM V5.GL.07.02,2024,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,27.2,24.7
+SatPM V5.GL.07.02,2024,304,Villarrica,Villarrica,La Araucanía,-39.2895,-72.2224,31.1,28.5
+SatPM V5.GL.07.02,2024,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,23.3,25.8
+SatPM V5.GL.07.02,2024,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,23.7,26.7
+SatPM V5.GL.07.02,2024,298,Universidad de Los Lagos,Osorno,Los Lagos,-40.5818,-73.173,42.7,29.6
+SatPM V5.GL.07.02,2024,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,29.9,28.4
+SatPM V5.GL.07.02,2024,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,31.1,22.7
+SatPM V5.GL.07.02,2024,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,26.0,21.7
+SatPM V5.GL.07.02,2024,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,20.0,22.7
+SatPM V5.GL.07.02,2024,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,20.3,25.1
+SatPM V5.GL.07.02,2024,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,41.4,33.2
+SatPM V5.GL.07.02,2024,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,41.5,33.4
+SatPM V5.GL.07.02,2024,296,Cochrane,Cochrane,Aysén,-47.2548,-72.5714,45.8,31.3
+SatPM V5.GL.07.02,2024,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.5,9.1
+SatPM V5.GL.07.02,2025,232,Arica,Arica,Arica y Parinacota,-18.4835,-70.2905,12.1,10.3
+SatPM V5.GL.07.02,2025,157,Alto Hospicio,Alto Hospicio,Tarapacá,-20.2905,-70.1002,7.1,11.9
+SatPM V5.GL.07.02,2025,169,Tres Marías,Tocopilla,Antofagasta,-22.0602,-70.1874,11.8,20.0
+SatPM V5.GL.07.02,2025,172,Super Site,Tocopilla,Antofagasta,-22.0858,-70.1884,18.6,19.8
+SatPM V5.GL.07.02,2025,178,Bomberos,Tocopilla,Antofagasta,-22.1078,-70.2088,15.3,21.1
+SatPM V5.GL.07.02,2025,222,Colegio Pedro Vergara Keller,Calama,Antofagasta,-22.4422,-68.933,8.8,10.3
+SatPM V5.GL.07.02,2025,124,Hospital del Cobre,Calama,Antofagasta,-22.454,-68.9102,8.7,10.5
+SatPM V5.GL.07.02,2025,207,Club Deportivo 23 de Marzo,Calama,Antofagasta,-22.4601,-68.9378,6.2,10.2
+SatPM V5.GL.07.02,2025,275,Centro,Calama,Antofagasta,-22.4618,-68.9282,6.7,10.2
+SatPM V5.GL.07.02,2025,255,Sierra Gorda,Sierra Gorda,Antofagasta,-22.8902,-69.3188,6.4,11.4
+SatPM V5.GL.07.02,2025,259,Antofagasta,Antofagasta,Antofagasta,-23.6136,-70.3833,10.8,15.0
+SatPM V5.GL.07.02,2025,176,Copiapó 2,Copiapó,Atacama,-27.37,-70.3233,12.0,13.2
+SatPM V5.GL.07.02,2025,205,EME F,Huasco,Atacama,-28.4664,-71.2216,9.1,10.4
+SatPM V5.GL.07.02,2025,201,21 de Mayo,Huasco,Atacama,-28.4679,-71.2272,6.5,10.4
+SatPM V5.GL.07.02,2025,219,Huasco 2,Huasco,Atacama,-28.47,-71.2197,5.7,10.5
+SatPM V5.GL.07.02,2025,175,EME M,Huasco,Atacama,-28.4703,-71.2188,11.0,10.5
+SatPM V5.GL.07.02,2025,95,La Serena,Coquimbo,Coquimbo,-29.9204,-71.256,10.3,15.9
+SatPM V5.GL.07.02,2025,194,Coquimbo,Coquimbo,Coquimbo,-29.9706,-71.3359,11.1,15.3
+SatPM V5.GL.07.02,2025,257,Cuncumén,Salamanca,Coquimbo,-31.8893,-70.6293,4.6,7.5
+SatPM V5.GL.07.02,2025,188,Ventanas,Puchuncaví,Valparaíso,-32.7418,-71.4808,17.4,17.7
+SatPM V5.GL.07.02,2025,278,La Greda,Puchuncaví,Valparaíso,-32.7483,-71.4742,15.7,17.6
+SatPM V5.GL.07.02,2025,136,Los Maitenes,Puchuncaví,Valparaíso,-32.7643,-71.4545,13.0,15.6
+SatPM V5.GL.07.02,2025,183,Quintero,Quintero,Valparaíso,-32.7723,-71.5353,14.3,17.5
+SatPM V5.GL.07.02,2025,204,Centro Quintero,Quintero,Valparaíso,-32.7877,-71.5322,12.7,18.1
+SatPM V5.GL.07.02,2025,208,Loncura,Quintero,Valparaíso,-32.7949,-71.4964,12.6,16.1
+SatPM V5.GL.07.02,2025,141,Cuerpo de Bomberos,Quillota,Valparaíso,-32.8855,-71.2474,14.3,16.9
+SatPM V5.GL.07.02,2025,185,Concón,Concón,Valparaíso,-32.9248,-71.5155,16.4,15.0
+SatPM V5.GL.07.02,2025,41,San Pedro,Quillota,Valparaíso,-32.9373,-71.2743,14.1,16.1
+SatPM V5.GL.07.02,2025,247,Viña del Mar,Viña del Mar,Valparaíso,-33.0203,-71.5501,10.3,12.2
+SatPM V5.GL.07.02,2025,297,Quilpué Gimnasio,Quilpué,Valparaíso,-33.0475,-71.439,14.8,15.0
+SatPM V5.GL.07.02,2025,174,Valparaíso,Valparaíso,Valparaíso,-33.0495,-71.6142,12.0,13.0
+SatPM V5.GL.07.02,2025,271,Quilicura,Quilicura,Metropolitana,-33.3496,-70.7238,21.3,26.5
+SatPM V5.GL.07.02,2025,239,Las Condes,Las Condes,Metropolitana,-33.3768,-70.5233,18.0,23.5
+SatPM V5.GL.07.02,2025,228,Cerro Navia,Cerro Navia,Metropolitana,-33.4331,-70.7321,24.4,27.1
+SatPM V5.GL.07.02,2025,190,Pudahuel,Pudahuel,Metropolitana,-33.4378,-70.7501,22.9,26.6
+SatPM V5.GL.07.02,2025,273,Parque O'Higgins,Santiago,Metropolitana,-33.4642,-70.6607,21.1,27.0
+SatPM V5.GL.07.02,2025,290,Cerrillos II,Cerrillos,Metropolitana,-33.4946,-70.6933,24.6,27.5
+SatPM V5.GL.07.02,2025,262,La Florida,La Florida,Metropolitana,-33.5167,-70.5882,22.9,26.6
+SatPM V5.GL.07.02,2025,233,Puente Alto,Puente Alto,Metropolitana,-33.5914,-70.5944,21.7,26.1
+SatPM V5.GL.07.02,2025,197,Talagante,Talagante,Metropolitana,-33.6738,-70.953,21.1,19.8
+SatPM V5.GL.07.02,2025,220,Rancagua II,Rancagua,O'Higgins,-34.1439,-70.7371,20.3,19.7
+SatPM V5.GL.07.02,2025,250,Rancagua I,Rancagua,O'Higgins,-34.1623,-70.7139,20.6,20.1
+SatPM V5.GL.07.02,2025,212,Rengo,Rengo,O'Higgins,-34.3945,-70.853,19.8,18.7
+SatPM V5.GL.07.02,2025,244,San Fernando,San Fernando,O'Higgins,-34.5799,-70.9897,16.8,17.2
+SatPM V5.GL.07.02,2025,269,Curicó,Curicó,Maule,-34.9749,-71.234,23.4,18.4
+SatPM V5.GL.07.02,2025,217,Universidad de Talca,Talca,Maule,-35.4066,-71.6333,14.7,18.9
+SatPM V5.GL.07.02,2025,276,La Florida,Talca,Maule,-35.4352,-71.6781,22.0,19.0
+SatPM V5.GL.07.02,2025,230,U.C. Maule,Talca,Maule,-35.4358,-71.6195,20.5,19.1
+SatPM V5.GL.07.02,2025,181,Linares,Linares,Maule,-35.837,-71.5929,25.5,20.9
+SatPM V5.GL.07.02,2025,287,Cauquenes,Cauquenes,Maule,-35.9645,-72.317,13.3,17.4
+SatPM V5.GL.07.02,2025,288,San Carlos,San Carlos,Ñuble,-36.5268,-72.0698,22.1,21.5
+SatPM V5.GL.07.02,2025,215,"INIA, Chillán",Chillán,Ñuble,-36.5948,-72.0893,15.6,21.2
+SatPM V5.GL.07.02,2025,216,Purén,Chillán,Ñuble,-36.6162,-72.0931,23.2,20.9
+SatPM V5.GL.07.02,2025,195,Liceo Polivalente,Tomé,Biobío,-36.6017,-72.9585,11.3,17.0
+SatPM V5.GL.07.02,2025,241,San Vicente,Talcahuano,Biobío,-36.7237,-73.1237,16.1,18.6
+SatPM V5.GL.07.02,2025,240,Nueva Libertad,Talcahuano,Biobío,-36.7362,-73.1189,16.3,18.5
+SatPM V5.GL.07.02,2025,209,Estación 209,Talcahuano,Biobío,-36.7373,-73.1044,18.8,18.1
+SatPM V5.GL.07.02,2025,104,Estación 104,Talcahuano,Biobío,-36.77,-73.1138,15.1,17.6
+SatPM V5.GL.07.02,2025,43,JUNJI,Hualpén,Biobío,-36.7807,-73.1156,30.8,17.8
+SatPM V5.GL.07.02,2025,261,Kingston College,Concepción,Biobío,-36.7846,-73.0521,12.2,15.7
+SatPM V5.GL.07.02,2025,105,Hualpén Price,Hualpén,Biobío,-36.7914,-73.1191,11.5,17.9
+SatPM V5.GL.07.02,2025,277,Bocatoma,Hualpén,Biobío,-36.8031,-73.1204,12.2,18.0
+SatPM V5.GL.07.02,2025,235,Punteras,Chiguayante,Biobío,-36.9233,-73.0361,15.0,15.8
+SatPM V5.GL.07.02,2025,283,Escuadrón 2,Coronel,Biobío,-36.9338,-73.1525,14.3,19.1
+SatPM V5.GL.07.02,2025,286,Escuadrón 1,Coronel,Biobío,-36.9537,-73.1508,9.6,21.0
+SatPM V5.GL.07.02,2025,242,Hualqui,Hualqui,Biobío,-36.9775,-72.9319,19.0,17.3
+SatPM V5.GL.07.02,2025,285,Lagunillas,Coronel,Biobío,-36.9845,-73.1532,19.7,22.1
+SatPM V5.GL.07.02,2025,280,Coronel Norte,Coronel,Biobío,-37.0094,-73.1496,35.5,21.7
+SatPM V5.GL.07.02,2025,227,Cerro Merquín,Coronel,Biobío,-37.0212,-73.1496,12.6,22.1
+SatPM V5.GL.07.02,2025,170,Lota urbana,Coronel,Biobío,-37.0742,-73.1451,21.6,21.9
+SatPM V5.GL.07.02,2025,135,Lota rural,Coronel,Biobío,-37.1002,-73.1522,5.5,20.8
+SatPM V5.GL.07.02,2025,119,Laja,Laja,Biobío,-37.2678,-72.7109,23.3,17.9
+SatPM V5.GL.07.02,2025,211,Los Ángeles Oriente,Los Ángeles,Biobío,-37.4631,-72.3246,13.8,16.3
+SatPM V5.GL.07.02,2025,236,21 de Mayo,Los Ángeles,Biobío,-37.4712,-72.3615,26.4,17.3
+SatPM V5.GL.07.02,2025,189,Balneario Curanilahue,Curanilahue,Biobío,-37.4851,-73.3316,22.0,18.2
+SatPM V5.GL.07.02,2025,245,Club de Empleados,Nacimiento,Biobío,-37.502,-72.6764,25.0,18.9
+SatPM V5.GL.07.02,2025,213,Lautaro,Nacimiento,Biobío,-37.5091,-72.6561,50.7,18.0
+SatPM V5.GL.07.02,2025,237,Ñielol,Temuco,La Araucanía,-38.7269,-72.5799,16.6,22.7
+SatPM V5.GL.07.02,2025,186,Las Encinas Temuco,Temuco,La Araucanía,-38.7486,-72.619,22.2,22.2
+SatPM V5.GL.07.02,2025,263,Padre Las Casas II,Padre Las Casas,La Araucanía,-38.7647,-72.5988,22.4,23.0
+SatPM V5.GL.07.02,2025,304,Villarrica,Villarrica,La Araucanía,-39.2895,-72.2224,26.5,28.2
+SatPM V5.GL.07.02,2025,218,Valdivia 2,Valdivia,Los Ríos,-39.8105,-73.2195,18.1,27.6
+SatPM V5.GL.07.02,2025,267,Valdivia,Valdivia,Los Ríos,-39.8313,-73.2285,19.1,26.5
+SatPM V5.GL.07.02,2025,180,La Unión,La Unión,Los Ríos,-40.2866,-73.0772,19.0,23.9
+SatPM V5.GL.07.02,2025,298,Universidad de Los Lagos,Osorno,Los Lagos,-40.5818,-73.173,31.0,27.3
+SatPM V5.GL.07.02,2025,229,Osorno,Osorno,Los Lagos,-40.5845,-73.1187,28.4,26.2
+SatPM V5.GL.07.02,2025,281,Puerto Varas,Puerto Varas,Los Lagos,-41.3299,-72.9711,28.2,19.6
+SatPM V5.GL.07.02,2025,198,Alerce,Puerto Montt,Los Lagos,-41.3992,-72.8996,18.2,17.6
+SatPM V5.GL.07.02,2025,54,Mirasol,Puerto Montt,Los Lagos,-41.4795,-72.9688,18.1,18.9
+SatPM V5.GL.07.02,2025,166,Vialidad,Aysén,Aysén,-45.4042,-72.6875,17.9,23.9
+SatPM V5.GL.07.02,2025,264,Coyhaique II,Coyhaique,Aysén,-45.579,-72.05,37.5,28.2
+SatPM V5.GL.07.02,2025,238,Coyhaique,Coyhaique,Aysén,-45.5799,-72.0611,38.9,28.4
+SatPM V5.GL.07.02,2025,296,Cochrane,Cochrane,Aysén,-47.2548,-72.5714,45.5,30.9
+SatPM V5.GL.07.02,2025,191,Punta Arenas,Punta Arenas,Magallanes,-53.1583,-70.9215,4.3,8.9

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El mar de Chile, 1993 a 2023</title>
+<meta name="description" content="Treinta años de mediciones de bacterias fecales, amonio y cobre en las bahías de Chile, y lo que declaran descargar al mar las industrias.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/mar/">
+<meta property="og:title" content="El mar de Chile, 1993 a 2023">
+<meta property="og:description" content="Qué se ha medido en las bahías, cómo cambió y qué se descarga al mar.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>El mar de Chile</span></div>
+  <nav class="modos" aria-label="Vista"><button data-modo="medido">Lo medido</button><button data-modo="descargas">Las descargas</button></nav>
+  <div class="vistas"><button data-vista="bahias">Bahías</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label id="caja-medida">Medida <select id="medida"></select></label><label id="caja-carga">Contaminante <select id="carga"></select></label><label>Zona <select id="zona"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de estaciones y descargas. Las cifras están en la vista Bahías."></div>
+    <canvas id="lienzo" role="img" aria-label="Estaciones por latitud y período"></canvas>
+    <div id="toque"></div>
+    <div class="periodos" id="periodos" role="group" aria-label="Período que se muestra en el mapa"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la bahía"></aside>
+</main>
+
+<dialog id="v-bahias" class="vista" aria-labelledby="t-bahias">
+  <div class="vcab"><h2 id="t-bahias">Bahía por bahía</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p id="t-medida"></p>
+    <div class="caja"><table id="tabla-b" class="toca"><thead></thead><tbody></tbody></table></div>
+    <button id="csv-b" class="boton">Descargar tabla</button> <button id="csv-m" class="boton">Descargar mediciones</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>Quién mide</h3>
+    <p>La Armada, a través de Directemar, toma muestras en las bahías desde 1993 con su Programa de Observación del Ambiente Litoral. El Ministerio del Medio Ambiente publica esos datos. Aquí se usan <span data-c="usadas"></span> mediciones en agua de mar de <span data-c="estaciones"></span> estaciones en <span data-c="cuerpos"></span> bahías, canales y desembocaduras.</p>
+    <h3>Las tres medidas</h3>
+    <div id="medidas"></div>
+    <h3>Cómo leer el gráfico</h3>
+    <p>El mapa y el gráfico comparten la latitud. Cada columna es el mismo mapa, angostado, para otro período. Con todo Chile a la vista, las estaciones de una misma bahía se separan hacia los lados para que no se tapen. El punto muestra la medición más alta de cada estación en ese período, así que una estación con más muestras tiene más ocasiones de marcar alto. Las barras de abajo no tienen ese problema, porque cuentan muestras.</p>
+    <h3>¿La baja de bacterias es real?</h3>
+    <p>La red cambió de estaciones con los años, y eso podría engañar. Se comprobó con las <span data-c="fijas"></span> estaciones que tienen datos de bacterias en todos los períodos. En ellas las muestras sobre 1.000 pasaron de <span data-c="fijas0"></span> entre 1993 y 1995 a <span data-c="fijas1"></span> entre 2015 y 2017. La baja coincide con los años en que se construyeron emisarios y plantas de tratamiento, aunque estos datos no permiten asignarle una causa.</p>
+    <h3>Lo que casi no aparece</h3>
+    <p>Desde 2013 el laboratorio también busca otras sustancias en el agua. Que no las encuentre no prueba que no estén. Pueden estar bajo lo que el equipo alcanza a medir o haberse depositado en el fondo.</p>
+    <div class="caja"><table class="iz" id="tabla-r"><thead><tr><th>Sustancia</th><th>Análisis</th><th>Detectada</th></tr></thead><tbody></tbody></table></div>
+    <h3>Correcciones a los datos</h3>
+    <ul>
+      <li>En 2019 y 2020 el amonio viene rotulado en miligramos y el cobre en microgramos, pero los límites del laboratorio muestran que es al revés. Se corrigió por mil.</li>
+      <li>Los valores bajo lo que el laboratorio podía medir se muestran como el límite y nunca cuentan como altos.</li>
+      <li>Dos estaciones de Valparaíso, caletas Torpederas y El Membrillo, vienen con una coordenada en la cordillera. Cuentan en las cifras y no salen en el mapa.</li>
+      <li>Las estaciones que llevan el nombre de una empresa aparecen con su código.</li>
+    </ul>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>La base no trae bacterias fecales después de 2017, ni datos de 2018. En 2012 y 2020 se midió en muy pocas estaciones.</li>
+      <li>Los metales totales, el fosfato, los aceites y el oxígeno quedaron fuera. Sus límites o métodos cambiaron tanto que una comparación entre años engañaría.</li>
+      <li>Son una a cuatro muestras por año en cada lugar. No reemplazan el control sanitario de playas.</li>
+      <li>El fondo marino tiene muy pocas estaciones en esta base.</li>
+    </ul>
+    <h3>Las descargas</h3>
+    <p>Son las toneladas de 2024 del Registro de Emisiones y Transferencias de Contaminantes, para los <span data-c="establecimientos"></span> establecimientos que descargan al mar con la norma de emisión, dentro o fuera de la zona de protección litoral. El rubro sale de su actividad económica.</p>
+    <p>La tonelada es concentración por caudal. Las termoeléctricas toman agua de mar para enfriar y la devuelven, por lo que una concentración baja suma muchas toneladas. Parte de lo declarado puede venir en la misma agua que captan, y el registro no lo separa. Por eso no se incluyen cloruros, sulfatos, boro ni fluoruros, que son propios del agua de mar.</p>
+    <p>Los cuadros pequeños son los <span data-c="emisarios"></span> emisarios industriales que la Superintendencia del Medio Ambiente ubica en el mar. <b>No están los de las sanitarias</b>, que llevan aguas servidas. La Superintendencia de Servicios Sanitarios informó 33 en marzo de 2025, con unos 265 millones de metros cúbicos al año. No se encontró una capa pública con su ubicación.</p>
+    <p><span data-c="sinLugar"></span> establecimientos no tienen una coordenada utilizable. Suman en las barras y no salen en el mapa.</p>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve y fondo marino de GEBCO 2024 en la versión publicada en Zenodo (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin y ríos, lagos, rutas y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

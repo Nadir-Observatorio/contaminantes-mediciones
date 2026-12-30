@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marea roja en el sur de Chile, 2006 a 2025</title>
+<meta name="description" content="Casi veinte años de muestras de microalgas tóxicas entre Puerto Montt y el cabo de Hornos, mes a mes, con el episodio de 2016 paso a paso.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/marea-roja/">
+<meta property="og:title" content="Marea roja en el sur de Chile">
+<meta property="og:description" content="Dónde y cuándo aparecieron las microalgas tóxicas entre 2006 y 2025, y qué pasó en 2016.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>Marea roja en el sur de Chile</span></div>
+  <nav class="modos" aria-label="Vista"><button data-modo="serie">2006 a 2025</button><button data-modo="2016">El episodio de 2016</button></nav>
+  <div class="vistas"><button data-vista="anios">Años</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <label class="especie" id="caja-especie">Microalga <select id="especie"></select></label>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de las estaciones de muestreo. Las cifras por año están en la vista Años."></div>
+    <canvas id="lienzo" role="img" aria-label="Nivel de la microalga por latitud y mes"></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista">
+    <button id="tocar" aria-label="Reproducir"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path id="icono" d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button>
+    <input id="mes" type="range" min="0" step="1" aria-label="Mes">
+    <output id="fecha" for="mes"></output>
+  </div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver toda la zona</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="episodio" hidden aria-label="El episodio de 2016"></aside>
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la estación"></aside>
+</main>
+
+<dialog id="v-anios" class="vista" aria-labelledby="t-anios">
+  <div class="vcab"><h2 id="t-anios">Año por año</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p id="t-especie"></p>
+    <div class="caja"><table id="tabla"><thead></thead><tbody></tbody></table></div>
+    <p>El porcentaje usa solo las <span data-c="comparables"></span> estaciones con muestras en <span data-c="minimo"></span> meses o más de cada año entre <span data-c="desde"></span> y <span data-c="hasta"></span>. Los años anteriores tuvieron menos muestras y 2025 llega hasta septiembre, así que esos años van más claros en el gráfico y no se comparan con el resto.</p>
+    <button id="csv" class="boton">Descargar tabla</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>De dónde salen los datos</h3>
+    <p>Son las muestras del programa de monitoreo de mareas rojas que ejecuta el Instituto de Fomento Pesquero, publicadas por la <a href="https://geoportal.subpesca.cl/portal/home/item.html?id=f1e5bad853d94ea29f2f4f44ac1dd9b0">Subsecretaría de Pesca y Acuicultura</a>, Unidad de Gestión Sanitaria y Plagas Hidrobiológicas, versión de enero de 2026. La condición de uso es citar la fuente.</p>
+    <p>El archivo trae <span data-c="registros"></span> registros de <span data-c="estaciones"></span> estaciones. Se dejó fuera <span data-c="anteriores"></span> registro anterior a 2006. Cuando una estación tiene dos muestras el mismo día, lo que pasa <span data-c="repetidos"></span> veces, queda la mayor.</p>
+    <h3>Qué significa el nivel</h3>
+    <p>El laboratorio cuenta las células de cada microalga en el microscopio y las ordena en una escala de 0 a 9. Es una abundancia relativa, no una concentración en el mar ni una medida de toxina en los mariscos. Un nivel bajo no garantiza que un marisco sea seguro, y uno alto no dice cuánta toxina acumuló. Para eso está la autoridad sanitaria, que analiza los mariscos y decide las prohibiciones.</p>
+    <div class="caja"><table class="iz" id="escala-t"><thead><tr><th>Nivel</th><th>Nombre oficial</th><th>Células contadas</th></tr></thead><tbody></tbody></table></div>
+    <p>La ficha oficial repite en el nivel 3 el rango del nivel 4. Aquí se anota el que corresponde por la secuencia. En <span data-c="nivel_10"></span> datos, todos desde 2020, aparece un nivel 10 que la ficha no define. Se muestran como 9 y corresponden a otras microalgas, no a <i>Alexandrium catenella</i>.</p>
+    <h3>Cómo leer el gráfico</h3>
+    <p>El mapa y el gráfico comparten la misma latitud. Una mancha en el gráfico queda a la misma altura que las estaciones donde se midió. Cada cuadro muestra el nivel más alto del mes en esa franja, y los espacios vacíos son meses sin muestras.</p>
+    <h3>Por qué se dice que 2016 fue distinto</h3>
+    <p>No fue el año con más estaciones muy abundantes. Lo distinto fue la latitud. Al norte de los 43° S el nivel 5 o mayor aparece en <span data-c="altas43"></span> muestras de <span data-c="est43"></span> estaciones, todas de 2016. No se explica por haber medido más ese año, con <span data-c="m2016"></span> muestras en esa zona frente a un promedio de <span data-c="mOtros"></span> entre <span data-c="desde"></span> y <span data-c="hasta"></span>. Son pocas muestras, y por eso el mapa las muestra una por una.</p>
+    <h3>Lo que la red no ve</h3>
+    <p>Las estaciones están en canales, fiordos y golfos. No hay ninguna en la costa abierta de Chiloé frente a Cucao, donde se concentró parte del episodio de 2016, ni al norte de la Región de Los Lagos. Que una zona no tenga color no quiere decir que no hubo marea roja.</p>
+    <h3>Fuentes del episodio de 2016</h3>
+    <ul id="refs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve y fondo marino de GEBCO 2024 en la versión publicada en Zenodo (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin y ríos, lagos, rutas y ciudades de Natural Earth. Los límites son referenciales.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

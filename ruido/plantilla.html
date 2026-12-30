@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El ruido de las calles de Chile</title>
+<meta name="description" content="Lo que miden 17 estaciones de ruido del Ministerio del Medio Ambiente, hora a hora, de noche y de día.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/ruido/">
+<meta property="og:title" content="El ruido de las calles de Chile">
+<meta property="og:description" content="Lo que miden 17 estaciones, hora a hora, de noche y de día.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>El ruido de la calle</span></div>
+  <nav class="modos" aria-label="Medida"></nav>
+  <div class="vistas"><button data-vista="estaciones">Estaciones</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label>Zona <select id="zona"></select></label><label>Estación <select id="est"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de las estaciones. Las cifras están en la vista Estaciones."></div>
+    <canvas id="lienzo" role="img" aria-label="Una fila por estación, de norte a sur, y una columna por hora o por día. Las cifras están en la vista Estaciones."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista"><button id="andar"></button><input type="range" id="anio" step="1" aria-label="Hora o día"><output id="anio-n" for="anio"></output></div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la estación"></aside>
+</main>
+
+<dialog id="v-estaciones" class="vista" aria-labelledby="t-estaciones">
+  <div class="vcab"><h2 id="t-estaciones">Estación por estación</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>De norte a sur, en dBA. Promedio <span data-c="tramo"></span>, y al lado lo que el Ministerio informó en marzo de 2024.</p>
+    <div class="caja" style="max-width:none"><table id="tabla-e" class="toca"><thead><tr><th rowspan="2">Estación</th><th rowspan="2" class="izq">Región</th><th colspan="4" data-c="meses"></th><th colspan="2">Marzo de 2024</th></tr><tr><th style="text-align:right">Noche</th><th>Noches sobre 45</th><th>Día</th><th>Hora más tranquila</th><th>Noche</th><th>Día</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-a" class="boton">Descargar noches y días</button> <button id="csv-m" class="boton">Descargar hora a hora</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>De dónde salen los datos</h3>
+    <p>De la Red de Monitoreo de Ruido Ambiental del Ministerio del Medio Ambiente, que mide todo el día junto a calles de seis zonas urbanas. Se usaron <span data-c="horas"></span> horas de <span data-c="total"></span> estaciones, hasta el <span data-c="corte"></span>.</p>
+    <h3>Cómo se leen</h3>
+    <ul>
+      <li>El ruido se mide en decibeles A, dBA, que imitan cómo oye una persona. La escala no es pareja. Diez decibeles más son diez veces más energía de sonido.</li>
+      <li>Por eso los promedios se hacen con la energía y no con los decibeles. Una hora muy ruidosa pesa más que varias tranquilas.</li>
+      <li>La noche va de 23 a 7 horas y el día de 7 a 23, como los usa el Ministerio. La noche lleva la fecha del día en que empieza.</li>
+      <li>Un día o una noche entra si tiene al menos tres de cada cuatro horas. Hay <span data-c="noches"></span> noches y <span data-c="dias"></span> días.</li>
+    </ul>
+    <h3>Con qué se compara</h3>
+    <p>Chile tiene una norma para el ruido de industrias, locales y faenas, pero no se aplica al tránsito. La norma para el ruido de la calle está en elaboración. Por eso se usa la guía de la Organización Mundial de la Salud, que recomienda no pasar de 45 decibeles de noche por el tránsito. Es una recomendación para el promedio del año. De día se cuentan las estaciones sobre 65 solo para comparar. No es una norma ni una guía de salud.</p>
+    <h3>Comprobación</h3>
+    <p>En <span data-c="viejas"></span> estaciones hay también un promedio oficial de marzo de 2024, y los dos se parecen. El de Barrio Norte, en Concepción, quedó fuera porque daba más ruido de noche que de día y no calza con lo que el Ministerio informó en 2022 y 2023.</p>
+    <p>El Ministerio también informó el promedio de todo 2022 en siete de estas estaciones. De noche iba de 46 dBA en Ñuñoa a 71 en Autopista Central, así que las siete también pasaban de 45 en el año completo.</p>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>El resto del año. La red publica solo las últimas 48 horas, así que esta serie parte el 14 de diciembre de 2026, en época de fiestas y vacaciones.</li>
+      <li>El resto del país. Que una ciudad no aparezca no quiere decir que sea silenciosa.</li>
+      <li>De dónde viene cada ruido. El Ministerio puso las estaciones cerca de calles porque el tránsito es la principal fuente de ruido en las grandes ciudades, pero se registra todo lo que suena.</li>
+      <li>Las validaciones. La red no indica si estos datos ya fueron revisados.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales. Ubicación de las estaciones según la red.</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

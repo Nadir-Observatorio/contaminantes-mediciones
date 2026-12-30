@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El aire de Chile en el tiempo</title>
+<meta name="description" content="Partículas, dióxido de azufre y ozono en las estaciones de monitoreo de Chile, año por año y de norte a sur.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/aire/">
+<meta property="og:title" content="El aire de Chile en el tiempo">
+<meta property="og:description" content="Lo que midió cada estación de monitoreo, año por año y de norte a sur.">
+<meta property="og:locale" content="es_CL">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="conjunto.css">
+</head>
+<body>
+<header class="cabeza">
+  <div class="marca"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a><span>El aire en el tiempo</span></div>
+  <nav class="modos" aria-label="Medida"></nav>
+  <div class="vistas"><button data-vista="estaciones">Estaciones</button><button data-vista="riesgo">Riesgo</button><button data-vista="fuentes">Fuentes</button></div>
+</header>
+
+<main id="app">
+  <div class="portada" id="portada">
+    <h1 id="titulo"></h1>
+    <p id="lectura"></p>
+    <p id="riesgo"></p>
+    <div class="elegir"><label>Zona <select id="zona"></select></label><label>Estación <select id="est"></select></label></div>
+  </div>
+
+  <div class="escena" id="escena">
+    <div id="mapa" aria-label="Mapa de las estaciones. Las cifras están en la vista Estaciones."></div>
+    <canvas id="lienzo" role="img" aria-label="Una fila por estación, de norte a sur, y una columna por año. Las cifras están en la vista Estaciones."></canvas>
+    <div id="toque"></div>
+    <div class="nota" id="nota" hidden></div>
+  </div>
+
+  <div class="pista" id="pista"><button id="andar"></button><input type="range" id="anio" step="1" aria-label="Año o mes"><output id="anio-n" for="anio"></output></div>
+  <div class="leyenda" id="leyenda"></div>
+  <div class="mandos"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button><button id="todo" class="largo">Ver todo Chile</button><button id="lamina" class="largo">Descargar lámina</button></div>
+
+  <aside class="panel" id="ficha" hidden aria-label="Ficha de la estación"></aside>
+</main>
+
+<dialog id="v-estaciones" class="vista" aria-labelledby="t-estaciones">
+  <div class="vcab"><h2 id="t-estaciones">Estación por estación</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <p>De norte a sur. El último promedio es el del último año con datos suficientes, en µg/m³. La tercera columna de cada grupo cuenta los años sobre el valor anual de la norma, 20 para MP2,5, 50 para MP10 y 60 para dióxido de azufre. En ozono, los años que llegaron a 120.</p>
+    <div class="caja" style="max-width:none"><table id="tabla-e" class="toca"><thead><tr><th rowspan="2">Estación</th><th rowspan="2" class="izq">Región</th><th colspan="3">MP2,5</th><th colspan="3">MP10</th><th colspan="3">Dióxido de azufre</th><th colspan="3">Ozono</th></tr><tr><th style="text-align:right">Años</th><th>Último</th><th>Sobre</th><th>Años</th><th>Último</th><th>Sobre</th><th>Años</th><th>Último</th><th>Sobre</th><th>Años</th><th>Último</th><th>Desde 120</th></tr></thead><tbody></tbody></table></div>
+    <button id="csv-a" class="boton">Descargar promedios anuales</button> <button id="csv-m" class="boton">Descargar MP2,5 por mes</button>
+  </div>
+</dialog>
+
+<dialog id="v-riesgo" class="vista" aria-labelledby="t-riesgo">
+  <div class="vcab"><h2 id="t-riesgo">Medición, exposición y riesgo</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto" id="riesgo-cuerpo"></div>
+</dialog>
+
+<dialog id="v-fuentes" class="vista" aria-labelledby="t-fuentes">
+  <div class="vcab"><h2 id="t-fuentes">Fuentes y método</h2><button class="cerrar">Volver al mapa</button></div>
+  <div class="texto">
+    <h3>De dónde salen los datos</h3>
+    <p>Del Sistema de Información Nacional de Calidad del Aire, que reúne estaciones del Estado y de empresas. Se leyeron los promedios diarios publicados hasta el <span data-c="corte"></span> y con ellos se calculó el promedio de cada año. Son <span data-c="anios"></span> promedios anuales de <span data-c="total"></span> estaciones, <span data-c="mp25"></span> con MP2,5, <span data-c="mp10"></span> con MP10 y <span data-c="so2"></span> con dióxido de azufre. Para el ozono se leyeron los datos de cada hora de <span data-c="oz"></span> estaciones, <span data-c="ozanios"></span> años en total.</p>
+    <h3>Cómo se leen</h3>
+    <ul>
+      <li>Un año entra si tiene al menos 274 días con dato, tres de cada cuatro. Una celda gris es un año sin medir o con menos días.</li>
+      <li>Se usa el dato validado. Si no existe, el preliminar o el que está sin validar. El <span data-c="sinvalidar"></span> % de los promedios anuales tiene la mayoría de sus días sin validar, y se marca con un punto blanco cuando la fila es bastante alta y en la ficha de cada estación.</li>
+      <li>Los promedios por mes son de MP2,5 y juntan 2023, 2024 y 2025. Un solo mes extremo, como febrero de 2023, los empuja hacia arriba.</li>
+      <li>Las estaciones no son las mismas todos los años. Que haya más o menos sobre la norma depende también de cuántas miden y dónde. La barra bajo la trama muestra las dos cosas.</li>
+    </ul>
+    <h3>El ozono se mide de otra forma</h3>
+    <p>El ozono sube con el sol y casi desaparece de noche, así que el promedio del año diría poco. La norma mira las 8 horas seguidas con más ozono de cada día y toma el percentil 99, el valor que solo superan 3 o 4 días en el año. Aquí se hace lo mismo. Son 61 partes por mil millones, 120 µg/m³. La OMS recomienda 100 con la misma medida.</p>
+    <p>El resultado se comparó con el informe de la Superintendencia para Santiago. Los 15 valores de 2022 a 2024 coinciden, con diferencias de menos de una parte por mil millones.</p>
+    <h3>La norma</h3>
+    <p>El valor anual es de 20 µg/m³ para MP2,5, 50 para MP10 y 60 para dióxido de azufre. La ley compara el promedio de tres años seguidos en estaciones calificadas para eso, y lo declara la autoridad. Aquí se compara cada año por separado, así que un color sobre la norma no equivale a un incumplimiento declarado. Los valores diarios de la ficha son 50 para MP2,5 y 130 para MP10.</p>
+    <p>La Organización Mundial de la Salud recomienda no pasar de 5 en MP2,5 ni de 15 en MP10 como promedio del año. No fija un valor anual para el dióxido de azufre.</p>
+    <h3>Correcciones</h3>
+    <ul>
+      <li>Parte de las estaciones informa el dióxido de azufre en partes por mil millones. Se llevó a microgramos con la equivalencia de la norma chilena, 23 partes por 60 microgramos.</li>
+      <li>Se dejaron fuera <span data-c="descartes"></span> promedios de dióxido de azufre. En cuatro estaciones de Catemu y Panquehue los valores casi se triplican el 1 de enero de 2010 y vuelven a su nivel el 1 de enero de 2015, lo que calza con un cambio de unidad que el rótulo no recoge. En Doña Inés, en Diego de Almagro, la unidad declarada da valores muy lejanos a los de la estación vecina.</li>
+      <li>También salieron <span data-c="imposibles"></span> promedios de MP2,5 que no pueden ser. En tres el MP2,5 supera con holgura al MP10 de la misma estación, que lo incluye, y en uno el promedio del año es casi cero.</li>
+      <li>En Super Site, en Tocopilla, febrero de 2023 promedió 154 µg/m³ sin validar, muy por encima de las estaciones vecinas. Se muestra como viene.</li>
+      <li>Las tres estaciones de Machalí con dióxido de azufre suben varias veces en 2009 y 2010 y luego bajan. No se encontró la causa y se muestran como vienen.</li>
+      <li>El registro ubica <span data-c="movidas"></span> estaciones fuera de lugar. Se rehizo su posición con las coordenadas planas del mismo registro. En tres hubo que corregir un dígito.</li>
+      <li>Algunas estaciones llevan nombre de empresa en el registro. Aquí se nombran por su lugar o por su número.</li>
+    </ul>
+    <h3>Ozono que quedó fuera</h3>
+    <ul>
+      <li>Las estaciones que lo informan en microgramos o sin unidad. Sus valores son parecidos a los de estaciones vecinas que informan en partes por mil millones, y con otra unidad deberían ser casi el doble. No se pudo saber cuál es la correcta.</li>
+      <li>Once años con pocos días muy altos y el resto muy bajo, donde el valor del año supera 3,3 veces el promedio. Lo más probable es una falla del equipo, pero no se comprobó.</li>
+      <li>Las Condes y El Bosque no tienen 2026, porque les faltan demasiados días.</li>
+    </ul>
+    <h3>Lo que falta</h3>
+    <ul>
+      <li>Dióxido de nitrógeno, plomo y arsénico. El sistema los publica en pocas estaciones o en otra unidad.</li>
+      <li>Los lugares sin estación. Que un pueblo no aparezca no significa que su aire esté limpio.</li>
+      <li>De dónde viene la contaminación. Una estación mide lo que hay en el aire y no quién lo emitió.</li>
+    </ul>
+    <h3>Documentos</h3>
+    <ul id="docs"></ul>
+    <h3>Base cartográfica</h3>
+    <p>Relieve de GEBCO 2024 (10.5281/zenodo.15741950, CC BY 4.0), límites regionales de Sernageomin, rutas y ciudades de Natural Earth. Los límites son referenciales. Ubicación de las estaciones según el sistema oficial, reunida por el proyecto SINCA-scraper-Chile (licencia MIT).</p>
+    <p class="autor">Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente.</p>
+  </div>
+</dialog>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="datos.js"></script>
+<script src="base.js"></script>
+<script src="relieve.js"></script>
+<script src="conjunto.js"></script>
+<script src="riesgo.js"></script>
+<script src="comun.js"></script>
+<script src="textos.js"></script>
+<script src="hacer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

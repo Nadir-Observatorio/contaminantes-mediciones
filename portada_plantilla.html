@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contaminantes medidos en Chile, del aire al fondo del mar</title>
+<meta name="description" content="Doce mapas con mediciones de aire, ruido, relaves, pozos, ríos, lagos y mar de Chile, y con las centrales de viento y sol. Con sus fuentes, sus límites y los datos para descargar.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B1A2E">
+<link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/">
+<meta property="og:title" content="Contaminantes medidos en Chile">
+<meta property="og:description" content="Doce mapas, del aire al fondo del mar.">
+<meta property="og:locale" content="es_CL">
+<style>
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(aire/vendor/jost-400.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(aire/vendor/jost-500.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:600;font-display:swap;src:url(aire/vendor/jost-600.woff2) format("woff2")}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.12rem/1.5 Jost,system-ui,sans-serif;color:#fff;background:#04101E;overflow-x:hidden}
+a{color:inherit}h1,h2,p,ol{margin:0}
+:focus-visible{outline:3px solid #FFD45C;outline-offset:3px}
+.cabeza{position:absolute;inset:0 0 auto;z-index:3;height:3.6rem;display:flex;align-items:center;gap:1rem;padding:0 clamp(1.1rem,4vw,3.5rem);font-weight:500}
+.cabeza a{text-decoration:none;padding:.4rem 0}.cabeza a:first-child{font-weight:600;font-size:1.3rem}.cabeza a:last-child{margin-left:auto;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
+section{position:relative;isolation:isolate}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.inicio{height:max(44rem,100svh)}
+.inicio .titulo{position:absolute;left:clamp(1.1rem,4vw,3.5rem);top:5rem;right:1.1rem}
+h1{font-weight:600;font-size:clamp(3rem,1.6rem + 6vw,7rem);line-height:.94;letter-spacing:-.035em;max-width:12ch;text-wrap:balance}
+.titulo p{margin-top:1.1rem;font-size:clamp(1.15rem,1rem + .5vw,1.4rem);line-height:1.35;max-width:25rem;font-weight:500}
+.sitios{list-style:none;padding:0}
+.sitios li{position:absolute;transform:translate(-50%,-50%)}
+.sitios a{display:block;white-space:nowrap;background:#0B1A2E;color:#fff;text-decoration:none;font-weight:500;font-size:1rem;line-height:1.2;padding:.45rem .7rem .5rem;border-radius:2px}
+.sitios a:hover{background:#FFD45C;color:#0B1A2E}
+.escena{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:0 clamp(1.5rem,4vw,4.5rem);padding:clamp(4rem,9vw,8rem) clamp(1.1rem,4vw,3.5rem) clamp(5rem,10vw,9rem);min-height:46rem;align-items:center}
+.escena.der{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.escena.der .texto{order:2}
+.escena.ancha{grid-template-columns:1fr;gap:2rem;align-items:start}
+.ancha .texto{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 clamp(1.5rem,4vw,4.5rem);grid-auto-flow:row}.ancha h2{grid-row:1/4}.ancha .texto>:not(h2){grid-column:2}.ancha .texto h2+p{margin-top:.3rem}.ancha .abrir{justify-self:start}
+.dibujo{height:36rem;touch-action:pan-y}.ancha .dibujo{height:26rem}
+h2{font-weight:600;font-size:clamp(2.1rem,1.4rem + 2.6vw,3.9rem);line-height:1.02;letter-spacing:-.028em;text-wrap:balance}
+.texto p{margin-top:1rem;max-width:34rem}
+.clave{font-weight:500}
+.clave i{display:inline-block;width:.8em;height:.8em;border-radius:50%;background:var(--k);margin-right:.35em;vertical-align:-.06em}
+.abrir{display:inline-block;margin-top:1.6rem;padding:.8rem 1.3rem .85rem;font-weight:600;text-decoration:none;border-radius:2px;background:var(--b);color:var(--t)}
+.abrir:hover{background:#FFD45C;color:#0B1A2E}
+.oscuro{color:#14233A}.oscuro :focus-visible{outline-color:#14233A}
+.tuya{display:inline-block;margin-top:1.2rem;background:#FFD45C;color:#0B1A2E;font-weight:600;font-size:1.15rem;text-decoration:none;padding:.7rem 1.2rem .8rem;border-radius:2px}.tuya:hover{background:#fff}
+.cierre{background:#FFD45C;color:#0B1A2E;padding:clamp(3.2rem,7vw,6rem) clamp(1.1rem,4vw,3.5rem)}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2rem}.pasos>*{border-top:5px solid #0B1A2E;padding-top:.9rem;text-decoration:none;overflow-wrap:anywhere}.pasos b{display:block;font-weight:600;font-size:1.5rem;line-height:1.12;letter-spacing:-.015em;margin-bottom:.35rem}.pasos a b{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px}
+.pie{padding:3.5rem clamp(1.1rem,4vw,3.5rem) 4rem;display:grid;gap:1rem;color:#C9D5E1}.pie p{max-width:46rem}
+#globo{position:fixed;z-index:9;left:0;top:0;pointer-events:none;background:#fff;color:#0B1A2E;padding:.5rem .75rem;border-radius:2px;font-size:1rem;line-height:1.3;max-width:16rem;visibility:hidden}
+#globo b{display:block;font-weight:600}
+@media(max-width:860px){
+  .pasos{grid-template-columns:1fr}
+  .escena,.escena.der,.escena.ancha{grid-template-columns:minmax(0,1fr);gap:1.8rem;min-height:0;padding-block:3.6rem 5.5rem}
+  .escena.der .texto{order:0}.dibujo,.ancha .dibujo{height:25rem;margin-top:1.4rem}.ancha .texto{display:block}.ancha .texto h2+p{margin-top:1rem}#viento{padding-bottom:7.5rem}#relaves .dibujo{height:29rem}#rios .dibujo{height:27rem}#pozos .dibujo{height:32rem}
+  .cabeza a:last-child{font-size:1rem}.inicio{height:52rem}.titulo p{max-width:19rem}
+  .sitios a{font-size:.95rem;padding:.5rem .6rem .55rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="cabeza"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="https://nadir-observatorio.github.io/contaminantes-fuentes/">Mapa de fuentes</a></header>
+<main>
+<section class="inicio" data-d="inicio"><canvas aria-hidden="true"></canvas>
+  <div class="titulo"><h1>Del aire al fondo del mar</h1><p>Doce mapas de lo que se ha medido en Chile. Toca un lugar para empezar.</p><a class="tuya" href="tu-comuna/">Busca tu comuna</a></div>
+  <ol class="sitios" id="sitios"></ol>
+</section>
+
+<section class="escena oscuro" id="aire" data-d="aire" style="--b:#7E1D3A;--t:#fff"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>En 29 de 91 estaciones el aire pasa la norma</h2>
+  <p class="clave" style="--k:#7E1D3A">Cada nube es una estación. Mientras más arriba, más partículas finas en 2026. <br><i></i>Sobre la norma</p>
+  <p>Respirar partículas finas por años causa enfermedades del corazón y los pulmones, y cáncer.</p>
+  <a class="abrir" href="aire/">Ver el mapa del aire</a></div><div class="dibujo"></div></section>
+
+<section class="escena der" id="ruido" data-d="ruido" style="--b:#C8F169;--t:#171A3D"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>De noche, los 17 puntos medidos suenan más de lo que recomienda la OMS</h2>
+  <p class="clave" style="--k:#FF6A4D">Cada columna es una estación junto a una calle, como el medidor de volumen de un equipo de música. Es el promedio de <!--NOCHES-->. <br><i></i>Sobre 45 decibeles</p>
+  <p>El ruido del tránsito altera el sueño. Se midió en la calle y no dentro de las casas.</p>
+  <a class="abrir" href="ruido/">Ver el mapa del ruido</a></div><div class="dibujo"></div></section>
+
+<section class="escena ancha oscuro" id="viento" data-d="viento" style="--b:#5A2C52;--t:#fff"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>764 centrales solares y 68 parques eólicos</h2>
+  <p class="clave">Cada torre es un parque, más alta si es más potente. Cada panel es una central solar.</p>
+  <p>Producen sin contaminar el aire. El ruido puede molestar a los vecinos y las aspas matan aves.</p>
+  <a class="abrir" href="viento-y-sol/">Ver el mapa de viento y sol</a></div><div class="dibujo"></div></section>
+
+<section class="escena der" id="relaves" data-d="relaves" style="--b:#FFC34D;--t:#3B1410"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>811 depósitos de relaves, 348 abandonados</h2>
+  <p class="clave" style="--k:#FFC34D">Un relave es el material molido que queda después de sacar el metal. Cada montón es un depósito, y cada cerro reúne los de una región. <br><i></i>Abandonado</p>
+  <p>En algunos se midió arsénico, que causa cáncer, y plomo, que daña el desarrollo de los niños. Se midió el relave y no el suelo de las casas.</p>
+  <a class="abrir" href="relaves/">Ver el mapa de relaves</a></div><div class="dibujo"></div></section>
+
+<section class="escena ancha" id="pozos" data-d="pozos" style="--b:#FF9474;--t:#2A0F12"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>57 de 839 pozos tienen arsénico sobre el máximo para beber</h2>
+  <p class="clave" style="--k:#FF4B36">Cada gota es un pozo que se midió, en cuatro zonas del país. Donde hay más agua dibujada se midieron más pozos. <br><i></i>Tiene más arsénico que el máximo</p>
+  <p>Beber por años agua con arsénico causa cáncer. Es agua del pozo y no de la llave.</p>
+  <a class="abrir" href="pozos/">Ver el mapa de los pozos</a></div><div class="dibujo"></div></section>
+
+<section class="escena der" id="rios" data-d="rios" style="--b:#B7F0DD;--t:#0B3B33"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>En 40 de 368 puntos de los ríos el arsénico pasa la norma de riego</h2>
+  <p class="clave" style="--k:#FF6A4D">El agua baja de la cordillera al mar. Cada hilo es un lugar donde se mide. Casi todos los que pasan la norma están en el norte. <br><i></i>Sobre la norma</p>
+  <p>Parte de ese arsénico es natural, por volcanes y aguas termales. El mapa muestra doce medidas, desde 1965.</p>
+  <a class="abrir" href="rios/">Ver el mapa de los ríos</a></div><div class="dibujo"></div></section>
+
+<section class="escena oscuro" id="mapocho" data-d="mapocho" style="--b:#14233A;--t:#fff"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>En diciembre el cobre del Mapocho llegó a 900 veces la norma de riego</h2>
+  <p class="clave" style="--k:#fff">La gota blanca es la norma, 0,20 miligramos por litro. Todas juntas son lo que midió el laboratorio de la faena en Los Almendros el 19 de diciembre, 180.</p>
+  <p>El cobre es tóxico para la vida del río. El manganeso detuvo plantas de agua potable.</p>
+  <a class="abrir" href="mapocho-2026/">Ver los derrames paso a paso</a></div><div class="dibujo"></div></section>
+
+<section class="escena ancha oscuro" id="celulosa" data-d="celulosa" style="--b:#14233A;--t:#fff"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>Los cisnes del río Cruces bajaron de 5.724 a 553 en dos años</h2>
+  <p class="clave">Cada línea blanca es un mes de conteo, desde 2000 hasta 2025. Las cifras son el promedio mensual de 2003 y de 2005.</p>
+  <p>El mapa pone al lado el agua del río y lo que descargan ocho plantas de celulosa. No afirma la causa.</p>
+  <a class="abrir" href="celulosa/">Ver el río Cruces</a></div><div class="dibujo"></div></section>
+
+<section class="escena" id="lagos" data-d="lagos" style="--b:#FFD45C;--t:#0B1A2E"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>En 18 de 64 lagos no se ve ni a un metro y medio</h2>
+  <p class="clave" style="--k:#C6D94E">Cada rayo es un lago, de norte a sur. Llega hasta donde se alcanza a ver bajo el agua. <br><i></i>Menos de 1,5 metros</p>
+  <p>El agua turbia puede ser natural. El fósforo en exceso alimenta algas, y algunas producen toxinas.</p>
+  <a class="abrir" href="lagos/">Ver el mapa de los lagos</a></div><div class="dibujo"></div></section>
+
+<section class="escena der" id="mar" data-d="mar" style="--b:#8BE3F2;--t:#062B47"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>El mar tenía menos bacterias fecales en 2017 que en los 90</h2>
+  <p class="clave" style="--k:#FF7A59">Cada círculo es una de cada 100 muestras. <br><i></i>Sobre el máximo para bañarse</p>
+  <p>Las bacterias fecales avisan que hay aguas servidas, que pueden causar diarrea e infecciones. No hay datos después de 2017.</p>
+  <a class="abrir" href="mar/">Ver el mapa del mar</a></div><div class="dibujo"></div></section>
+
+<section class="escena" id="marea" data-d="marea" style="--b:#FF5A5F;--t:#1B0710"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>Solo en 2016 la marea roja llegó con fuerza tan al norte</h2>
+  <p class="clave" style="--k:#FF5A5F">Cada columna es un año, de 2006 a 2025, con el norte arriba. Las manchas son la microalga <em>Alexandrium catenella</em>. <br><i></i>Muy abundante</p>
+  <p>Comer mariscos con su toxina puede matar, y cocerlos no la elimina.</p>
+  <a class="abrir" href="marea-roja/">Ver el mapa de la marea roja</a></div><div class="dibujo"></div></section>
+
+<section class="escena der" id="salmoneras" data-d="fondo" style="--b:#F1E27A;--t:#10131C"><canvas aria-hidden="true"></canvas>
+  <div class="texto"><h2>En 57 de 261 salmoneras el fondo salió anaeróbico dos veces o más</h2>
+  <p class="clave" style="--k:#F1E27A">Cada mancha es un centro de cultivo, de norte a sur. Son los que tienen cuatro resultados o más, entre 2015 y 2024. <br><i></i>Dos veces o más</p>
+  <p>Anaeróbico quiere decir que al fondo le falta oxígeno. La vida que está ahí pierde el que necesita.</p>
+  <a class="abrir" href="salmoneras/">Ver el mapa de las salmoneras</a></div><div class="dibujo"></div></section>
+<div class="cierre"><h2>¿Y ahora qué?</h2>
+  <div class="pasos">
+    <a href="tu-comuna/"><b>Busca tu comuna</b><span>Lo que se ha medido ahí, lo que falta y a quién acudir.</span></a>
+    <div><b>Abre un mapa y toca ¿Y ahora qué?</b><span>Dice qué deja claro, quién se hace cargo y qué puedes hacer, si vives cerca, trabajas en un servicio público o investigas.</span></div>
+    <a href="mailto:nadir.observatorio@gmail.com?subject=Contaminantes"><b>Trabajemos juntos</b><span>Si tienes datos, una pregunta o quieres mirar a fondo un lugar, escribe a nadir.observatorio@gmail.com</span></a>
+  </div></div>
+</main>
+<footer class="pie">
+  <p>Un registro o una medición no prueba quién contaminó ni que alguien se haya enfermado. Cada mapa explica qué se puede concluir y qué no, con sus fuentes y sus datos para descargar.</p>
+  <p>Hecho por Camilo López Barra, geógrafo. Código con licencia MIT. Los datos conservan la condición de su fuente, indicada en cada mapa. <a href="https://github.com/Nadir-Observatorio/contaminantes-mediciones">Código y datos</a></p>
+</footer>
+<div id="globo" role="status"></div>
+<script>
+"use strict";
+const P = /*DATOS*/;
+const quieto = matchMedia("(prefers-reduced-motion:reduce)"), F = (v, n = 0) => v.toLocaleString("es-CL", {minimumFractionDigits: n, maximumFractionDigits: n});
+const mega = v => v ? `de ${F(v, v < 10 ? 1 : 0)} megawatts` : "sin potencia informada";
+const pl = (n, a, b) => `${F(n)} ${n === 1 ? a : b}`;
+// Azar siempre igual, para que el dibujo no cambie al girar el teléfono
+const azar = s => () => {s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296};
+const cielo = (g, W, H, ...c) => {const q = g.createLinearGradient(0, 0, 0, H); c.forEach(([p, k]) => q.addColorStop(p, k)); g.fillStyle = q; g.fillRect(0, 0, W, H)};
+const linea = (g, x0, y0, x1, y1, k, a = 1, d = []) => {g.strokeStyle = k; g.lineWidth = a; g.setLineDash(d); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([])};
+const disco = (g, x, y, r, k) => {g.fillStyle = k; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill()};
+const letra = (g, t, x, y, k, tam = 15, al = "left", peso = 500) => {g.font = `${peso} ${tam}px Jost,sans-serif`; g.textAlign = al; g.fillStyle = k; g.fillText(t, x, y)};
+const rotulo = (g, t, x, y, al) => {g.font = "600 15px Jost,sans-serif"; const w = g.measureText(t).width + 14; g.fillStyle = "#0B1A2E"; g.fillRect(al === "right" ? x - w : x, y - 16, w, 22); letra(g, t, al === "right" ? x - 7 : x + 7, y, "#fff", 15, al, 600)};
+const fundir = (g, W, H, k) => {const q = g.createLinearGradient(0, H - 170, 0, H); q.addColorStop(0, k + "00"); q.addColorStop(1, k); g.fillStyle = q; g.fillRect(0, H - 170, W, 170)};
+// Perfil de cerros o de olas que une una escena con la siguiente
+function perfil(g, W, y, alto, k, semilla, suave = false) {
+  const r = azar(semilla), n = Math.max(6, Math.round(W / (suave ? 210 : 95))), p = Array.from({length: n + 3}, (_, i) => [(i - 1) * W / n, y - alto * (suave ? .3 + .7 * r() : i % 2 ? .45 + .55 * r() : .35 * r())]);
+  g.fillStyle = k; g.beginPath(); g.moveTo(-9, y + 999); g.lineTo(p[0][0], p[0][1]);
+  for (let i = 1; i < p.length; i++) {if (suave) {const m = (p[i - 1][0] + p[i][0]) / 2; g.bezierCurveTo(m, p[i - 1][1], m, p[i][1], p[i][0], p[i][1])} else g.lineTo(p[i][0], p[i][1])}
+  g.lineTo(W + 9, y + 999); g.fill();
+}
+const nubes = P.aire.map((q, i) => [...q, i]).sort((a, b) => b[1] - a[1]);
+
+// Cada dibujo recibe el lienzo de toda la sección, el rectángulo de los datos y una lista donde anota lo que se puede tocar
+const D = {
+  inicio(g, W, H) {
+    const ch = W < 860, s = H * (ch ? .665 : .62), X = u => u * W, Y = v => s + v * (H - s), cum = H * (ch ? .43 : .24);
+    cielo(g, W, s + 40, [0, "#0F5CA8"], [.55, "#3E9BD6"], [1, "#BFE6EE"]);
+    disco(g, W * (ch ? .8 : .7), H * (ch ? .4 : .2), ch ? 26 : 46, "#FFD45C");
+    const cad = (pts, k) => {g.fillStyle = k; g.beginPath(); g.moveTo(X(pts[0][0]), H); pts.forEach(p => g.lineTo(X(p[0]), p[1])); g.lineTo(X(1.02), H); g.fill()}, a = v => s - (s - cum) * v;
+    cad([[.52, a(.1)], [.6, a(.32)], [.66, a(.2)], [.74, a(.62)], [.8, a(.44)], [.88, a(.9)], [.94, a(.68)], [1.02, a(.98)]], "#8FB6CF");
+    cad([[.6, a(.02)], [.7, a(.2)], [.76, a(.5)], [.8, a(.38)], [.9, a(.8)], [.95, a(.6)], [1.02, a(.86)]], "#A4482C");
+    [[.76, .5, .06], [.9, .8, .1]].forEach(([u, v, h]) => {g.fillStyle = "#FFF4E3"; g.beginPath(); g.moveTo(X(u), a(v)); g.lineTo(X(u - h * .22), a(v - h * 1.15)); g.lineTo(X(u), a(v - h * .7)); g.lineTo(X(u + h * .26), a(v - h * 1.25)); g.fill()});
+    // Mar
+    const m = g.createLinearGradient(0, s, 0, H); m.addColorStop(0, "#1E93B8"); m.addColorStop(.45, "#0C4F80"); m.addColorStop(1, "#04162C"); g.fillStyle = m; g.fillRect(0, s + 3, W * .5, H);
+    g.fillStyle = "#0A0F1C"; g.beginPath(); g.moveTo(0, H); g.lineTo(0, Y(.86)); g.bezierCurveTo(X(.14), Y(.9), X(.2), Y(.72), X(.27), Y(.6)); g.lineTo(X(.3), H); g.fill();
+    // Tierra en corte
+    const suelo = (d, k) => {g.fillStyle = k; g.beginPath(); g.moveTo(X(.14) , H); g.bezierCurveTo(X(.24), Y(.7 + d * .2), X(.3), Y(.3 + d), X(.37), Y(d - .02)); g.bezierCurveTo(X(.43), Y(d) - 26, X(.47), Y(d) - 26, X(.52), Y(d) - 6); g.lineTo(X(.7), Y(d) - 8); g.lineTo(X(1), Y(d) - 26); g.lineTo(W, H); g.fill()};
+    suelo(0, "#4E8F5B"); suelo(.055, "#C98A4B"); suelo(.27, "#8E4A32"); suelo(.58, "#54272A");
+    // Agua que baja de la cordillera
+    g.strokeStyle = "#4FC6E0"; g.lineWidth = ch ? 4 : 7; g.lineCap = "round"; g.beginPath(); g.moveTo(X(.9), a(.62)); g.bezierCurveTo(X(.84), a(.3), X(.8), a(.12), X(.7), s - 6); g.bezierCurveTo(X(.62), s + 2, X(.52), s - 14, X(.44), s - 18); g.lineTo(X(.36), s + 4); g.stroke(); g.lineCap = "butt";
+    g.fillStyle = "#4FC6E0"; g.beginPath(); g.ellipse(X(.64), s - 1, W * .055, ch ? 6 : 11, 0, 0, 7); g.fill();
+    // Ciudad con humo, torres, relave y pozos
+    const r = azar(4); for (let i = 0; i < 9; i++) {const h = (ch ? 12 : 22) + r() * (ch ? 26 : 52); g.fillStyle = i % 2 ? "#23344E" : "#3B4F6E"; g.fillRect(X(.475 + i * .012), s - 8 - h, W * .0105, h)}
+    for (let i = 0; i < 12; i++) disco(g, X(.47 + r() * .13), s - (ch ? 58 : 105) - r() * (ch ? 34 : 60), (ch ? 8 : 16) + r() * (ch ? 8 : 18), "rgba(126,75,58,.28)");
+    [.405, .43, .455].forEach((u, i) => torre(g, X(u), s - 20, (ch ? 50 : 96) - i * 9, "#fff", i));
+    g.fillStyle = "#FFC34D"; [0, 1, 2].forEach(i => {const w = W * (.085 - i * .022), h = ch ? 7 : 13, y = a(.17) - i * h, x = X(.775); g.beginPath(); g.moveTo(x - w / 2, y); g.lineTo(x - w / 2 + 6, y - h + 1.5); g.lineTo(x + w / 2 - 6, y - h + 1.5); g.lineTo(x + w / 2, y); g.fill()});
+    [[.55, .3], [.575, .5], [.6, .22], [.72, .42], [.745, .3]].forEach(([u, d]) => {linea(g, X(u), s - 4, X(u), Y(d), "#0D0A12", ch ? 4 : 6); linea(g, X(u), Y(d * .55), X(u), Y(d), "#5FD6EA", ch ? 2 : 3)});
+    // Balsas y marea
+    [.06, .1, .14].forEach(u => {g.strokeStyle = "#fff"; g.lineWidth = 2; g.beginPath(); g.ellipse(X(u), s + 3, W * .016, 3.5, 0, 0, 7); g.stroke(); g.strokeStyle = "rgba(255,255,255,.45)"; g.lineWidth = 1; g.beginPath(); g.moveTo(X(u - .015), s + 4); g.quadraticCurveTo(X(u), Y(.3), X(u + .015), s + 4); g.stroke()});
+    for (let i = 0; i < 80; i++) disco(g, X(.03 + r() * .25), Y(.33 + r() * .2), 1 + r() * (ch ? 2.4 : 4), "rgba(255,90,95,.75)");
+  },
+  aire(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#BFE6EE"], [.5, "#F1DDBB"], [1, "#F2B36B"]);
+    perfil(g, W, H - 34, 90, "#D98F55", 11); perfil(g, W, H, 74, "#F6C667", 3);
+    const n = nubes.length, tope = 50, Y = v => R.y + R.h * (1 - v / tope), X = i => R.x + 14 + (R.w - 28) * (i + .5) / n;
+    nubes.forEach(([nom, , v], i) => {
+      const mal = v > 20, r = 5 + v * (R.w < 500 ? .26 : .5), x = X(i), y = Y(v), q = g.createRadialGradient(x, y, 0, x, y, r * 1.7); q.addColorStop(0, mal ? "rgba(126,29,58,.62)" : "rgba(47,107,140,.42)"); q.addColorStop(1, mal ? "rgba(126,29,58,0)" : "rgba(47,107,140,0)"); disco(g, x, y, r * 1.7, q);
+      disco(g, x, y, mal ? 4.5 : 3.2, mal ? "#7E1D3A" : "#2A6485"); T.push([x, y, `<b>${nom}</b>${F(v, 1)} microgramos por metro cúbico. La norma es 20`]);
+    });
+    linea(g, R.x, Y(20), R.x + R.w, Y(20), "#14233A", 2); letra(g, R.w < 500 ? "Norma, 20" : "Norma chilena, 20", R.x, Y(20) - 9, "#14233A", 15, "left", 600);
+    const m = nubes.reduce((p, q, i) => q[2] > p[1] ? [i, q[2], q[0]] : p, [0, 0]), x = X(m[0]); letra(g, `${m[2].split(",")[0]}, ${F(m[1], 1)}`, x - 16, Y(m[1]) + 5, "#14233A", 16, "right", 600);
+    letra(g, "Norte", R.x, R.y + R.h + 22, "#14233A", 15); letra(g, "Sur", R.x + R.w, R.y + R.h + 22, "#14233A", 15, "right");
+  },
+  ruido(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#F6C667"], [.13, "#C9607A"], [.32, "#3C2F86"], [.6, "#1B1E4A"], [1, "#12142F"]);
+    const cel = R.w < 560, r = azar(21), sue = R.y + R.h - (cel ? 6 : 14), b0 = 30, b1 = 74, paso = 2, util = R.h - (cel ? 40 : 60), esc = util / (b1 - b0), Y = v => sue - (v - b0) * esc, n = P.ruido.length, izq = cel ? 80 : 84, a = (R.w - izq) / n, x0 = R.x + izq;
+    for (let i = 0; i < 60; i++) disco(g, W * r(), H * (.2 + .3 * r()), .9 + r(), "rgba(255,255,255,.6)");
+    // La ciudad detrás, con algunas ventanas encendidas
+    const m = Math.ceil(W / (cel ? 44 : 74)), e = W / m; for (let i = 0; i < m; i++) {const h = R.h * (.18 + .4 * r()), x = i * e; g.fillStyle = i % 2 ? "#0F1130" : "#191A44"; g.fillRect(x, sue - h, e + 1, h); g.fillStyle = "rgba(255,212,92,.5)"; for (let f = 0; f * 24 < h - 26; f++) for (let k = 0; k < 2; k++) if (r() < .22 && (cel || x + e < R.x + R.w)) g.fillRect(x + e * (.2 + .38 * k), sue - h + 14 + f * 24, e * .16, 9)}
+    g.fillStyle = "#07081A"; g.fillRect(0, sue, W, H - sue); for (let x = 12; x < W; x += 54) {g.fillStyle = "rgba(255,255,255,.5)"; g.fillRect(x, sue + (cel ? 28 : 34), 26, 3)}
+    // Medidor de volumen de cada estación
+    [...P.ruido].sort((p, q) => p[1] - q[1]).forEach(([nom, no, di], i) => {
+      const x = x0 + i * a, w = a * .7; for (let v = b0 - 1; v < no; v += paso) {const f = Math.min(1, (no - v) / paso), h = paso * esc; g.fillStyle = v < 45 ? "#C8F169" : "#FF6A4D"; g.fillRect(x, Y(v) - h * f + 1.5, w, Math.max(1, h * f - 3))}
+      for (let v = b0 + 4; v <= no + 4; v += 4) T.push([x + w / 2, Y(Math.min(v, no)), `<b>${nom}</b>${F(no, 1)} decibeles de noche y ${F(di, 1)} de día`]);
+      if (!cel || i === 0 || i === n - 1) letra(g, F(no), x + w / 2, Y(no) - 9, "#fff", cel ? 14 : 15, "center", 600);
+    });
+    linea(g, R.x, Y(45), R.x + R.w, Y(45), "#fff", 2); rotulo(g, "OMS, 45", R.x, Y(45) - 8, "left");
+    perfil(g, W, H, 44, "#F6C667", 37, true);
+  },
+  viento(g, W, H, R, T, t) {
+    cielo(g, W, H, [0, "#F6C667"], [.45, "#FBE3A2"], [.8, "#F7A86B"], [1, "#F7A86B"]);
+    const yb = R.y + R.h * .47; disco(g, W * .7, yb - R.h * .12, Math.min(W * .24, 190), "#FFF3C9"); perfil(g, W, yb + 60, 120, "#C9746A", 21, true); perfil(g, W, yb + 60, 56, "#8E4A6B", 8, true); g.fillStyle = "#5A2C52"; g.fillRect(0, yb + 40, W, H); perfil(g, W, yb + 70, 40, "#5A2C52", 5, true);
+    P.viento.forEach(([n, mw], i) => {const x = R.x + 8 + (R.w - 16) * (i + .5) / P.viento.length, h = 18 + Math.sqrt(mw / 400) * R.h * .4, y = yb + 44 + (i % 3) * 7; torre(g, x, y, h, "#fff", t * .6 + i, Math.min(h * .42, R.w / 68 * 2.6)); T.push([x, y - h * .7, `<b>${n}</b>Parque eólico ${mega(mw)}`, 16])});
+    const y0 = yb + 84, alto = R.y + R.h + 40 - y0, k = P.sol.length, c = Math.ceil(Math.sqrt(k * R.w / alto * .62)), f = Math.ceil(k / c), a = R.w / c, b = alto / f;
+    P.sol.forEach(([n, mw], i) => {const x = R.x + (i % c) * a, y = y0 + Math.floor(i / c) * b; g.fillStyle = mw >= 50 ? "#FFD45C" : mw >= 9 ? "#E98A4E" : "#A9577A"; g.beginPath(); g.moveTo(x + a * .22, y); g.lineTo(x + a * .96, y); g.lineTo(x + a * .78, y + b * .68); g.lineTo(x + a * .04, y + b * .68); g.fill(); T.push([x + a / 2, y + b / 3, `<b>${n}</b>Central solar ${mega(mw)}`])});
+    let x = R.x; const ley = [["#FFD45C", "50 megawatts o más"], ["#E98A4E", "9 a 50"], ["#A9577A", "Menos de 9"]], yl = y0 + alto + 26; ley.forEach(([q, s]) => {g.fillStyle = q; g.fillRect(x, yl - 11, 13, 11); letra(g, s, x + 18, yl, "#fff", R.w < 500 ? 14 : 15); x += g.measureText(s).width + (R.w < 500 ? 30 : 40)});
+    perfil(g, W, H, 46, "#B5452B", 31);
+  },
+  relaves(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#B5452B"], [1, "#7C2A22"]); perfil(g, W, H * .42, 150, "rgba(255,170,90,.13)", 17); perfil(g, W, H * .8, 170, "rgba(45,10,14,.2)", 23);
+    // Una faena por región. Cada cerro está hecho con sus depósitos, de abajo hacia arriba
+    const N = ["", "activo", "inactivo", "abandonado", "en revisión"], reg = [...new Set(P.relaves.map(q => q[5]))].map(r => {const c = P.relaves.filter(q => q[5] === r), u = [4, 2, 1, 3].flatMap(e => c.flatMap(q => Array(q[e]).fill([q[0], e]))); return {r, u, ab: c.reduce((s, q) => s + q[3], 0), k: Math.ceil((Math.sqrt(8 * u.length + 1) - 1) / 2)}});
+    const cel = R.w < 560, filas = cel ? [reg.slice(0, 3), reg.slice(3, 5), reg.slice(5)] : [reg.slice(0, 4), reg.slice(4)], tam = cel ? 14 : 17, pie = cel ? 46 : 58, prop = .74, sep = cel ? 8 : 20;
+    g.font = `600 ${tam}px Jost,sans-serif`; const anc = (q, e) => Math.max(q.k * e, g.measureText(q.r).width), ancho = (f, e) => f.reduce((s, q) => s + anc(q, e), 0) + sep * (f.length - 1), alto = e => filas.reduce((s, f) => s + Math.max(...f.map(q => q.k)) * e * prop + pie, 0);
+    let e = 22; while (e > 4 && (alto(e) > R.h || filas.some(f => ancho(f, e) > R.w))) e -= .2;
+    let y = R.y + (R.h - alto(e)) / 2;
+    filas.forEach(f => {
+      y += Math.max(...f.map(q => q.k)) * e * prop; const hueco = Math.min((R.w - ancho(f, e)) / f.length, cel ? 40 : 60); let x = R.x + (R.w - ancho(f, e) - hueco * (f.length - 1)) / 2;
+      linea(g, R.x, y + 1.5, R.x + R.w, y + 1.5, "#4A1715", 3);
+      f.forEach(q => {
+        const w = anc(q, e), m = x + w / 2; let i = 0;
+        for (let c = q.k, p = 0; i < q.u.length; c--, p++) {const n = Math.min(c, q.u.length - i), x0 = m - n * e / 2, yb = y - p * e * prop;
+          for (let j = 0; j < n; j++, i++) {const [nom, es] = q.u[i], a = x0 + j * e; g.fillStyle = es === 3 ? "#FFC34D" : "#E5835A"; g.beginPath(); g.moveTo(a + e * .02, yb); g.lineTo(a + e * .27, yb - e * prop * .88); g.lineTo(a + e * .73, yb - e * prop * .88); g.lineTo(a + e * .98, yb); g.fill(); g.fillStyle = "rgba(60,15,15,.28)"; g.beginPath(); g.moveTo(a + e * .6, yb); g.lineTo(a + e * .56, yb - e * prop * .88); g.lineTo(a + e * .73, yb - e * prop * .88); g.lineTo(a + e * .98, yb); g.fill();
+            T.push([a + e / 2, yb - e * .35, `<b>${nom}</b>Depósito ${N[es]}. En ${q.r === "Metropolitana" ? "la Metropolitana" : q.r} hay ${pl(q.u.length, "depósito", "depósitos")} y ${pl(q.ab, "abandonado", "abandonados")}`])}}
+        letra(g, q.r, m, y + tam + 5, "#fff", tam, "center", 600); letra(g, F(q.u.length), m, y + tam * 2 + 6, "#FFD9A0", tam + 1, "center", 600); x += w + sep + hueco;
+      }); y += pie;
+    });
+    perfil(g, W, H, 34, "#4A1D1E", 9, true);
+  },
+  pozos(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#4A1D1E"], [1, "#210E17"]); [.3, .52, .74].forEach((p, i) => perfil(g, W, H * p + 60, 36, ["rgba(200,110,70,.13)", "rgba(20,5,12,.22)", "rgba(120,60,90,.14)"][i], 40 + i, true));
+    // Cuatro pozos cortados por la mitad. Cada gota es un pozo medido de esa zona
+    const cel = R.w < 700, Z = [["De Arica a", "Antofagasta"], ["De Atacama", "a Valparaíso"], ["De Santiago", "al Maule"], ["Del Ñuble a", "Los Lagos"]].map((n, i) => {const p = P.pozos.filter(q => q[3] === i).sort((a, b) => a[2] - b[2]); return {n, p, m: p.filter(q => q[2] > .01).length}});
+    const col = R.w / 4, w = cel ? Math.min(64, col - 16) : Math.min(190, col * (col < 270 ? .32 : .43)), ys = R.y + (cel ? 128 : 92), yf = R.y + R.h - 6, hond = yf - ys, mx = Math.max(...Z.map(z => z.p.length)); let e = 26; while (Math.ceil(mx / Math.floor((w - 6) / e)) * e * 1.04 > hond - 22) e -= .1;
+    perfil(g, W, H, 60, "#0F5A4C", 14, true); g.fillStyle = "#7E9A4A"; g.fillRect(0, ys - 5, W, 7); g.fillStyle = "#6B3A2A"; g.fillRect(0, ys + 2, W, 5);
+    const gota = (x, y, r, k) => {g.fillStyle = k; g.beginPath(); g.moveTo(x, y - r * 1.25); g.bezierCurveTo(x + r * .5, y - r * .5, x + r, y - r * .05, x + r, y + r * .3); g.arc(x, y + r * .3, r, 0, Math.PI); g.bezierCurveTo(x - r, y - r * .05, x - r * .5, y - r * .5, x, y - r * 1.25); g.fill()};
+    Z.forEach((z, i) => {
+      const x0 = cel ? R.x + i * col + (col - w) / 2 : R.x + i * col, m = x0 + w / 2, c = Math.floor((w - 6) / e), a = (w - 6) / c, b = e * 1.04, muro = cel ? 5 : 9, br = cel ? 16 : 26, te = cel ? 58 : 88;
+      g.fillStyle = "#C9A47E"; g.fillRect(x0 - muro, ys, w + muro * 2, hond + muro); g.fillStyle = "#12070B"; g.fillRect(x0, ys, w, hond);
+      g.strokeStyle = "#8A6248"; g.lineWidth = 1; for (let y = ys + 14; y < yf; y += cel ? 13 : 18) {g.beginPath(); g.moveTo(x0 - muro, y); g.lineTo(x0, y); g.moveTo(x0 + w, y); g.lineTo(x0 + w + muro, y); g.stroke()}
+      const niv = yf - Math.ceil(z.p.length / c) * b - 5; g.fillStyle = "#123F55"; g.fillRect(x0, niv, w, yf - niv);
+      // Techo, postes, brocal, cuerda y balde
+      g.fillStyle = "#8A5A3C"; g.fillRect(x0 + 2, ys - te * .72, cel ? 3 : 6, te * .72); g.fillRect(x0 + w - (cel ? 5 : 8), ys - te * .72, cel ? 3 : 6, te * .72); g.fillStyle = "#E2643F"; g.beginPath(); g.moveTo(x0 - muro * 1.6, ys - te * .66); g.lineTo(m, ys - te); g.lineTo(x0 + w + muro * 1.6, ys - te * .66); g.fill();
+      linea(g, m, ys - te * .66, m, ys - br - (cel ? 7 : 12), "#F3DCC0", 1.5); g.fillStyle = "#F3DCC0"; const bw = cel ? 6 : 10; g.beginPath(); g.moveTo(m - bw, ys - br - bw); g.lineTo(m + bw, ys - br - bw); g.lineTo(m + bw * .75, ys - br + 2); g.lineTo(m - bw * .75, ys - br + 2); g.fill();
+      g.fillStyle = "#D9B48A"; g.fillRect(x0 - muro, ys - br, w + muro * 2, br); g.strokeStyle = "#8A6248"; g.lineWidth = 1.2; for (let f = 0; f < 2; f++) {const y = ys - br + f * br / 2; g.strokeRect(x0 - muro, y, w + muro * 2, br / 2); for (let x = x0 - muro + (f ? br * .5 : br); x < x0 + w + muro; x += br) {g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + br / 2); g.stroke()}}
+      z.p.forEach(([nom, , v], j) => {const x = x0 + 3 + (j % c + .5) * a, y = yf - (Math.floor(j / c) + .5) * b, mal = v > .01; gota(x, y, e * .37, mal ? "#FF4B36" : "#5FC9DE"); T.push([x, y, `<b>${nom}</b>${v ? F(v, v < .01 ? 4 : v < 1 ? 3 : 1) + " miligramos de arsénico por litro" : "Arsénico no detectado"}. El máximo es 0,01`])});
+      if (cel) {z.n.forEach((t, k) => letra(g, t, m, R.y + 12 + k * 16, "#fff", 13.5, "center", 600)); letra(g, `${z.m} de ${z.p.length}`, m, R.y + 53, "#FF9474", 17, "center", 600)}
+      else {const x = x0 + w + 26; letra(g, z.n[0], x, ys - 68, "#fff", 17, "left", 600); letra(g, z.n[1], x, ys - 48, "#fff", 17, "left", 600); letra(g, `${z.m} de ${z.p.length}`, x, ys - 17, "#FF9474", col < 270 ? 22 : 28, "left", 600)}
+    });
+  },
+  rios(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#0F5A4C"], [1, "#1C7F66"]);
+    // De la cordillera al mar. Cada hilo de agua es un punto donde se mide
+    const cel = R.w < 500, V = [["Norte", 90, -30.2], ["Centro", -30.2, -43.1], ["Sur", -43.1, -90]].map(([n, a, b]) => {const s = P.rios.filter(q => q[1] <= a && q[1] > b).sort((p, q) => q[2] - p[2]); return {n, s, m: s.filter(q => q[2] > .1).length}});
+    const yc = R.y + R.h * (cel ? .2 : .25), ym = R.y + R.h - (cel ? 66 : 92), x1 = cel ? W : R.x + R.w * .93, gr = Math.min(1.45, R.w * .66 / P.rios.length), min = cel ? 86 : 150, an = V.map(v => Math.max(min, v.s.length * gr)), hu = (R.w - an.reduce((a, b) => a + b)) / 3, r = azar(6);
+    const cerros = (n, base, h, k, nieve) => {for (let i = 0; i < n; i++) {const p = x1 / (n - .4) * (i + .3), q = x1 / n * (.78 + .25 * r()), t = h * (.62 + .38 * r()); g.fillStyle = k; g.beginPath(); g.moveTo(Math.max(0, p - q), base); g.lineTo(p, base - t); g.lineTo(p + q, base); g.fill(); if (nieve) {const s = .34; g.fillStyle = "#F4FAF6"; g.beginPath(); g.moveTo(p - q * s, base - t * (1 - s)); g.lineTo(p, base - t); g.lineTo(p + q * s, base - t * (1 - s)); g.lineTo(p + q * s * .45, base - t * (1 - s * 1.25)); g.lineTo(p, base - t * (1 - s * .85)); g.lineTo(p - q * s * .45, base - t * (1 - s * 1.25)); g.fill()}}};
+    cerros(cel ? 6 : 8, yc, R.h * (cel ? .26 : .3), "#3E8C7C", true); cerros(cel ? 7 : 10, yc + 6, R.h * .15, "#0B463C", false);
+    // La falda de los cerros se pierde en el valle
+    const falda = g.createLinearGradient(0, yc + 5, 0, yc + R.h * .3); falda.addColorStop(0, "#0B463C"); falda.addColorStop(1, "#0B463C00"); g.fillStyle = falda; for (let x = 0; x < x1; x += 6) {g.globalAlpha = cel ? 1 : Math.min(1, (x1 - x) / (x1 * .14)); g.fillRect(x, yc + 5, 6, R.h * .3)} g.globalAlpha = 1;
+    g.fillStyle = "#0C4F80"; g.beginPath(); g.moveTo(0, H); g.lineTo(0, ym); for (let x = 0; x <= W + 20; x += 20) g.quadraticCurveTo(x - 10, ym + (x / 20 % 2 ? 5 : -5), x, ym); g.lineTo(W, H); g.fill();
+    let x0 = R.x + hu / 2; V.forEach((v, k) => {
+      const n = v.s.length, cx = x0 + an[k] / 2, arriba = (an[k] + hu) * .92; v.s.map((q, i) => [q, i]).reverse().forEach(([[nom, , val], i]) => {
+        const mal = val > .1, u = (i + .5) / n - .5, f = r() * 6, yi = yc - R.h * .03 - r() * R.h * .05, ff = Math.round(u * 7) / 7 * .8 + u * .2; g.strokeStyle = mal ? "#FF6A4D" : "#93E4EE"; g.lineWidth = mal ? Math.max(gr * 1.15, n > 200 ? 2.2 : 0) : gr * .95; g.beginPath();
+        for (let j = 0; j <= 26; j++) {const t = j / 26, s = Math.min(1, t / .55), z = s * s * (3 - 2 * s), y = yi + (ym + 5 - yi) * t, x = cx + ff * arriba * (1 - z) + u * n * gr * z + Math.sin(t * 7 + k * 2) * (cel ? 5 : 13) * z + Math.sin(t * 16 + f) * (1 - z) * 2; j ? g.lineTo(x, y) : g.moveTo(x, y); if (j % 3 === 1) T.push([x, y, `<b>${nom}</b>${F(val, val < .01 ? 4 : val < 1 ? 3 : 1)} miligramos de arsénico por litro. La norma de riego es 0,1`])} g.stroke();
+      });
+      const xm = cx + Math.sin(7 + k * 2) * (cel ? 5 : 13); letra(g, v.n, xm, ym + (cel ? 26 : 34), "#fff", cel ? 15 : 18, "center", 600); letra(g, `${v.m} de ${n}`, xm, ym + (cel ? 49 : 66), v.m ? "#FFA288" : "#B7F0DD", cel ? 19 : 28, "center", 600); x0 += an[k] + hu;
+    });
+    perfil(g, W, H, 44, "#E08A4A", 27, true);
+  },
+  mapocho(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#E08A4A"], [1, "#D9703F"]); const n = 900, c = Math.round(Math.sqrt(n * R.w / R.h)), f = Math.ceil(n / c), a = R.w / c, b = R.h / f, e = Math.min(a, b), el = Math.floor(f * .42) * c + Math.floor(c * .3);
+    for (let i = 0; i < n; i++) {const x = R.x + (i % c + .5) * a, y = R.y + (Math.floor(i / c) + .5) * b, s = e * (i === el ? .5 : .36); g.fillStyle = i === el ? "#fff" : "#1D4E63"; g.beginPath(); g.moveTo(x, y - s * 1.35); g.bezierCurveTo(x + s * .35, y - s * .55, x + s * .9, y - s * .1, x + s * .9, y + s * .35); g.arc(x, y + s * .35, s * .9, 0, Math.PI); g.bezierCurveTo(x - s * .9, y - s * .1, x - s * .35, y - s * .55, x, y - s * 1.35); g.fill()}
+    T.push([R.x + (el % c + .5) * a, R.y + (Math.floor(el / c) + .5) * b, "<b>La norma de riego</b>0,20 miligramos de cobre por litro", 20]);
+    perfil(g, W, H, 60, "#F5B8A9", 19, true);
+  },
+  celulosa(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#F5B8A9"], [.6, "#F9DCC9"], [1, "#F9DCC9"]); const m = P.cisnes, n = m.length, max = Math.max(...m), yb = R.y + R.h * .72, an = R.w / n, Y = v => v / max * R.h * .68;
+    perfil(g, W, yb, 90, "#C58E97", 13, true); perfil(g, W, yb, 40, "#7E6B86", 6, true); const q = g.createLinearGradient(0, yb, 0, H); q.addColorStop(0, "#3E8FB0"); q.addColorStop(1, "#2BA1CB"); g.fillStyle = q; g.fillRect(0, yb, W, H);
+    m.forEach((v, i) => {if (v === null) return; const x = R.x + i * an, h = Y(v); g.fillStyle = "#fff"; g.fillRect(x, yb - h, Math.max(an * .72, .9), h); g.fillStyle = "rgba(255,255,255,.24)"; g.fillRect(x, yb, Math.max(an * .72, .9), h * .3); T.push([x + an / 2, yb - h / 2, `<b>${["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"][i % 12]} de ${2000 + Math.floor(i / 12)}</b>${F(v)} cisnes`])});
+    for (const a of W < 600 ? [2000, 2010, 2020] : [2000, 2005, 2010, 2015, 2020, 2025]) letra(g, a, R.x + (a - 2000) * 12 * an, yb + 52, "#fff", 16, "left", 600);
+    const p = m.indexOf(max); letra(g, `${F(max)} en mayo de 2020`, R.x + p * an - 8, yb - Y(max) + 14, "#14233A", 16, "right", 600);
+    [[.52, .34], [.57, .25], [.66, .36], [.73, .2]].forEach(([u, v]) => ave(g, R.x + R.w * u * .75, R.y + R.h * v * .8, W < 600 ? 9 : 16)); perfil(g, W, H, 24, "#2BA1CB", 33, true);
+  },
+  lagos(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#2BA1CB"], [.35, "#12679A"], [1, "#073B68"]); const n = P.lagos.length, tope = Math.ceil(Math.max(...P.lagos.map(q => q[2])) / 5) * 5, Y = m => R.y + m / tope * R.h, an = (R.w - 40) / n, x0 = R.x + 40;
+    for (let m = 0; m <= tope; m += 5) {linea(g, x0, Y(m), R.x + R.w, Y(m), `rgba(255,255,255,${m ? .22 : .9})`, m ? 1 : 2.5); letra(g, m ? `${m} m` : "0", x0 - 9, Y(m) + 5, "#fff", 15, "right")}
+    P.lagos.forEach(([nom, , v], i) => {const mal = v < 1.5, x = x0 + i * an, q = g.createLinearGradient(0, Y(0), 0, Y(v)); q.addColorStop(0, mal ? "#C6D94E" : "#F4FEFF"); q.addColorStop(1, mal ? "#8FA52E" : "rgba(140,225,245,.35)"); g.fillStyle = q; g.beginPath(); g.moveTo(x + an * .3, Y(0)); g.lineTo(x + an * .7, Y(0)); g.lineTo(x + an * 1, Y(v)); g.lineTo(x, Y(v)); g.fill(); T.push([x + an / 2, Y(v / 2), `<b>${nom}</b>Se ve hasta ${F(v, 1)} metros`])});
+    const m = P.lagos.reduce((p, q, i) => q[2] > p[1] ? [i, q[2], q[0]] : p, [0, 0]), der = m[0] < n / 2; letra(g, `${m[2]}, ${F(m[1], 1)} m`, x0 + (m[0] + (der ? 1.3 : -.3)) * an, Y(m[1]) - 4, "#fff", 16, der ? "left" : "right", 600);
+    letra(g, "Norte", x0, R.y - 12, "#fff", 15); letra(g, "Sur", R.x + R.w, R.y - 12, "#fff", 15, "right");
+  },
+  mar(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#073B68"], [1, "#0A2F5C"]); [.25, .5, .75].forEach((p, i) => perfil(g, W, H * p + 40, 40, "rgba(90,190,220,.07)", 60 + i, true)); fundir(g, W, H, "#0A2F5C");
+    const lado = R.w > 560, w = lado ? R.w * .46 : R.w, h = lado ? R.h * .8 : R.h * .4;
+    P.mar.forEach(([a, s, n], k) => {const x0 = R.x + (lado ? k * R.w * .54 : 0), y0 = R.y + 34 + (lado ? R.h * .06 : k * R.h * .54), c = lado ? 10 : 20, f = 100 / c, malos = Math.round(100 * s / n), r = azar(5 + k), orden = Array.from({length: 100}, (_, i) => [r(), i]).sort((p, q) => p[0] - q[0]).map(q => q[1]), rojos = new Set(orden.slice(0, malos)), e = Math.min(w / c, h / f);
+      letra(g, `${a} a ${a + 2}`, x0, y0 - 14, "#fff", 18, "left", 600); letra(g, `${malos} de cada 100`, x0 + e * c, y0 - 14, "#FF9C80", 18, "right", 600);
+      for (let i = 0; i < 100; i++) {const x = x0 + (i % c + .5) * e, y = y0 + (Math.floor(i / c) + .5) * e, mal = rojos.has(i); disco(g, x, y, e * .39, mal ? "#FF7A59" : "rgba(139,227,242,.28)"); if (!mal) {g.strokeStyle = "rgba(139,227,242,.75)"; g.lineWidth = 1.2; g.stroke()} else T.push([x, y, `<b>Sobre 1.000 bacterias por 100 mililitros</b>${F(s)} de ${F(n)} muestras entre ${a} y ${a + 2}`, 20])}});
+  },
+  marea(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#0A2F5C"], [1, "#071B38"]); const A = [...new Set(P.marea.map(q => q[0]))].filter(a => a >= 2006), l0 = 41, l1 = 56, x0 = R.x + 4, an = (R.w - 4) / 20, Y = v => R.y + (v - l0) / (l1 - l0) * R.h;
+    [...P.marea].sort((a, b) => a[2] - b[2]).forEach(([a, l, v]) => {if (a < 2006 || v < 1) return; const x = x0 + (a - 2006 + .5) * an, y = Y(l), mal = v >= 5; disco(g, x, y, Math.min(an * .52, 13) * (.2 + v * .1), mal ? "#FF5A5F" : "rgba(110,205,230,.4)"); if (mal) T.push([x, y, `<b>${a}, a ${F(l, 1)}° de latitud sur</b>Nivel ${v} de 9`])});
+    linea(g, x0, Y(43), R.x + R.w, Y(43), "#fff", 1.5, [6, 5]); rotulo(g, "Sur de Chiloé, 43°", x0, R.y - 14, "left"); linea(g, x0, R.y - 8, x0, Y(43), "#fff", 1.5);
+    for (const a of [2006, 2011, 2016, 2021, 2025]) letra(g, a, x0 + (a - 2006 + .5) * an, R.y + R.h + 26, a === 2016 ? "#FF8A8D" : "#fff", a === 2016 ? 19 : 15, "center", a === 2016 ? 600 : 500);
+  },
+  fondo(g, W, H, R, T) {
+    cielo(g, W, H, [0, "#071B38"], [.55, "#0A1526"], [1, "#04101E"]); perfil(g, W, R.y + 60, 70, "#0D2036", 71, true); const n = P.fondo.length, f = R.w < 500 ? 17 : 13; let i = 0, y = R.y + 20; const pesos = Array.from({length: f}, (_, k) => .55 + k / f), suma = pesos.reduce((a, b) => a + b); const cs = pesos.map(p => 1 / p), sc = cs.reduce((a, b) => a + b); let ac = 0;
+    pesos.forEach((p, k) => {const alto = R.h * p / suma; ac += cs[k]; const c = Math.max(1, Math.round(n * ac / sc) - i), a = R.w / c; for (let j = 0; j < c && i < n; j++, i++) {const [com, an, con] = P.fondo[i], z = .84 * Math.sqrt(an / con), x = R.x + (j + .5) * a, y2 = y + alto / 2, mal = an >= 2; g.fillStyle = mal ? "#F1E27A" : "#2C4A66"; g.beginPath(); g.ellipse(x, y2, a * .42, alto * .33, 0, 0, 7); g.fill(); if (mal) {g.fillStyle = "#0B0D12"; g.beginPath(); g.ellipse(x, y2, a * .42 * z, alto * .33 * z, 0, 0, 7); g.fill()} T.push([x, y2, `<b>${com}</b>${an ? `Anaeróbico en ${an} de ${con} resultados` : `Nunca anaeróbico en ${con} resultados`}`, 24])} y += alto});
+  }
+};
+function torre(g, x, y, h, k, t, r = h * .42) {
+  const a = r > 18 ? 2.4 : 1.3, c = y - h; g.fillStyle = k; g.beginPath(); g.moveTo(x - a, y); g.lineTo(x - a * .4, c); g.lineTo(x + a * .4, c); g.lineTo(x + a, y); g.fill();
+  for (let i = 0; i < 3; i++) {const q = t + i * 2.0944, dx = Math.cos(q), dy = Math.sin(q); g.beginPath(); g.moveTo(x - dy * a * .7, c + dx * a * .7); g.lineTo(x + dx * r, c + dy * r); g.lineTo(x + dy * a * .7, c - dx * a * .7); g.fill()}
+}
+function ave(g, x, y, s) {g.strokeStyle = "#fff"; g.lineWidth = s * .2; g.lineCap = "round"; g.beginPath(); g.moveTo(x - s, y - s * .35); g.quadraticCurveTo(x - s * .4, y - s * .5, x, y); g.quadraticCurveTo(x + s * .4, y - s * .5, x + s, y - s * .35); g.stroke(); g.lineCap = "butt"}
+
+// ---------- Montaje ----------
+const E = [...document.querySelectorAll("[data-d]")].map(s => ({s, c: s.querySelector("canvas"), h: s.querySelector(".dibujo"), n: s.dataset.d, T: [], ve: false, W: 0, H: 0}));
+function pintar(e, t = 0) {
+  const W = e.s.clientWidth, H = e.s.clientHeight, k = Math.min(devicePixelRatio || 1, 2), g = e.c.getContext("2d"); if (e.W !== W || e.H !== H) {e.c.width = W * k; e.c.height = H * k; e.W = W; e.H = H}
+  g.setTransform(k, 0, 0, k, 0, 0); e.T.length = 0; const b = e.s.getBoundingClientRect(), r = e.h && e.h.getBoundingClientRect(); D[e.n](g, W, H, r && {x: r.left - b.left, y: r.top - b.top, w: r.width, h: r.height}, e.T, t); e.R = r && {x: r.left - b.left, y: r.top - b.top, w: r.width, h: r.height};
+}
+const vigia = new IntersectionObserver(l => l.forEach(q => {const e = E.find(o => o.s === q.target); e.ve = q.isIntersecting; if (e.ve) {pintar(e, reloj); if (e.n === "viento") girar()} else {e.c.width = e.c.height = 1; e.W = 0}}), {rootMargin: "60% 0px"});
+let reloj = 0, antes = 0, vivo = false;
+function girar() {if (vivo || quieto.matches) return; vivo = true; antes = performance.now(); requestAnimationFrame(cuadro)}
+function cuadro(ahora) {const e = E.find(o => o.n === "viento"); if (!e.ve || document.hidden) {vivo = false; return} if (ahora - antes > 40) {reloj += Math.min(.1, (ahora - antes) / 1000); antes = ahora; const b = e.s.getBoundingClientRect(); if (b.top < innerHeight && b.bottom > 0) pintar(e, reloj)} requestAnimationFrame(cuadro)}
+document.addEventListener("visibilitychange", () => {if (!document.hidden && E.find(o => o.n === "viento").ve) girar()});
+const globo = document.getElementById("globo"), callar = () => {globo.style.visibility = "hidden"};
+E.filter(e => e.h).forEach(e => {
+  const ver = ev => {
+    const b = e.s.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top; let m = null, d = 1e9;
+    for (const q of e.T) {const dx = q[0] === null ? 0 : x - q[0], dy = y - q[1], z = e.n === "celulosa" || e.n === "lagos" ? Math.abs(dx) + Math.abs(dy) * .02 : Math.hypot(dx, dy); if (z < d) {d = z; m = q}}
+    if (!m || d > (m[3] || 22)) return callar(); globo.innerHTML = m[2]; const w = globo.offsetWidth, h = globo.offsetHeight, px = Math.max(8, Math.min(innerWidth - w - 8, ev.clientX - w / 2)); let py = ev.clientY - h - 18; if (py < 8) py = ev.clientY + 22; globo.style.transform = `translate(${px}px,${py}px)`; globo.style.visibility = "visible";
+  };
+  e.h.addEventListener("pointermove", ver); e.h.addEventListener("pointerdown", ver); e.h.addEventListener("pointerleave", ev => {if (ev.pointerType === "mouse") callar()});
+});
+addEventListener("scroll", callar, {passive: true});
+const SITIOS = [["aire", "Aire", 54, 40, 60, 53], ["ruido", "Ruido", 56, 51, 52, 58], ["viento", "Viento y sol", 40, 45, 24, 57.5], ["relaves", "Relaves", 78, 50, 78, 55], ["pozos", "Pozos", 66, 82, 71, 83], ["rios", "Ríos", 87, 33, 90, 48.5], ["mapocho", "Mapocho", 84, 58.5, 85, 63], ["celulosa", "Río Cruces", 45, 68, 47, 70], ["lagos", "Lagos", 64, 68, 70, 71], ["mar", "Mar", 24, 57, 13, 63.5], ["marea", "Marea roja", 17, 75, 18, 76], ["salmoneras", "Salmoneras", 11, 90, 19, 93]];
+function sitios() {const ch = innerWidth <= 860; document.getElementById("sitios").innerHTML = SITIOS.map(([i, n, x, y, a, b]) => `<li style="left:${ch ? a : x}%;top:${ch ? b : y}%"><a href="#${i}">${n}</a></li>`).join("")}
+let ancho = 0; const todo = () => {if (ancho !== innerWidth) {ancho = innerWidth; sitios()} E.forEach(e => {if (e.ve) pintar(e, reloj)})};
+new ResizeObserver(todo).observe(document.body); sitios();
+document.fonts.load("500 16px Jost").then(() => document.fonts.load("600 16px Jost")).finally(() => {E.forEach(e => vigia.observe(e.s)); document.body.dataset.listo = "1"});
+</script>
+</body>
+</html>
