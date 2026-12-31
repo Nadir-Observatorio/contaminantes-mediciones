@@ -15,7 +15,7 @@ const INICIO = min("2026-11-25T02:24");
 
 // ---------- Estado ----------
 let md = "cu", modo = "derrame", hito = 7, t = min(HITOS[7].d), anio = 2024, elegido = null, map = null, listo = false, reloj = 0;
-const VENTANA = {derrame: [min("2026-11-20T12:00"), min("2026-12-27")], anio: [min("2026-01-05"), min("2026-12-30")], historia: [1974, 2028]};
+const VENTANA = {derrame: [min("2026-11-20T12:00"), min("2026-12-31")], anio: [min("2026-01-05"), min("2026-12-31")], historia: [1974, 2028]};
 const filas = () => PUNTOS.filter(p => modo === "historia" ? DATA.historia[md][p.k] : p.k !== "mol");
 const anioDe = dias => 1970 + dias / 365.2425, anioMin = m => 2026 + m / DIA / 365;
 const vigencia = () => modo === "derrame" ? 36 * HORA : 10 * DIA;
@@ -28,7 +28,9 @@ const Q = (() => {
   const antes = (s, k) => mediana(DATA.faena[s][k].filter(p => p[0] < min("2026-11-25")).map(p => p[1])), val = (s, k, iso) => {const p = DATA.faena[s][k].find(q => q[0] === min(iso)); if (!p) throw Error(`Sin medición ${s} ${k} ${iso}`); return p[1]};
   const seg = DATA.descargas.filter(d => d[0] >= min("2026-11-27") && d[1] <= min("2026-12-08") && d[2]), ter = DATA.descargas.filter(d => d[0] >= min("2026-12-19"));
   const can = s => DATA.canales.filter(c => c[1] === s), fin = DATA.continuo.filter(c => c[0] > DATA.continuo.at(-1)[0] - DIA);
-  return {antes: (s, k) => dec(antes(s, k), s), val: (s, k, i) => dec(val(s, k, i), s), vecesAntes: N(antes("cu", "9-28") / .2), vecesPeor: N(val("cu", "9-28", "2026-12-19T10:44") / .2),
+  const fil = DATA.descargas.at(-1), dia = m => {const f = fecha(m); return `${f.getUTCDate()} a las ${f.getUTCHours()} horas`};
+  return {filtra: N(fil[2]), filtraDesde: dia(fil[0]), filtraHasta: dia(fil[1]), filtraTotal: N(Math.round(fil[2] * (fil[1] - fil[0]) * 60 / 1000) * 1000), vecesUltima: N(val("cu", "9-28", "2026-12-28T09:23") / .2),
+    dga: (s, k, iso) => {const p = DATA.dga[s][k].find(q => q[0] === min(iso)); if (!p) throw Error(`Sin medición DGA ${s} ${k} ${iso}`); return dec(p[1], s)}, antes: (s, k) => dec(antes(s, k), s), val: (s, k, i) => dec(val(s, k, i), s), vecesAntes: N(antes("cu", "9-28") / .2), vecesPeor: N(val("cu", "9-28", "2026-12-19T10:44") / .2),
     rebalse: DATA.descargas[0][3].split("-").map(v => N(+v)).join(" y "), diasSegunda: N((seg.at(-1)[1] - seg[0][0]) / DIA), caudalMax: N(Math.max(...seg.map(d => d[2]))), caudalTercero: N(Math.max(...ter.map(d => d[2]))),
     canales: can("mn").length, canalesMn: can("mn").filter(c => c[2] > .2).length, canalesCu: can("cu").filter(c => c[2] > .2).length, phFinal: F(Math.floor(Math.min(...fin.map(c => c[1])) * 10) / 10, 1)};
 })();
@@ -103,10 +105,10 @@ function pintarLienzo() {
   if (des) {
     const h = des - 14, b = y0 + h, mx = 650; g.fillStyle = "#fff"; g.fillRect(x0, y0, x1 - x0, h);
     g.save(); g.beginPath(); g.rect(x0, y0, x1 - x0, h); g.clip();
-    for (const [a, z, q] of DATA.descargas) {const xa = equis(c, a), w = Math.max(1.6, equis(c, z) - xa); if (q === null) {g.fillStyle = "#D9822B"; g.globalAlpha = .55; g.fillRect(xa, y0, Math.max(w, 3), h); g.globalAlpha = 1} else {g.fillStyle = "#D9822B"; g.fillRect(xa, b - q / mx * h, w, q / mx * h)}}
+    for (const [a, z, q] of DATA.descargas) {const xa = equis(c, a), w = Math.max(1.6, equis(c, z) - xa); if (q === null) {g.fillStyle = "#D9822B"; g.globalAlpha = .55; g.fillRect(xa, y0, Math.max(w, 3), h); g.globalAlpha = 1} else {g.fillStyle = "#D9822B"; {const al = Math.max(1.5, q / mx * h); g.fillRect(xa, b - al, w, al)}}}
     g.restore(); g.fillStyle = "#9FAEBD"; g.fillRect(x0, b, x1 - x0, 1);
     if (!chico) {letra("650", x0 - 7, y0 + 10, "right", 400, gris, 12.5); letra("L/s", x0 - 7, b, "right", 400, gris, 12.5)}
-    if (modo === "anio") letra("Descarga declarada por la faena", x0 + 6, y0 + 14, "left", 400, "#8A4A0C", chico ? 12.5 : 13.5); else {const lx = equis(c, min("2026-12-08T06:00")), lt = x1 - x0 > 520 ? 13.5 : 12; letra(x1 - x0 < 330 ? "Descarga" : "Descarga declarada", lx, y0 + 14, "left", 400, "#8A4A0C", lt); letra("por la faena", lx, y0 + 29, "left", 400, "#8A4A0C", lt)}
+    if (modo === "anio") letra("Descarga declarada por la faena", x0 + 6, y0 + 14, "left", 400, "#8A4A0C", chico ? 12.5 : 13.5); else {const lx = equis(c, min("2026-12-08T06:00")), lt = x1 - x0 > 520 ? 13.5 : 12; const corto = x1 - x0 < 420; letra(corto ? "Descarga" : "Descarga declarada", lx, y0 + 14, "left", 400, "#8A4A0C", lt); letra(corto ? "según la faena" : "por la faena", lx, y0 + 29, "left", 400, "#8A4A0C", lt)}
   }
   c.f.forEach((p, i) => {
     const a = y0 + des + i * alto, yn = ye(c, i, M.norma);
@@ -249,6 +251,7 @@ function lamina() {
 $("especie").innerHTML = Object.entries(MEDIDAS).map(([k, m]) => `<option value="${k}">${m.n}</option>`).join("");
 $("refs").innerHTML = Object.values(REFS).map(r => `<li><a href="${r[1]}">${r[0]}</a></li>`).join("");
 document.querySelectorAll("[data-c]").forEach(e => {e.textContent = N({fuera: DATA.fuera, menos: PARES.menos, total: PARES.total}[e.dataset.c])});
+$("diecisiete").tBodies[0].innerHTML = DESCARGAS_SMA.map(q => `<tr>${q.map(c => `<td>${c}</td>`).join("")}</tr>`).join("");
 $("pares").tBodies[0].innerHTML = PARES.l.map(q => `<tr><td>${q.p.t.split(",")[0]}</td><td>${decir(q.u)}</td><td>${MEDIDAS[q.s].n}</td><td>${dec(q.v, q.s)}</td><td>${dec(q.f, q.s)}</td><td>${q.d < 60 ? q.d + " min" : F(q.d / 60, 1) + " h"}</td></tr>`).join("");
 document.addEventListener("click", ev => {
   const b = ev.target.closest("button"); if (!b) return;

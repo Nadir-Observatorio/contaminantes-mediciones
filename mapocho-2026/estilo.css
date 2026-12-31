@@ -130,3 +130,5 @@ th:first-child,td:first-child{text-align:left;padding-left:0}
 .rombo{display:inline-block;width:.6rem;height:.6rem;transform:rotate(45deg);border:2px solid var(--tinta);background:#fff;margin:0 .35rem 0 .2rem}
 .redondo{display:inline-block;width:.62rem;height:.62rem;border-radius:50%;background:#43A98A;margin:0 .35rem 0 .2rem}
 @media(min-width:600px) and (max-width:860px),(min-width:600px) and (max-aspect-ratio:1/1){.escena{height:calc(27rem + 34rem)}#mapa{height:27rem}#toque{top:27rem}.historia .escena{height:calc(27rem + 26rem)}.historia #mapa{height:27rem}.historia #toque{top:27rem}}
+#diecisiete th,#diecisiete td{text-align:left;vertical-align:top}#diecisiete td:nth-child(2){white-space:nowrap}
+@media(max-width:860px){#diecisiete td:nth-child(2){white-space:normal}}

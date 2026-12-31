@@ -24,9 +24,11 @@ python construir.py
 ## Fuentes y licencias
 
 - Laboratorio de la faena, expediente MP-016-2026 de la Superintendencia del Medio Ambiente, ordenado en https://github.com/javieraalvarezh/mapocho-bronces (CC BY 4.0).
+- Las muestras de la faena del 23 al 28 de diciembre, de los mismos informes, ordenadas en https://github.com/miguelcarcamov/mapocho_sim.
 - Dirección General de Aguas, Laboratorio Ambiental y base nacional de calidad de aguas, extractos de https://github.com/miguelcarcamov/mapocho_sim.
 - Registro continuo de la DGA en Los Almendros, recopilado por Minería Transparente, https://mineriatransparente.cl/ (CC BY 4.0). Se pasó a minutos y se usa solo el pH.
-- Descargas declaradas por la faena, reunidas en https://github.com/gaolivaresm/mapocho-2026 (CC BY 4.0).
+- Descargas declaradas por la faena, reunidas en https://github.com/gaolivaresm/mapocho-2026 (CC BY 4.0). La filtración del 22 al 28 de diciembre viene del balance de la faena del día 28.
+- Lista de 17 descargas de la resolución exenta 3562 de la Superintendencia del Medio Ambiente, expediente MP-018-2026.
 - Relieve del Copernicus DEM de 30 metros, © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto bajo COPERNICUS por la Unión Europea y la ESA.
 - Red hidrográfica de la Biblioteca del Congreso Nacional de Chile, SIIT.
 
