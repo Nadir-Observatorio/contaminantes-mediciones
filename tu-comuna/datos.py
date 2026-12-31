@@ -34,13 +34,13 @@ def simple(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", "".join(c for c in s if not unicodedata.combining(c)))
 
 
-def leer(raiz: Path, *nombres: str) -> dict:
+def leer(raiz: Path, *nombres: str, archivo: str = "datos.js") -> dict:
     for n in nombres:
-        p = raiz / n / "datos.js"
+        p = raiz / n / archivo
         if p.is_file():
             t = p.read_text(encoding="utf-8")
             return json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
-    raise SystemExit(f"Falta datos.js de {nombres[0]}")
+    raise SystemExit(f"Falta {archivo} de {nombres[0]}")
 
 
 def num(v: float, n: int = 0) -> str:
@@ -384,6 +384,14 @@ def main() -> int:
         n, mal = sum(bool(e) for _, e in s), sum(sum(e) > 0 for _, e in s)
         T[i]["salmoneras"] = f"Hay {cta(len(s), 'concesión', 'concesiones')} de salmones. " + (f"De {cta(n, 'centro', 'centros')} con resultados entre 2015 y 2024, en {mal or 'ninguno'} el fondo salió anaeróbico alguna vez." if n > 1 else f"El único centro con resultados {'tuvo' if mal else 'no tuvo'} el fondo anaeróbico." if n else "Ninguna tiene resultados del fondo en los informes leídos.")
 
+    # ---------- Suelo de Rancagua y alrededores, 2012 y 2013. Va aparte de los mapas, con el total y las que pasan del piso
+    suelo: dict[int, list[int]] = {}
+    d = leer(raiz, "relaves", archivo="suelo.js")
+    for q in d["puntos"]:
+        s = suelo.setdefault(C.por[simple(q["n"])], [0, 0])
+        s[0] += 1
+        s[1] += q["as"] > d["piso"]
+
     # ---------- Costa, para no decir que falta el mar tierra adentro
     vecinos = json.loads(re.search(r"\{.*\}", (raiz / "ruido" / "base.js").read_text(encoding="utf-8"), re.S)[0])["vecinos"]
     borde = unary_union([q.buffer(.002).simplify(.001) for q in C.lev]).boundary
@@ -409,7 +417,7 @@ def main() -> int:
         g = C.geo[i].simplify(math.sqrt(C.geo[i].area) / 140)
         p = sorted((q for q in getattr(g, "geoms", [g]) if not q.is_empty), key=lambda q: -q.area)
         f = [[[round(x, 4), round(y, 4)] for x, y in q.exterior.coords] for q in p if q.area > p[0].area * .003][:20]
-        sal.append({"c": C.cod[i][2:], "n": C.n[i], "r": C.r[i], "t": T[i], "f": F[i], "g": f})
+        sal.append({"c": C.cod[i][2:], "n": C.n[i], "r": C.r[i], "t": T[i], "f": F[i], "g": f} | ({"s": suelo[i]} if i in suelo else {}))
     puntos = {t: [p for p in P[t] if p[0]] for t in TEMAS}
     json.dump({"fuera": len(lejos), "comunas": sal, "puntos": puntos}, (AQUI / "datos.json").open("w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
     for t in TEMAS:

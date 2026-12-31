@@ -34,3 +34,5 @@ h1{font-size:clamp(2.7rem,1.6rem + 5vw,6rem);max-width:13ch}.elegida h1{max-widt
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .silueta .rojo{font-size:1.05rem;display:flex;align-items:center;gap:.5rem}.rojo i{width:.95rem;height:.95rem;border-radius:50%;background:#D9381E;border:2px solid #fff;flex:none}
 .elegida #aviso{min-height:0}
+.suelo{background:#F6E7CF;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.2rem clamp(1.5rem,4vw,4rem);align-items:start}.suelo .cuando{font-weight:600;color:#6B211D;margin-bottom:.4rem}.suelo h3{font-size:1.55rem;line-height:1.15;text-wrap:balance}.suelo h3+p{margin:.6rem 0 .9rem;max-width:40rem}.suelo a{font-weight:600;color:#6B211D}
+@media(max-width:860px){.suelo{grid-template-columns:1fr}}

@@ -46,9 +46,15 @@ function elegir(o, mueve = true) {
   {const r = new Set(puntos.filter(p => p.e === 2).map(p => p.t)), v = [[...r].some(k => !["marea-roja", "salmoneras"].includes(k)) && "los que pasan su norma o guía", r.has("marea-roja") && "la marea roja muy abundante", r.has("salmoneras") && "el fondo sin oxígeno"].filter(Boolean); $("rojo").hidden = !v.length; if (v.length) $("rojo").lastElementChild.textContent = `En rojo, ${juntar(v)}.`}
   document.querySelector(".hay").hidden = !t.length; $("temas").innerHTML = t.map(k => `<article class="tema" style="--c:${TEMAS[k][1]};--a:${TEMAS[k][2]}"><h3>${TEMAS[k][0]}</h3><p>${o.t[k]}</p><a href="../${k}/${lugarDe(k, o)}">Verlo en el mapa</a></article>`).join("");
   document.querySelector(".nohay").hidden = !n; $("falta").innerHTML = o.f.map(([k, d, a, c, u]) => `<li><b>${FALTA[k]}</b>${CERCA[k]} está en ${c}, ${d < 1 ? "junto al límite" : `a ${N(d)} ${d === 1 ? "kilómetro" : "kilómetros"}`}. <a href="../${k}/${u}">Verlo</a></li>`).join("");
-  acciones(t); $("junto").innerHTML = contactoHTML(o.n); dibujar(); globo(null);
+  ponerSuelo(o.s); acciones(t); $("junto").innerHTML = contactoHTML(o.n); dibujar(); globo(null);
   try {history.replaceState(null, "", "#" + o.k)} catch (e) { /* un archivo local puede impedirlo */ }
   if (mueve) {q.blur(); $("nombre").focus({preventScroll: true}); scrollTo({top: 0, behavior: "auto"})}
+}
+// Suelo de Rancagua y alrededores. Con menos de 10 muestras no se da un resultado
+function ponerSuelo(s) {
+  $("suelo").hidden = !s; if (!s) return; const [n, a] = s;
+  $("suelo-t").textContent = n < 10 ? n === 1 ? "Hay una sola muestra, y no alcanza para describir la comuna" : `Hay ${n} muestras, muy pocas para describir la comuna` : a ? `Al menos ${a} de ${n} muestras pasan la guía de arsénico` : `En ${n} muestras no se sabe si el arsénico pasa la guía`;
+  $("suelo-p").textContent = `${n < 10 ? "Un estudio midió arsénico en el suelo de Rancagua y sus alrededores" : a ? "La guía es canadiense, de 12 miligramos por kilo, porque Chile no tiene una norma de suelo" : "Todas dieron 20 miligramos por kilo o menos, y el estudio no distingue bien bajo ese valor. La guía canadiense es 12. Esto no quiere decir que el suelo esté limpio"}. Se tomó tierra entre 20 y 30 centímetros de profundidad, no de la superficie ni de los patios.`;
 }
 const juntar = v => v.length < 2 ? v[0] : v.slice(0, -1).join(", ") + " y " + v.at(-1);
 function acciones(t) {
