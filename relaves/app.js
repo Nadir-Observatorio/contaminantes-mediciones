@@ -20,6 +20,7 @@ const K = () => METALES[metal].k, G = () => DATA.guia[K()], muestra = o => o.m[L
 const clase = o => {const q = med(o); return !q ? null : muestra(o).k < MINIMO ? POCAS : CLASES.find(z => q[0] / G() <= z[0])[2]};
 const enReg = o => !region || o.r === region;
 function filas() {
+  if (modo === 5) return FILAS;
   if (modo === 4) return CIU;
   if (modo === 0) return C.filter(o => enReg(o) && med(o) && (region || muestra(o).k >= MINIMO)).sort((a, b) => (muestra(b).k >= MINIMO) - (muestra(a).k >= MINIMO) || med(b)[0] - med(a)[0] || med(b)[3] / muestra(b).k - med(a)[3] / muestra(a).k);
   if (modo === 1) return C.filter(o => enReg(o) && o.v[dis][1] >= 50).sort((a, b) => b.v[dis][1] - a.v[dis][1]);
@@ -34,21 +35,22 @@ function armar(geo, capa, donde) {
     geo("manz", fc([])); capa("manz", "fill", "manz", {"fill-color": ["match", ["get", "z"], ...Object.entries(REGLA).flatMap(q => [q[0], q[1][1]]), "#999"], "fill-opacity": .92}); return;
   }
   geo("pts", fc([])); capa("pts", "circle", "pts", {"circle-radius": [...Z, 3, ["*", .5, ["get", "z"]], 6.5, ["get", "z"]], "circle-color": ["get", "k"], "circle-opacity": .82, "circle-stroke-color": "#fff", "circle-stroke-width": 1}, {"circle-sort-key": ["-", 0, ["get", "z"]]});
-  geo("eleg", fc([])); capa("eleg", "line", "eleg", {"line-color": "#0B1A2E", "line-width": 2.6});
+  geo("eleg", fc([])); capa("eleg", "line", "eleg", {"line-color": "#0B1A2E", "line-width": 2.6}); capasSuelo(geo, capa);
 }
 const radio = o => modo === 4 ? 12 : modo === 3 ? 3 + Math.sqrt(o.q[0]) * 2.6 : modo === 1 ? 3 + Math.sqrt(o.v[dis][1]) * .085 : 3 + Math.sqrt(o.t) * 1.9;
 function pintar() {
   if (!listo) return;
-  C.forEach(o => map.setFeatureState({source: "com", id: o.c}, {k: modo === 4 ? CIUDADES[o.c] ? "rgba(255,255,255,.4)" : "rgba(0,0,0,0)" : !enReg(o) ? "rgba(0,0,0,0)" : modo === 0 ? clase(o) || "rgba(255,255,255,.35)" : modo === 1 ? "#E4DDEA" : "#EBDFC9"}));
-  map.getSource("pts").setData(fc(modo === 0 || modo === 4 && sel ? [] : filas().filter(o => modo !== 3 || o.q[0]).map(o => punto(modo === 4 ? CIUDADES[o.c].xy : [o.x, o.y], {c: o.c, z: radio(o), k: modo === 1 ? GENTEC : modo === 3 ? "#0F5C63" : modo === 4 ? "#143F54" : "#7B4B2A"})))); map.getSource("manz").setData(modo === 4 && sel ? fc(MANZANAS.features.filter(f => f.properties.c === sel.c)) : fc([])); resaltar();
+  C.forEach(o => map.setFeatureState({source: "com", id: o.c}, {k: modo === 5 ? "rgba(0,0,0,0)" : modo === 4 ? CIUDADES[o.c] ? "rgba(255,255,255,.4)" : "rgba(0,0,0,0)" : !enReg(o) ? "rgba(0,0,0,0)" : modo === 0 ? clase(o) || "rgba(255,255,255,.35)" : modo === 1 ? "#E4DDEA" : "#EBDFC9"}));
+  pintarSuelo(); map.getSource("pts").setData(fc(modo === 5 || modo === 0 || modo === 4 && sel ? [] : filas().filter(o => modo !== 3 || o.q[0]).map(o => punto(modo === 4 ? CIUDADES[o.c].xy : [o.x, o.y], {c: o.c, z: radio(o), k: modo === 1 ? GENTEC : modo === 3 ? "#0F5C63" : modo === 4 ? "#143F54" : "#7B4B2A"})))); map.getSource("manz").setData(modo === 4 && sel ? fc(MANZANAS.features.filter(f => f.properties.c === sel.c)) : fc([])); resaltar();
 }
-const resaltar = () => {if (listo) map.getSource("eleg").setData(fc([sel, sobre].filter(Boolean).map(o => FORMAS.features[o.i])))};
+const resaltar = () => {if (!listo) return; if (modo === 5) apagarSuelo(); map.getSource("eleg").setData(fc([sel, sobre].filter(o => o?.e).map(o => FORMAS.features[o.i])))};
 const orilla = g => (g.type === "Polygon" ? [g.coordinates] : g.coordinates).flatMap(p => p[0]);
 function encuadrar(ms = 800, arriba = 60) {
-  if (!listo || $("mapa").clientHeight < 160 || $("mapa").clientWidth < 160) return; const ciu = modo === 4, v = ciu ? sel ? [sel] : CIU : sel ? [sel] : C.filter(enReg), p = ciu && sel ? MANZANAS.features.filter(f => f.properties.c === sel.c).flatMap(f => orilla(f.geometry)) : v.flatMap(o => orilla(FORMAS.features[o.i].geometry)), x = p.map(q => q[0]), y = p.map(q => q[1]);
+  if (!listo || $("mapa").clientHeight < 160 || $("mapa").clientWidth < 160) return; if (modo === 5) {const x = SUELO.puntos.map(q => q.xy[0]), y = SUELO.puntos.map(q => q.xy[1]); map.fitBounds([[Math.min(...x), Math.min(...y)], [-70.44, Math.max(...y) + .03]], {padding: movil.matches ? 24 : {top: Math.max(arriba, $("leyenda").offsetTop + $("leyenda").offsetHeight - $("mapa").offsetTop + 26), bottom: 80, left: 24, right: 46}, duration: quieto.matches ? 0 : ms, maxZoom: 12}); return} const ciu = modo === 4, v = ciu ? sel ? [sel] : CIU : sel ? [sel] : C.filter(enReg), p = ciu && sel ? MANZANAS.features.filter(f => f.properties.c === sel.c).flatMap(f => orilla(f.geometry)) : v.flatMap(o => orilla(FORMAS.features[o.i].geometry)), x = p.map(q => q[0]), y = p.map(q => q[1]);
   map.fitBounds([[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]], {padding: movil.matches ? 24 : margenMapa(arriba), duration: quieto.matches ? 0 : ms, maxZoom: ciu && sel ? 14.6 : 9.5});
 }
 function notaDe(o) {
+  if (modo === 5) return notaFila(o);
   if (modo === 4) return notaPlan(o);
   if (modo === 0) {const q = med(o), n = muestra(o)?.k; return `<b>${o.n}</b>${q ? `Mediana ${METALES[metal].de} ${dosis(q[0], K())} g/t en ${cuantos(n, "muestra", "muestras")}. ${q[3]} sobre la guía de ${cifra(G())}` : "Sin muestras de este tipo"}`}
   if (modo === 1) return `<b>${o.n}</b>${o.v[dis][2] < 50 ? "Menos de 50 personas" : `${gente(o.v[dis])} personas`} a menos de ${metros(DATA.distancias[dis])} de un depósito`;
@@ -59,17 +61,18 @@ function iniciar() {
   map = nuevoMapa(armar); map.setMaxZoom(15);
   map.on("load", () => {listo = true; map.moveLayer("ciudades"); pintar(); encuadrar(0); dibujar(); document.body.dataset.listo = "1"});
   const cerca = p => {const a = map.queryRenderedFeatures(p, {layers: ["pts"]}), f = a.length ? a : map.queryRenderedFeatures(p, {layers: ["com"]}), o = f.length ? PORC.get(f[0].properties.c) : null; return o && (modo === 4 ? esCiudad(o) : enReg(o)) ? o : null};
-  map.on("mousemove", e => {if (movil.matches) return; const q = cerca(e.point); map.getCanvas().style.cursor = q ? "pointer" : ""; if (q !== sobre) {sobre = q; resaltar(); dibujar()} q ? nota(e.point.x, e.point.y, notaDe(q)) : ocultar()});
+  const deSuelo = p => {const f = map.queryRenderedFeatures([[p.x - 5, p.y - 5], [p.x + 5, p.y + 5]], {layers: ["suelo"]})[0]; return f && SUELO.puntos.find(q => q.p === f.properties.p)};
+  map.on("mousemove", e => {if (movil.matches) return; if (modo === 5) {const q = deSuelo(e.point); map.getCanvas().style.cursor = q ? "pointer" : ""; q ? nota(e.point.x, e.point.y, notaPunto(q)) : ocultar(); return} const q = cerca(e.point); map.getCanvas().style.cursor = q ? "pointer" : ""; if (q !== sobre) {sobre = q; resaltar(); dibujar()} q ? nota(e.point.x, e.point.y, notaDe(q)) : ocultar()});
   map.on("mouseout", () => {sobre = null; resaltar(); dibujar(); ocultar()});
-  map.on("click", e => {const q = cerca(e.point); if (q && q !== sel) elegir(q)});
+  map.on("click", e => {if (modo === 5) {const q = deSuelo(e.point); q ? nota(e.point.x, e.point.y, notaPunto(q)) : ocultar(); return} const q = cerca(e.point); if (q && q !== sel) elegir(q)});
 }
 
 // ---------- Gráfico ----------
 function caja() {
   const W = $("escena").clientWidth, H = $("escena").clientHeight, chico = movil.matches, p = $("portada"), m = chico ? 0 : $("mapa").clientWidth, f = !chico && !$("ficha").hidden ? $("ficha").offsetWidth : 0, arr = (chico ? $("mapa").offsetHeight + 34 : p.offsetTop + p.offsetHeight + 34) + 18;
   if (modo === 4) return {W, H, m, f, chico, v: CIU, todas: CIU, h: Math.min(230, Math.max(122, (H - arr - 6) / 3)), x0: m + (chico ? 16 : 32), x1: Math.min(W - (f ? f + 24 : chico ? 16 : 34), m + 900), y0: arr, y1: H};
-  const todas = filas(), abajo = 34, n = Math.min(todas.length, Math.max(6, Math.floor((H - arr - abajo) / (chico ? 24 : 19)))), h = Math.min(30, (H - arr - abajo) / Math.max(1, n)); let v = todas.slice(0, n); if (sel && !v.includes(sel) && todas.includes(sel)) v = [...v.slice(0, -1), sel];
-  return {W, H, m, f, chico, v, todas, h, x0: m + (chico ? 124 : 214), x1: W - (f ? f + 24 : chico ? 12 : 30) - (modo === 0 ? chico ? 58 : 92 : modo === 3 ? chico ? 106 : 190 : 0), y0: arr, y1: arr + v.length * h};
+  const todas = filas(), abajo = 34, n = Math.min(todas.length, Math.max(6, Math.floor((H - arr - abajo) / (chico ? 24 : 19)))), h = Math.min(modo === 5 ? 48 : 30, (H - arr - abajo) / Math.max(1, n)); let v = todas.slice(0, n); if (sel && !v.includes(sel) && todas.includes(sel)) v = [...v.slice(0, -1), sel];
+  return {W, H, m, f, chico, v, todas, h, x0: m + (chico ? 124 : 214), x1: W - (f ? f + 24 : chico ? 12 : 30) - (modo === 0 || modo === 5 ? chico ? 58 : 92 : modo === 3 ? chico ? 106 : 190 : 0), y0: arr, y1: arr + v.length * h};
 }
 let pedido = 0; const dibujar = () => {if (!pedido) pedido = requestAnimationFrame(() => {pedido = 0; if (listo) pintarLienzo()})};
 const corta = (g, s, w) => {if (g.measureText(s).width <= w) return s; while (s.length > 3 && g.measureText(s + "…").width > w) s = s.slice(0, -1); return s.trimEnd() + "…"};
@@ -82,7 +85,7 @@ function pintarLienzo() {
     const y = c.y0 + (i + .5) * c.h, foco = o === sel || o === sobre; if (foco) {g.fillStyle = "#E6E9EC"; g.fillRect(c.m + 8, y - c.h / 2, (c.f ? c.W - c.f - 16 : c.W) - c.m - 14, c.h)}
     g.font = `${foco ? 500 : 400} ${ft}px Jost`; g.letra(corta(g, o.n, c.x0 - c.m - 26), c.x0 - 12, y + ft * .34, "right", foco ? 500 : 400, foco ? "#13233A" : "#34435A", ft); enTrama.push({x: c.m, y: y - c.h / 2, h: c.h, o});
   });
-  [barrasMetal, barrasGente, barrasDepositos, barrasMedir][modo](c, g, ft);
+  [barrasMetal, barrasGente, barrasDepositos, barrasMedir, null, barrasSuelo][modo](c, g, ft);
   const falta = c.todas.length - c.v.length; if (falta > 0) g.letra(c.chico || c.f ? `Hay ${falta} más en la vista Comunas` : `Se ven ${c.v.length} de ${c.todas.length} comunas. Elige una región o abre Comunas para ver el resto.`, c.x0 - (c.chico ? 110 : 0), c.y1 + 22, "left", 400, "#43526A", 13);
 }
 const rotular = (c, g, s) => g.letra(s, c.chico ? 14 : c.x0, c.y0 - 26, "left", 500, "#13233A", c.chico ? 13 : 15);
@@ -115,7 +118,7 @@ function barrasMedir(c, g, ft) {
 function donde(ev) {const r = $("escena").getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, f = enTrama.find(p => x >= p.x && y >= p.y && y < p.y + p.h); return f ? {x, y, o: f.o} : null}
 $("toque").addEventListener("pointermove", ev => {if (ev.pointerType === "touch") return; const q = donde(ev); $("toque").style.cursor = q ? "pointer" : ""; if ((q?.o || null) !== sobre) {sobre = q?.o || null; resaltar(); dibujar()} q ? nota(q.x, q.y, notaDe(q.o)) : ocultar()});
 $("toque").addEventListener("pointerleave", () => {sobre = null; resaltar(); dibujar(); ocultar()});
-$("toque").addEventListener("click", ev => {const q = donde(ev); if (q) q.o === sel ? cerrarFicha() : elegir(q.o)});
+$("toque").addEventListener("click", ev => {const q = donde(ev); if (q) modo === 5 ? abrirCaso() : q.o === sel ? cerrarFicha() : elegir(q.o)});
 
 // ---------- Textos ----------
 const junta = (v, f) => v.reduce((s, o) => s + f(o), 0);
@@ -130,6 +133,8 @@ function ponerTextos() {
     const R = metros(DATA.distancias[dis]), q = region ? DATA.regiones[region][dis] : DATA.suma[dis], a = DATA.abandonados[dis], m = filas()[0];
     $("titulo").textContent = `Quién vive cerca de un relave${en}`;
     $("lectura").textContent = q[2] < 50 ? `Menos de 50 personas viven a menos de ${R} de un depósito.` : `${q[0] < 50 ? "Hasta" : `Entre ${GENTE(q[0])} y`} ${GENTE(q[2])} personas viven a menos de ${R} de un depósito de relaves.${region ? "" : ` Cerca de uno abandonado son entre ${GENTE(a[0])} y ${GENTE(a[2])}.`}${m && m.v[dis][0] >= 50 ? ` La comuna con más vecinos es ${m.n}, entre ${GENTE(m.v[dis][0])} y ${GENTE(m.v[dis][2])}.` : ""} El rango existe porque el censo no dice en qué punto vive cada persona.`;
+  } else if (modo === 5) {
+    textosSuelo();
   } else if (modo === 4) {
     const n = junta(CIU, o => PLANES[o.c].dep), a = PLANES[4103];
     $("titulo").textContent = sel ? `Qué permite el plan de ${sel.n}` : "Qué dice el plan de la ciudad";
@@ -146,18 +151,20 @@ function ponerTextos() {
   const i = (col, extra = "") => `<i style="background:${col};${extra}"></i>`, redondo = "border-radius:50%;width:.85rem;height:.85rem;";
   $("leyenda").innerHTML = modo === 0 ? `<b>Mediana de la comuna frente a la guía de ${cifra(G())}</b><div class="puntos">${CLASES.map(q => `<span>${i(q[2])}${q[1]}</span>`).join("")}<span>${i(POCAS)}Menos de ${MINIMO} muestras</span></div><small>En el gráfico la barra va del 10 al 90 % de las muestras y el punto es la mediana.</small>`
     : modo === 1 ? `<b>Personas cerca</b><div class="puntos"><span>${i("rgba(90,58,110,.35)")}Entre lo mínimo y lo máximo</span><span>${i(GENTEC, redondo)}Estimación por superficie</span></div><small>El círculo va al centro de la comuna y no sobre un depósito.</small>`
+    : modo === 5 ? leyendaSuelo(i)
     : modo === 4 ? `<b>Lo que permite el plan</b><div class="puntos">${Object.values(REGLA).map(q => `<span>${i(q[1])}${q[0]}</span>`).join("")}</div><small>${sel ? "Cada manzana habitada lleva el color de la regla de su suelo. No se marca la ubicación de los relaves." : "Elige una ciudad para ver sus manzanas."}</small><hr><b>Suelo para casas cerca de un relave</b><div class="cortes"><span>${i("#143F54")}A 100 metros o menos</span><span>${i("#8FB4C5")}A 500 metros o menos</span><span>${i("#DCE5EA")}Más lejos</span></div>`
     : modo === 3 ? `<b>Manzana habitada más cercana</b><div class="puntos"><span>${i("#0F5C63")}A 100 metros o menos</span><span>${i("#A9CDCF")}A 500 metros o menos</span></div><small>En el mapa, el círculo indica cuántos depósitos hay a 100 metros o menos. No marca su ubicación.</small>`
     : `<b>Estado del depósito</b><div class="puntos">${ESTADOS.map(q => `<span>${i(q[1])}${q[0]}</span>`).join("")}</div><small>En el mapa, el tamaño del círculo indica cuántos hay en la comuna. No marca su ubicación.</small>`;
-  document.querySelectorAll(".modos button").forEach((b, j) => b.setAttribute("aria-pressed", j === modo));
-  $("region").value = region; $("metal").value = metal; $("lugar").value = lugar; $("dis").value = dis; $("metal-l").hidden = $("lugar-l").hidden = modo !== 0; $("dis-l").hidden = modo !== 1; $("region").parentElement.hidden = modo === 4;
+  document.querySelectorAll(".modos button").forEach((b, j) => {b.setAttribute("aria-pressed", j === modo); if (j === modo) b.parentElement.scrollLeft = Math.max(0, b.offsetLeft - b.parentElement.offsetLeft - 60)});
+  $("region").value = region; $("metal").value = metal; $("lugar").value = lugar; $("dis").value = dis; $("metal-l").hidden = $("lugar-l").hidden = modo !== 0; $("dis-l").hidden = modo !== 1; $("region").parentElement.hidden = modo >= 4; $("todo").textContent = modo === 5 ? "Ver toda la zona" : "Ver todo Chile";
 }
 // En el celular el gráfico ocupa solo lo que necesita
-const alto = () => {if (modo === 4) {$("escena").style.height = movil.matches ? $("mapa").offsetHeight + 60 + 3 * 230 + "px" : ""; return} const n = filas().length, a = $("mapa").offsetHeight + 90 + Math.min(n, 21) * 26; $("escena").style.height = movil.matches ? a + "px" : ""};
+const alto = () => {if (modo === 4) {$("escena").style.height = movil.matches ? $("mapa").offsetHeight + 60 + 3 * 230 + "px" : ""; return} const n = filas().length, a = $("mapa").offsetHeight + 90 + (modo === 5 ? n * 40 : Math.min(n, 21) * 26); $("escena").style.height = movil.matches ? a + "px" : ""};
 function guardar() {const p = new URLSearchParams(); if (modo) p.set("vista", MODOS[modo].k); if (!modo && metal) p.set("metal", simple(METALES[metal].n)); if (!modo && lugar) p.set("muestra", "entorno"); if (modo === 1 && dis !== 1) p.set("metros", DATA.distancias[dis]); if (region) p.set("region", simple(region)); if (sel) p.set("comuna", simple(sel.n)); vistaEnlace(p)}
 function refrescar(ms) {ocultar(); textos(); ficha(); alto(); pintar(); if (ms !== undefined) encuadrar(ms); dibujar(); guardar()}
-function elegir(o, tabla) {if (modo === 4 && !esCiudad(o)) {if (!tabla) return; modo = 3} sel = o; sobre = null; if (region && o.r !== region) region = ""; $("ficha").scrollTop = 0; refrescar(900)}
+function elegir(o, tabla) {if (modo === 4 && !esCiudad(o)) {if (!tabla) return; modo = 3} if (modo === 5) modo = 3; sel = o; sobre = null; if (region && o.r !== region) region = ""; $("ficha").scrollTop = 0; refrescar(900)}
 function cerrarFicha() {sel = null; refrescar(900)}
+function abrirCaso() {if (sel) return cerrarFicha(); sel = CASO; sobre = null; $("ficha").scrollTop = 0; refrescar(900)}
 
 // ---------- Ficha ----------
 const enRegion = r => ({Metropolitana: "Región Metropolitana", Maule: "Región del Maule"}[r] || `Región de ${r}`);
@@ -167,6 +174,7 @@ function tablaMetal(o, L) {
 }
 function ficha() {
   const f = $("ficha"), o = sel; f.hidden = !o; $("app").classList.toggle("con-ficha", !!o); if (!o) return; const arriba = f.scrollTop;
+  if (o.caso) {f.innerHTML = `<button class="cerrar">Cerrar</button><h2>El suelo de Graneros</h2><p class="sub">Región de O'Higgins</p>${fichaSuelo()}<p class="alerta">Pasar una guía no prueba que alguien esté enfermo. Dice que conviene medir de nuevo, y en la superficie.</p>`; f.scrollTop = arriba; return}
   const metales = Object.keys(o.m).length ? `${LUGARES.map(L => tablaMetal(o, L)).join("")}<p class="fuentes">Guía canadiense para suelo de casas y parques, en gramos por tonelada. ${METALES.map(q => `${q.n} ${cifra(DATA.guia[q.k])}`).join(", ")}. Es una referencia y no una norma chilena. La columna 10 a 90 % deja fuera los valores más bajos y más altos.</p>` : `<h3>Metales</h3><p>El registro no trae muestras de esta comuna. Eso no significa que no haya metales.</p>`;
   const personas = `<h3>Personas que viven cerca de un depósito</h3><table class="est"><thead><tr><th>A menos de</th><th>Mínimo</th><th>Estimación</th><th>Máximo</th></tr></thead><tbody>${o.v.map((q, j) => `<tr><td>${metros(DATA.distancias[j])}</td>${q.map(z => `<td>${suelta(z)}</td>`).join("")}</tr>`).join("")}</tbody></table><p class="fuentes">El mínimo cuenta las manzanas y entidades rurales que quedan enteras dentro de esa distancia. El máximo suma todas las que toca. Son vecinos de la comuna, aunque el depósito esté al otro lado del límite. En la comuna viven ${N(o.h)} personas.</p>`;
   const deps = o.t ? `<h3>${cuantos(o.t, "depósito", "depósitos")}</h3><dl class="datos">${ESTADOS.map((e, j) => o.e[j] ? `<dt>${e[0]}</dt><dd>${o.e[j]}</dd>` : "").join("")}<dt>Superficie que cubren</dt><dd>${o.ha < 10 ? D(o.ha) : N(o.ha)} ha</dd></dl>` : `<h3>Depósitos</h3><p>El catastro no tiene depósitos en esta comuna.${Object.keys(o.m).length ? " Sí hay muestras del programa tomadas aquí." : " Aparece porque hay uno cerca, en una comuna vecina."}</p>`;
@@ -184,24 +192,26 @@ function descargar() {
 // ---------- Arranque ----------
 document.querySelector(".modos").innerHTML = MODOS.map((m, i) => `<button data-modo="${i}">${m.b}</button>`).join("");
 $("region").innerHTML = `<option value="">Todo Chile</option>` + ORDEN.map(r => `<option>${r}</option>`).join(""); $("dis").innerHTML = DATA.distancias.map((R, i) => `<option value="${i}">${metros(R)}</option>`).join("");
-$("metal").innerHTML = METALES.map((m, i) => `<option value="${i}">${m.n}</option>`).join(""); $("lugar").innerHTML = LUGARES.map((m, i) => `<option value="${i}">${m.b}</option>`).join(""); $("docs").innerHTML = [...FUENTES, ...Object.values(DOCP)].map(f => `<li><a href="${f[1]}">${f[0]}</a></li>`).join("");
+$("metal").innerHTML = METALES.map((m, i) => `<option value="${i}">${m.n}</option>`).join(""); $("lugar").innerHTML = LUGARES.map((m, i) => `<option value="${i}">${m.b}</option>`).join(""); $("docs").innerHTML = [...FUENTES, ART, ...Object.values(DOCP)].map(f => `<li><a href="${f[1]}">${f[0]}</a></li>`).join("");
 {const r = DATA.nac.rel, s = DATA.nac.sed, c = {corte: CORTE, total: DATA.total, vigentes: DATA.vigentes, limite: DATA.cerca[3], fuera: DATA.total - DATA.vigentes, muestras: r.k + s.k, rel: r.k, sed: s.k, comrel: r.com, comsed: s.com, piso: r.piso + s.piso, pocas: C.filter(o => o.m.rel && o.m.rel.k < MINIMO).length}; document.querySelectorAll("[data-c]").forEach(e => {const v = c[e.dataset.c]; if (v !== undefined) e.textContent = typeof v === "number" ? N(v) : v})}
 document.addEventListener("click", ev => {
   const fila = ev.target.closest("tr[data-c]"); if (fila) {$("v-comunas").close(); return elegir(C[+fila.dataset.c], true)}
   const b = ev.target.closest("button"); if (!b) return;
-  if (b.dataset.modo) {const antes = modo; modo = +b.dataset.modo; if (modo === 4) {region = ""; if (!esCiudad(sel)) sel = null} if (sel && (modo === 4) !== (antes === 4)) return refrescar(900); refrescar(sel ? undefined : 700)}
+  if (b.dataset.modo) {const antes = modo; modo = +b.dataset.modo; if (modo === 5 || antes === 5) {sel = sobre = null; if (modo === 5) region = ""; return refrescar(900)} if (modo === 4) {region = ""; if (!esCiudad(sel)) sel = null} if (sel && (modo === 4) !== (antes === 4)) return refrescar(900); refrescar(sel ? undefined : 700)}
   else if (b.dataset.vista) {tabla(); $("v-" + b.dataset.vista).showModal()}
   else if (b.classList.contains("cerrar")) {const d = b.closest("dialog"); d ? d.close() : cerrarFicha()}
   else if (b.id === "mas" || b.id === "menos") map?.[b.id === "mas" ? "zoomIn" : "zoomOut"]();
   else if (b.id === "todo") {sel = null; region = ""; refrescar(900)}
-  else if (b.id === "lamina" && listo) {const c = caja(), corte = c.chico ? 0 : Math.max(0, c.y0 - 54), hacer = () => hacerLamina(corte, c.f ? c.W - c.f : c.W, modo === 4 ? "Planes reguladores, Ministerio de Vivienda y Urbanismo, Sernageomin, INE Censo 2024. Nadir, Camilo López Barra." : "Sernageomin, INE Censo 2024. Relieve GEBCO 2024. Nadir, Camilo López Barra.", `nadir-relaves-${modo ? MODOS[modo].k : simple(METALES[metal].n) + (lugar ? "-entorno" : "")}${sel ? "-" + simple(sel.n) : region ? "-" + simple(region) : ""}.png`); if (c.chico) hacer(); else {encuadrar(0, c.y0 + 6); map.once("idle", () => {pintarLienzo(); hacer(); map.once("idle", () => encuadrar(0))})}}
+  else if (b.id === "lamina" && listo) {const c = caja(), corte = c.chico ? 0 : Math.max(0, c.y0 - 54), hacer = () => hacerLamina(corte, c.f ? c.W - c.f : c.W, modo === 5 ? "Valdés Durán y otros, 2022, 10.1007/s10653-021-01098-4, CC BY 4.0. Relieve GEBCO 2024. Nadir, Camilo López Barra." : modo === 4 ? "Planes reguladores, Ministerio de Vivienda y Urbanismo, Sernageomin, INE Censo 2024. Nadir, Camilo López Barra." : "Sernageomin, INE Censo 2024. Relieve GEBCO 2024. Nadir, Camilo López Barra.", `nadir-relaves-${modo ? MODOS[modo].k : simple(METALES[metal].n) + (lugar ? "-entorno" : "")}${sel ? "-" + simple(sel.n) : region ? "-" + simple(region) : ""}.png`); if (c.chico) hacer(); else {encuadrar(0, c.y0 + 6); map.once("idle", () => {pintarLienzo(); hacer(); map.once("idle", () => encuadrar(0))})}}
   else if (b.id === "csv") descargar();
+  else if (b.id === "csv-suelo") descargarSuelo();
+  else if (b.id === "ver-caso") abrirCaso();
 });
 $("region").addEventListener("change", ev => {region = ev.target.value; sel = null; refrescar(900)}); $("metal").addEventListener("change", ev => {metal = +ev.target.value; refrescar()}); $("lugar").addEventListener("change", ev => {lugar = +ev.target.value; refrescar()}); $("dis").addEventListener("change", ev => {dis = +ev.target.value; refrescar()});
 addEventListener("keydown", ev => {if (ev.key === "Escape" && sel && !document.querySelector("dialog[open]")) cerrarFicha()});
 const leerEnlace = () => {
   const p = new URLSearchParams(location.hash.slice(1)); modo = Math.max(0, MODOS.findIndex(m => m.k === p.get("vista"))); metal = Math.max(0, METALES.findIndex(m => simple(m.n) === p.get("metal"))); lugar = p.get("muestra") === "entorno" ? 1 : 0; const d = DATA.distancias.indexOf(+p.get("metros")); dis = d < 0 ? 1 : d;
-  region = ORDEN.find(r => simple(r) === p.get("region")) || ""; sel = C.find(o => simple(o.n) === p.get("comuna")) || null; if (modo === 4) {region = ""; if (!esCiudad(sel)) sel = null} if (sel && region && sel.r !== region) region = "";
+  region = ORDEN.find(r => simple(r) === p.get("region")) || ""; sel = C.find(o => simple(o.n) === p.get("comuna")) || null; if (modo === 5) {region = ""; sel = p.has("comuna") ? CASO : null} if (modo === 4) {region = ""; if (!esCiudad(sel)) sel = null} if (sel && region && sel.r !== region) region = "";
 };
 leerEnlace(); textos(); ficha(); alto(); movil.addEventListener("change", alto);
 new ResizeObserver(() => {if (!listo) return; map.resize(); encuadrar(0); dibujar()}).observe($("escena"));

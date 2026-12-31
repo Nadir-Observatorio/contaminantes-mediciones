@@ -1,5 +1,6 @@
 "use strict";
 // Qué se midió, quién puede estar expuesto y qué daño puede causar. Las fuentes comunes están en conjunto.js.
+const ART = ["Metales en suelos urbanos y rurales de la Región de O'Higgins, Environmental Geochemistry and Health, 2022", "https://link.springer.com/article/10.1007/s10653-021-01098-4"];
 const DOCR = {
   guia: ["Guías de calidad del suelo, Consejo de Ministros del Medio Ambiente de Canadá", "https://ccme.ca/en/results/229,20,71,65,61,9,139,124,70,162/ch/4"],
   guia_pb: ["Guía de plomo en el suelo, revisión de 2025, mismo consejo", "https://www.ccme.ca/en/chemical/124"],
@@ -29,5 +30,9 @@ const RIESGO = {
   plan: {n: "El plan regulador y los relaves", rotulo: "Para qué sirve", corto: "Dice qué se puede construir cerca de un relave. Que el plan lo permita no significa que el suelo esté limpio, ni que esté contaminado.",
     medido: "La superficie de cada zona del plan que ocupa un relave o que está cerca de uno, y cuánta gente vive ahí. No es una medición de contaminación.",
     dano: "Si se construye al lado de un relave sin medir antes, más personas pueden quedar expuestas al polvo y a la tierra con metales. El daño depende de cuánto metal hay y de cuánto llega a cada persona.", no: "Si un terreno está contaminado, si una casa tiene permiso ni si alguien incumple el plan.", f: [["Copiapó, ordenanza del plan regulador, 2002", "https://www.bcn.cl/leychile/navegar?idNorma=206008"], ["Copiapó, plan regulador del sector río, 2012", "https://www.bcn.cl/leychile/navegar?idNorma=1043657"], ["Illapel, ordenanza del plan regulador, publicada en 2009", "https://www.bcn.cl/leychile/navegar?idNorma=1004979"], ["Andacollo, informe ambiental del plan regulador, 2013", "https://eae.mma.gob.cl/storage/documents/02_1er_IA_PRC_Andacollo.pdf.pdf"], DOCR.mma]},
+  graneros: {n: "Arsénico en el suelo de Graneros", corto: "Tragar o respirar arsénico durante años causa cáncer. Aquí se midió la tierra a 20 centímetros o más de profundidad, no lo que llega a las personas.",
+    medido: () => `Arsénico, plomo y cobre en ${SUELO.puntos.length} muestras de suelo de 2012 y 2013, entre 20 y 30 centímetros de profundidad, en Rancagua y sus alrededores.`,
+    expuesto: "Quien trabaja la tierra, los niños que juegan en ella y se llevan las manos a la boca, y quien respira el polvo. Cuánto llega a cada persona no se midió.",
+    dano: "La exposición prolongada, sobre todo por el agua, causa cáncer de piel, vejiga y pulmón, y lesiones en la piel. También daña el corazón y los nervios.", no: "Cuánto arsénico hay hoy, cuánto hay en la superficie o en el patio de una casa, ni si alguien se enfermó. Tampoco prueba de dónde viene. El estudio da a la fundición Caletones como explicación posible.", f: [ART, DOC.oms_as, toxfaq("Arsénico", 2), DOCR.guia]},
 };
 for (const r of Object.values(RIESGO)) {r.medido ||= cuantas; r.expuesto ||= EXPR; r.no ||= NOR}

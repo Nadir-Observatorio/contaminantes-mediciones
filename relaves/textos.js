@@ -1,6 +1,6 @@
 "use strict";
 // Textos y colores. Las cifras se calculan en app.js desde los datos.
-const MODOS = [{k: "metales", b: "Metales"}, {k: "personas", b: "Personas"}, {k: "depositos", b: "Depósitos"}, {k: "medir", b: "Dónde medir"}, {k: "plan", b: "Ciudades"}];
+const MODOS = [{k: "metales", b: "Metales"}, {k: "personas", b: "Personas"}, {k: "depositos", b: "Depósitos"}, {k: "medir", b: "Dónde medir"}, {k: "plan", b: "Ciudades"}, {k: "graneros", b: "Graneros"}];
 const METALES = [{k: "as", n: "Arsénico", de: "de arsénico"}, {k: "pb", n: "Plomo", de: "de plomo"}, {k: "cu", n: "Cobre", de: "de cobre"}, {k: "hg", n: "Mercurio", de: "de mercurio"}, {k: "cd", n: "Cadmio", de: "de cadmio"}];
 const LUGARES = [{k: "rel", b: "Sobre el relave", t: "en los relaves", m: "tomadas sobre los relaves"}, {k: "sed", b: "Sedimentos del entorno", t: "en los sedimentos del entorno", m: "de sedimentos tomadas en el entorno de los relaves"}];
 // Cuántas veces la guía. El mismo corte sirve para los cinco metales

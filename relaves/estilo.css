@@ -242,3 +242,6 @@ h1{padding-right:0!important}
 .leyenda .cortes{display:flex;flex-direction:column;gap:.12rem}
 .leyenda .cortes span{display:flex;align-items:center;gap:.4rem}
 .leyenda .cortes i{width:1.5rem;height:.85rem;border-radius:2px;flex:none}
+#ver-caso{margin-top:.6rem}
+@media(min-width:861px) and (max-width:1400px){body .modos button{padding-inline:.42rem!important}body .modos{gap:.1rem}body .vistas{gap:.55rem}body .cabeza{column-gap:.7rem}}
+@media(min-width:861px) and (max-width:1090px){body .marca a+a{display:none}}
