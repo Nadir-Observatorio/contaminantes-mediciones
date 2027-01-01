@@ -19,7 +19,7 @@ Doce mapas con mediciones de contaminación y energía en Chile. Cada carpeta es
 | `marea-roja` | Microalgas del sur, 2006 a 2025 | Subsecretaría de Pesca y Acuicultura |
 | `salmoneras` | Condición del fondo bajo las salmoneras, 2015 a 2024 | Subsecretaría de Pesca y Acuicultura |
 
-La carpeta `tu-comuna` junta los doce mapas por comuna. Dice qué se ha medido, qué no y a quién acudir. No calcula una nota ni un ranking.
+La carpeta `tu-comuna` es la página [Qué se sabe del lugar donde vives](https://nadir-observatorio.github.io/contaminantes-mediciones/tu-comuna/). Busca una comuna y dice qué pasa su norma o guía cerca, qué no encontramos medido, si el aire mejora, cuándo está peor y a quién reclamar. A los mapas les suma la población y el agua de la casa del Censo 2024, los sitios de basura de SUBDERE, los decretos de escasez de agua y las denuncias de ruido. Tiene doce usos, desde un colegio hasta una fiscalización. No calcula una nota única ni ordena las comunas por contaminación.
 
 La carpeta `satelite` compara tres estimaciones de MP2,5 por satélite con las estaciones. No es un mapa.
 
@@ -29,7 +29,7 @@ El mapa de fuentes registradas está en [contaminantes-fuentes](https://github.c
 
 ## Licencias
 
-El código tiene licencia MIT. Los datos no. Cada uno conserva la condición de su fuente, que está en el README y en la vista Fuentes de cada carpeta. Lo que viene de OpenStreetMap se publica con licencia ODbL y lo que viene del Censo 2024, con CC BY-SA 4.0.
+El código tiene licencia MIT. Los datos no. Cada uno conserva la condición de su fuente, que está en el README y en la vista Fuentes de cada carpeta. Las fuentes sin licencia declarada que usa `tu-comuna` van en sus tablas sin coordenadas. Lo que viene de OpenStreetMap se publica con licencia ODbL y lo que viene del Censo 2024, con CC BY-SA 4.0.
 
 Camilo López Barra, geógrafo.
 

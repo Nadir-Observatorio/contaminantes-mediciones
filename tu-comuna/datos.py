@@ -1,4 +1,4 @@
-"""Junta los doce mapas por comuna y guarda datos.json.
+"""Junta los doce mapas por comuna y guarda mapas.json.
 
 Uso: python datos.py <carpeta de los mapas> <division_comunas.gpkg>
 Cada mapa conserva su propia regla. Un punto en tierra va a la comuna que lo contiene. Un punto en el
@@ -419,7 +419,7 @@ def main() -> int:
         f = [[[round(x, 4), round(y, 4)] for x, y in q.exterior.coords] for q in p if q.area > p[0].area * .003][:20]
         sal.append({"c": C.cod[i][2:], "n": C.n[i], "r": C.r[i], "t": T[i], "f": F[i], "g": f} | ({"s": suelo[i]} if i in suelo else {}))
     puntos = {t: [p for p in P[t] if p[0]] for t in TEMAS}
-    json.dump({"fuera": len(lejos), "comunas": sal, "puntos": puntos}, (AQUI / "datos.json").open("w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
+    json.dump({"fuera": len(lejos), "comunas": sal, "puntos": puntos}, (AQUI / "mapas.json").open("w", encoding="utf-8", newline="\n"), ensure_ascii=False, separators=(",", ":"))
     for t in TEMAS:
         print(f"{t}: {len(puntos[t])} puntos, {sum(t in q for q in T.values())} comunas")
     print("con algo", sum(bool(q) for q in T.values()), "costeras", sum(marina))

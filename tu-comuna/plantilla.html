@@ -3,47 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Qué se ha medido en tu comuna</title>
-<meta name="description" content="Busca tu comuna y mira qué se ha medido ahí en doce mapas de contaminantes, qué no se ha medido y a quién acudir.">
+<title>Qué se sabe del lugar donde vives</title>
+<meta name="description" content="Qué pasa la norma cerca, qué no encontramos medido, si mejora y a quién reclamar, comuna por comuna.">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0B1A2E">
 <link rel="canonical" href="https://nadir-observatorio.github.io/contaminantes-mediciones/tu-comuna/">
-<meta property="og:title" content="Qué se ha medido en tu comuna">
-<meta property="og:description" content="Aire, ruido, relaves, pozos, ríos, lagos y mar, comuna por comuna.">
+<meta property="og:title" content="Qué se sabe del lugar donde vives">
+<meta property="og:description" content="Aire, ruido, pozos, ríos, mar, basura y agua de la casa, comuna por comuna.">
 <meta property="og:locale" content="es_CL">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <header class="cabeza"><a href="https://nadir-observatorio.github.io/">Nadir</a><a href="../">Contaminantes</a></header>
 <main>
-<section class="busca" id="busca">
-  <h1>¿Qué se ha medido en tu comuna?</h1>
+<section class="busca">
+  <h1>¿Qué se sabe del lugar donde vives?</h1>
   <div class="caja">
     <label for="q">Escribe tu comuna</label>
-    <div class="campo"><input id="q" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" placeholder="Por ejemplo, Copiapó"><button id="aqui" type="button" hidden>Usar mi ubicación</button></div>
+    <div class="campo"><input id="q" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" placeholder="Por ejemplo, Ovalle"><button id="aqui" type="button" hidden>Usar mi ubicación</button></div>
     <ul id="lista" role="listbox" hidden></ul>
     <p id="aviso" role="status"></p>
   </div>
 </section>
 <div id="sale" hidden>
-  <section class="silueta"><div class="cual"><h2 id="nombre" tabindex="-1"></h2><p id="resumen"></p><div class="llaves" id="llaves" role="group" aria-label="Qué puntos mostrar"></div><p class="rojo" id="rojo"><i></i><span></span></p></div><div class="dibujo"><canvas id="dibujo" role="img"></canvas><div id="globo" hidden></div></div></section>
-  <section class="hay"><h2>Lo que se ha medido o registrado</h2><div id="temas"></div></section>
-  <section class="suelo" id="suelo" hidden><div><p class="cuando">Medido en 2012 y 2013</p><h2>También se midió el suelo</h2></div><div><h3 id="suelo-t"></h3><p id="suelo-p"></p><a href="../relaves/#vista=graneros">Ver el caso y cada muestra</a></div></section>
-  <section class="nohay"><h2>Lo que no aparece medido aquí</h2><p>Ningún mapa tiene un punto de esto en la comuna. No quiere decir que no haya un problema. Quiere decir que no se sabe.</p><ul id="falta"></ul></section>
-  <section class="acudir"><h2>A quién acudir</h2><ul class="acciones" id="acciones"></ul></section>
+  <section class="regla"><h2 id="nombre" tabindex="-1"></h2><p id="idea"></p>
+    <div class="marcas"><span><i class="r"></i>Pasa su norma o guía</span><span><i class="b"></i>No la pasa</span><span id="alerta" hidden><i class="a"></i>Mal resultado alguna vez</span><span><i class="n"></i>Sin comparar</span></div>
+    <div id="filas"></div><p class="pie" id="desde"></p></section>
+  <section class="vacio" id="vacio"><h2>Lo que no aparece medido cerca</h2><div id="huecos"></div></section>
+  <section class="aire"><div><h2>¿Mejora o empeora?</h2><p id="tend"></p></div><div id="anios"></div></section>
+  <section class="cuando"><div><h2>¿Cuándo está peor?</h2><p id="mes"></p></div><div id="meses"></div></section>
+  <section class="casa"><div><h2>De dónde viene el agua de la casa</h2><p id="agua"></p></div><div><div id="barra"></div><p id="seca"></p></div></section>
+  <section class="acudir"><h2>¿A quién le reclamo?</h2><ul class="acciones" id="acciones"></ul></section>
+  <section class="suelo" id="suelo" hidden><div><p class="antes">Medido en 2012 y 2013</p><h2>También se midió el suelo</h2></div><div><h3 id="suelo-t"></h3><p id="suelo-p"></p><a href="../relaves/#vista=graneros">Ver cada muestra</a></div></section>
+  <section class="otros" id="otros" hidden><h2>También en esta comuna</h2><div id="otros-v"></div></section>
+  <section class="lleva" id="lleva"><h2>¿Para qué lo necesitas?</h2><div class="quien" id="quien" role="group" aria-label="Quién eres"></div><div id="panel" aria-live="polite"></div></section>
   <div id="junto"></div>
-  <section class="notas"><h2>Cómo se armó</h2>
-    <p>Cada mapa conserva su propia regla y su propia fuente. Aquí solo se ordenan por comuna y no se suman en una nota ni en un ranking.</p>
+  <section class="notas"><details><summary>Cómo se hizo y qué límites tiene</summary>
     <ul>
-      <li>Un punto cuenta en la comuna donde está. En el mar y los lagos, en la más cercana.</li>
-      <li>La ubicación oficial de algunos puntos falla por cientos de metros. Cerca de un límite pueden quedar en la comuna vecina.</li>
+      <li>La distancia va en línea recta desde una manzana habitada en el centro de la población de la comuna, o desde tu ubicación si la usas. Cerca quiere decir a 20 kilómetros o menos.</li>
+      <li>Estar cerca de un punto no dice cuánto respira o bebe cada persona. El agua de un pozo o de un río no es la de la llave.</li>
+      <li>Cada tema usa su propia norma o guía, y no se suman en una nota. En el aire son las normas chilenas, 20 microgramos al año de partículas finas, 50 de MP10, 60 de dióxido de azufre y 120 de ozono en los días más cargados. En los pozos, el máximo para beber. En los ríos, la norma de riego. En el mar, 1.000 bacterias fecales por 100 mililitros. En el ruido, la guía de la OMS de 45 decibeles de noche.</li>
+      <li>La norma de riego y la guía de ruido son referencias para comparar y no obligan.</li>
+      <li>Los datos de ruido por hora que pudimos reunir parten el 14 de diciembre de 2026, en época de fiestas. La guía de la OMS es para el promedio de un año, así que la comparación puede cambiar.</li>
+      <li>En naranja va lo que salió mal alguna vez. En salmoneras, el fondo salió anaeróbico alguna vez entre 2015 y 2024. En marea roja, la microalga llegó a muy abundante o más entre 2006 y 2025. No dice cómo está hoy.</li>
+      <li>Que una medición no aparezca aquí no prueba que nadie mida, ni dice si hay un problema.</li>
+      <li>Una estación de aire entra si tiene al menos 274 días con datos en el año. Parte de los datos recientes aún no está validada.</li>
+      <li>En el mar solo se comparan las muestras desde 2010, y la base termina en 2017. Por eso puede no calzar con el mapa del mar, que muestra toda la serie.</li>
+      <li>El agua de la casa viene del Censo 2024, por vivienda. Se muestra sola y no se cruza con los contaminantes.</li>
+      <li>Los sitios de basura son los del catastro de SUBDERE con datos de 2022. Alguno pudo cerrar o regularizarse después. Su distancia va siempre desde el centro de la población de la comuna.</li>
+      <li>Los decretos de escasez de agua vienen del registro de agosto de 2026 de la Dirección General de Aguas. Uno posterior no aparece aquí.</li>
+      <li>Las denuncias de ruido son las que recibió la Superintendencia del Medio Ambiente entre 2013 y 2024. Cuentan reclamos y no ruido medido.</li>
       <li><span id="fuera"></span> pozos quedaron fuera porque su comuna y su ubicación no calzan en el registro.</li>
-      <li>Las distancias van desde el límite de la comuna, en línea recta.</li>
-      <li>El suelo va aparte porque ese estudio cubre solo diez comunas de O'Higgins. En otras comunas puede haber estudios que no están aquí.</li>
     </ul>
-    <p>Límites comunales de la división político administrativa, simplificados para el dibujo. Las fuentes de cada dato están en su mapa. Hecho por Camilo López Barra, geógrafo. Código con licencia MIT.</p>
-    <h3>Dónde está escrito</h3><ul class="docs" id="leyes"></ul>
-  </section>
+    <p>Fuentes. Sistema de Información Nacional de Calidad del Aire, Red de Monitoreo de Ruido Ambiental, Dirección General de Aguas, Directemar, Subsecretaría de Pesca y Acuicultura, Sernageomin, Coordinador Eléctrico Nacional y Superintendencia del Medio Ambiente. El detalle de cada mapa está en su vista Fuentes. Además, <a href="https://proactiva.subdere.gov.cl/handle/123456789/635">catastro de residuos de SUBDERE</a>, <a href="https://dga.mop.gob.cl/mapoteca-digital/">decretos de escasez de la Dirección General de Aguas</a> y <a href="https://censo2024.ine.gob.cl/">Censo 2024 del INE</a>, CC BY-SA 4.0.</p>
+    <p>Hecho por Camilo López Barra, geógrafo.</p><ul class="docs" id="leyes"></ul></details></section>
+  <p class="solo" id="firma"></p>
 </div>
 </main>
 <script src="datos.js"></script>
