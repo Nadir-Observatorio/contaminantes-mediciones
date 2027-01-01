@@ -10,10 +10,10 @@ h1,h2{font-weight:600;letter-spacing:-.028em;line-height:1.03;text-wrap:balance}
 .cabeza{background:#0B1A2E;color:#fff;display:flex;gap:1rem;align-items:center;height:3.6rem;padding:0 clamp(1.1rem,5vw,4.5rem);font-weight:500}.cabeza a{text-decoration:none}.cabeza a:first-child{font-weight:600;font-size:1.3rem}.cabeza a+a{border-left:1px solid #ffffff59;padding-left:1rem}
 .busca{background:#0B1A2E;color:#fff;min-height:calc(100svh - 3.6rem);padding-top:clamp(2rem,9vh,6rem)}h1{font-size:clamp(2.8rem,1.5rem + 5.4vw,6.2rem);max-width:12ch}
 .elegida .busca{min-height:0;padding-block:.6rem .4rem}.elegida h1{display:none}.elegida .caja{margin-top:0}.elegida .caja label{display:none}
-.caja{position:relative;margin-top:1.8rem;max-width:44rem}.caja label{font-weight:500}.campo{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.35rem}
-#q{flex:1 1 13rem;min-width:0;border:0;border-radius:2px;padding:.75rem 1rem .85rem;font-size:1.3rem;font-weight:500;background:#fff;color:#14233A}#q::placeholder{color:#5F6F83;font-weight:400}
-#aqui{border:0;border-radius:2px;background:#FFD45C;color:#14131F;font-weight:600;padding:.75rem 1.2rem .85rem;cursor:pointer}
-#lista{position:absolute;z-index:5;left:0;right:0;background:#fff;color:#14233A;margin-top:.3rem;border-radius:2px;overflow:hidden}#lista li{padding:.65rem 1rem .7rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-weight:500}#lista span{font-weight:400;color:#43526A}#lista li[aria-selected=true],#lista li:hover{background:#FFD45C}
+.caja{position:relative;margin-top:1.8rem;max-width:44rem}.caja label{font-weight:500}.campo{position:relative;display:flex;gap:.5rem;margin-top:.35rem}
+#q{flex:1 1 0;min-width:0;border:0;border-radius:2px;padding:.75rem 1rem .85rem;font-size:1.3rem;font-weight:500;background:#fff;color:#14233A}#q::placeholder{color:#5F6F83;font-weight:400}
+#buscar{border:0;border-radius:2px;background:#FFD45C;color:#14131F;font-weight:600;padding:.75rem 1.2rem .85rem;cursor:pointer}#aqui{border:0;background:none;color:inherit;padding:.7rem 0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+#lista{position:absolute;z-index:5;top:100%;left:0;right:0;background:#fff;color:#14233A;margin-top:.3rem;border-radius:2px;overflow:hidden}#lista li{padding:.65rem 1rem .7rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-weight:500}#lista span{font-weight:400;color:#43526A}#lista li[aria-selected=true],#lista li:hover{background:#FFD45C}
 #aviso:empty{display:none}#aviso{margin-top:.5rem}
 /* La regla. Desde la casa hacia afuera */
 .regla{background:#0B1A2E;color:#fff;padding-top:1.6rem}.regla h2{font-size:clamp(3rem,1.8rem + 5vw,6rem);outline:0}#idea{font-size:clamp(1.3rem,1.1rem + .9vw,1.9rem);line-height:1.28;margin-top:.9rem;max-width:36ch;text-wrap:pretty}#idea b{font-weight:600;color:#FF8D78}#idea em{font-style:normal;font-weight:600;color:#FFD45C}

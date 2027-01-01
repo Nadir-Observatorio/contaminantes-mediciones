@@ -14,6 +14,6 @@ const FUENTES = [
   ["Monitoreo del estado de los relaves mineros en Chile, Cochilco, 2022", "https://www.comicivyt.cl/wp-content/uploads/2025/03/Cochilco-2022-Informe-Monitoreo-del-estado-relaves-min.pdf"],
   ["Estudio de 2026 que usa estos mismos datos y encuentra un corte entre dos tandas de mediciones", "https://www.mdpi.com/2075-163X/16/9/931"],
   DOCR.mma, DOCR.guia, DOCR.guia_pb, DOCR.norma, DOCR.d248, DOC.censo,
-  ["Límites urbanos y zonas de los planes reguladores, Ministerio de Vivienda y Urbanismo", "https://geoide.minvu.cl/"],
+  ["Límites urbanos y zonas de los planes reguladores, Ministerio de Vivienda y Urbanismo", "https://ide.minvu.cl/"],
   ["Establecimientos de educación escolar 2021, Ministerio de Educación, por IDE Chile, CC BY", "https://datos.gob.cl/dataset/categoria-geoespacial-instalaciones-y-edificaciones"],
 ];

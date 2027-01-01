@@ -131,3 +131,15 @@ thead th{color:var(--tinta);font-weight:600;border-bottom:2px solid var(--c2)}
   .falta,.junto,.comuna{padding-inline:1.1rem}#hacer-cuerpo .deja,.falta,.comuna,.junto{margin-inline:-1.1rem}
   .perfil{flex-direction:column}.perfil button{text-align:left}
 }
+
+/* ---------- Pantallas chicas y dedos ---------- */
+.elegir label{min-width:0}.elegir select{min-width:0}
+/* La barra no empuja la pagina. Si no cabe, las medidas se deslizan */
+@media(min-width:861px) and (max-width:1400px) and (min-aspect-ratio:1/1){.cabeza{gap:.8rem;padding-inline:1rem}.marca,.vistas{flex:none}.modos{flex:0 1 auto;min-width:0;overflow-x:auto;scrollbar-width:thin}.modos button{flex:none;padding-inline:.6rem}}
+@media(max-width:860px),(max-aspect-ratio:1/1){
+  .elegir label{flex:1 1 100%!important;max-width:100%}.elegir select{width:0;flex:1 1 0!important}
+  #ficha:has(>.cerrar){max-height:min(66svh,calc(100svh - var(--cabm,6rem) - .5rem))}
+}
+/* Cerrar queda a la vista aunque la ficha baje */
+#ficha>.cerrar{position:sticky;float:right;right:0;top:0;z-index:2;background:#fff}
+@media(pointer:coarse){.toca td button{padding-block:.45rem}#juntos{min-height:2.4rem}}

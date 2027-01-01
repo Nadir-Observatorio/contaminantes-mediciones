@@ -57,7 +57,7 @@ const MAS_ = document.createElement("button"); MAS_.id = "leer"; MAS_.type = "bu
 let abierta_ = false;
 MAS_.addEventListener("click", ev => {ev.stopPropagation(); abierta_ = !abierta_; medir_(); if (typeof encuadrar === "function") encuadrar(0); if (typeof dibujar === "function") dibujar()});
 function medir_() {
-  const p = document.getElementById("lectura"); p.classList.add("corta"); const sobra = p.scrollHeight > p.clientHeight + 4; p.classList.toggle("corta", !abierta_); MAS_.hidden = !sobra; MAS_.textContent = abierta_ ? "Leer menos" : "Leer todo"; MAS_.setAttribute("aria-expanded", abierta_); document.getElementById("app").style.setProperty("--ap", document.getElementById("portada").offsetHeight + "px");
+  const p = document.getElementById("lectura"); p.classList.add("corta"); const sobra = p.scrollHeight > p.clientHeight + 4; p.classList.toggle("corta", !abierta_); MAS_.hidden = !sobra; MAS_.textContent = abierta_ ? "Leer menos" : "Leer todo"; MAS_.setAttribute("aria-expanded", abierta_); document.documentElement.style.setProperty("--cabm", document.querySelector(".cabeza").offsetHeight + "px"); document.getElementById("app").style.setProperty("--ap", document.getElementById("portada").offsetHeight + "px");
 }
 const cu_ = (n, a, b) => `${N(n)} ${n === 1 ? a : b}`;
 // El título dice lo que se ve. Sale de los mismos datos que el texto. Si no hay una frase para esa vista, queda el nombre.

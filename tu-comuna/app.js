@@ -30,13 +30,18 @@ const NOMB = {aire: "el aire", ruido: "el ruido de la calle", pozos: "el agua de
 // ---------- Busqueda ----------
 const q = $("q"), lista = $("lista"); let marca = -1;
 function sugerir() {
-  const s = simple(q.value), v = s ? AZ.filter(o => o.k.includes(s)).sort((a, b) => b.k.startsWith(s) - a.k.startsWith(s)).slice(0, 6) : []; marca = v.length ? 0 : -1; lista.hidden = !v.length; q.setAttribute("aria-expanded", !!v.length);
+  const s = simple(q.value), v = s ? AZ.filter(o => o.k.includes(s)).sort((a, b) => (b.k === s) - (a.k === s) || b.k.startsWith(s) - a.k.startsWith(s)).slice(0, 6) : []; marca = v.length ? 0 : -1; lista.hidden = !v.length; q.setAttribute("aria-expanded", !!v.length);
   lista.innerHTML = v.map((o, j) => `<li role="option" id="op${j}" data-i="${o.i}" aria-selected="${j === 0}">${o.n}<span>${o.r}</span></li>`).join(""); q.setAttribute("aria-activedescendant", v.length ? "op0" : ""); $("aviso").textContent = s.length > 2 && !v.length ? "No encontramos esa comuna." : "";
 }
 const cerrar = () => {lista.hidden = true; q.setAttribute("aria-expanded", "false")};
-q.addEventListener("input", sugerir); q.addEventListener("focus", () => q.select()); q.addEventListener("blur", () => setTimeout(cerrar, 120));
-q.addEventListener("keydown", ev => {const v = [...lista.children]; if (/^Arrow(Up|Down)$/.test(ev.key) && v.length) {ev.preventDefault(); marca = (marca + (ev.key === "ArrowDown" ? 1 : -1) + v.length) % v.length; v.forEach((e, j) => e.setAttribute("aria-selected", j === marca)); q.setAttribute("aria-activedescendant", "op" + marca)} else if (ev.key === "Enter" && v[marca] && !lista.hidden) elegir(C[v[marca].dataset.i]); else if (ev.key === "Escape") cerrar()});
-lista.addEventListener("pointerdown", ev => {const l = ev.target.closest("li"); if (l) {ev.preventDefault(); elegir(C[l.dataset.i])}});
+q.addEventListener("input", sugerir); q.addEventListener("focus", () => q.select());
+// Enter, la tecla Buscar del telefono y el boton llegan todos al mismo envio. La tecla Listo del iPhone solo cierra el teclado, asi que un nombre completo tambien se abre al salir del campo
+const buscar = () => {const s = simple(q.value), v = lista.hidden ? null : lista.children[marca], o = v ? C[v.dataset.i] : C.find(c => c.k === s) || (s ? AZ.find(c => c.k.startsWith(s)) || AZ.find(c => c.k.includes(s)) : null); if (o) elegir(o); else {$("aviso").textContent = s ? "No encontramos esa comuna." : "Escribe el nombre de tu comuna."; q.focus()}};
+$("buscador").addEventListener("submit", ev => {ev.preventDefault(); buscar()});
+q.addEventListener("change", () => {const s = simple(q.value), o = C.find(c => c.k === s); if (o && o !== com) setTimeout(() => {if (document.activeElement === document.body && o !== com && simple(q.value) === s) elegir(o)}, 150)});
+document.addEventListener("pointerdown", ev => {if (!ev.target.closest("#buscador")) cerrar()});
+q.addEventListener("keydown", ev => {const v = [...lista.children]; if (/^Arrow(Up|Down)$/.test(ev.key) && v.length) {ev.preventDefault(); marca = (marca + (ev.key === "ArrowDown" ? 1 : -1) + v.length) % v.length; v.forEach((e, j) => e.setAttribute("aria-selected", j === marca)); q.setAttribute("aria-activedescendant", "op" + marca)} else if (ev.key === "Escape") cerrar()});
+lista.addEventListener("mousedown", ev => ev.preventDefault()); lista.addEventListener("click", ev => {const l = ev.target.closest("li"); if (l) elegir(C[l.dataset.i])});
 const dentro = (a, x, y) => {let r = false; for (let i = 0, j = a.length - 1; i < a.length; j = i++) if (a[i][1] > y !== a[j][1] > y && x < (a[j][0] - a[i][0]) * (y - a[i][1]) / (a[j][1] - a[i][1]) + a[i][0]) r = !r; return r};
 if (isSecureContext && navigator.geolocation) $("aqui").hidden = false;
 $("aqui").addEventListener("click", () => {$("aviso").textContent = "Buscando"; navigator.geolocation.getCurrentPosition(p => {const x = p.coords.longitude, y = p.coords.latitude, o = C.find(c => c.g.some(a => dentro(a, x, y))); if (o) elegir(o, [x, y]); else $("aviso").textContent = "No pudimos ubicarte en una comuna. Escríbela."}, () => {$("aviso").textContent = "Tu teléfono no dio la ubicación. Escribe tu comuna."}, {maximumAge: 6e5, timeout: 12e3})});

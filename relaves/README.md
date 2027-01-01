@@ -31,7 +31,7 @@ La carpeta `entradas` lleva, dentro de `bruto`:
 
 - `sernageomin/`, el [catastro de depósitos de relaves 2026 y su geoquímica](https://www.sernageomin.cl/catastro-relaves.html), y los límites comunales.
 - `minvu/ipt-*/`, los límites urbanos comunales. Aysén viene de `vectorial/capas/ipt_limites_urbanos.gpkg`.
-- `vectorial/capas/ipt_zonificacion_detalle.gpkg`, las zonas de los planes reguladores del [Ministerio de Vivienda y Urbanismo](https://geoide.minvu.cl/). Va junto a `bruto`, no dentro.
+- `vectorial/capas/ipt_zonificacion_detalle.gpkg`, las zonas de los planes reguladores del [Ministerio de Vivienda y Urbanismo](https://ide.minvu.cl/). Va junto a `bruto`, no dentro.
 - `ide-chile/`, los establecimientos escolares de 2021.
 - `ine-censo2024/`, la cartografía del [Censo 2024](https://censo2024.ine.gob.cl/) de las nueve regiones con depósitos.
 

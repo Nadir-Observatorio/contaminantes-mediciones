@@ -20,9 +20,10 @@
   <h1>¿Qué se sabe del lugar donde vives?</h1>
   <div class="caja">
     <label for="q">Escribe tu comuna</label>
-    <div class="campo"><input id="q" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" placeholder="Por ejemplo, Ovalle"><button id="aqui" type="button" hidden>Usar mi ubicación</button></div>
-    <ul id="lista" role="listbox" hidden></ul>
+    <form class="campo" id="buscador" action="#" role="search"><input id="q" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" placeholder="Por ejemplo, Ovalle"><button id="buscar" type="submit">Buscar</button>
+      <ul id="lista" role="listbox" hidden></ul></form>
     <p id="aviso" role="status"></p>
+    <button id="aqui" type="button" hidden>O usa mi ubicación</button>
   </div>
 </section>
 <div id="sale" hidden>

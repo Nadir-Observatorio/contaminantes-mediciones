@@ -21,9 +21,9 @@ const REGIONES = {0: "Todo Chile", 1: "Arica y Parinacota", 2: "Tarapacá", 3: "
 const FUERA = {"Isla de Pascua": "Isla de Pascua queda fuera del mapa.", "Bahía Fildes": "Bahía Fildes está en la Antártica y queda fuera del mapa."};
 // Antecedentes publicados de algunas bahías. No explican por sí solos cada medición.
 const CONTEXTO = {
-  "Valparaíso": ["Desde 1999 opera el emisario submarino de Loma Larga, que lleva las aguas servidas de la zona mar adentro.", "Seminario SIOP, 2024", "https://siop.uv.cl/images/SIOP2024/Trabajos/SIOP2024-DOC-QUEZADA-ICO-5.pdf"],
-  "Playa Ancha": ["Frente a este sector descarga desde 1999 el emisario submarino de Loma Larga.", "Seminario SIOP, 2024", "https://siop.uv.cl/images/SIOP2024/Trabajos/SIOP2024-DOC-QUEZADA-ICO-5.pdf"],
-  "Chañaral": ["La bahía recibió relaves de cobre durante gran parte del siglo XX. El estudio citado cubre de 1938 a 1990.", "Vergara, 2011, Cuadernos de Historia", "https://cuadernosdehistoria.uchile.cl/index.php/CDH/article/view/30037"],
+  "Valparaíso": ["Las aguas servidas del Gran Valparaíso salen al mar sobre todo por el emisario submarino de Loma Larga.", "Universidad de Playa Ancha, informe de julio de 2023", "https://www.upla.cl/noticias/wp-content/uploads/2023/07/INFORME-AMBIENTAL-LOMA-LARGA-HUB-AMBIENTAL-UPLA-07-2023.pdf"],
+  "Playa Ancha": ["Frente a este sector descarga el emisario submarino de Loma Larga.", "Universidad de Playa Ancha, informe de julio de 2023", "https://www.upla.cl/noticias/wp-content/uploads/2023/07/INFORME-AMBIENTAL-LOMA-LARGA-HUB-AMBIENTAL-UPLA-07-2023.pdf"],
+  "Chañaral": ["La bahía recibió relaves de cobre durante gran parte del siglo XX. El estudio citado cubre de 1938 a 1990.", "Vergara, 2011, Cuadernos de Historia", "https://doi.org/10.4067/s0719-12432011000200005"],
 };
 const FUENTES = [
   ["Mediciones de calidad de aguas y sedimentos, portal Líneas de Base Públicas, Ministerio del Medio Ambiente, licencia CC0", "https://lineasdebasepublicas.mma.gob.cl/datos_abiertos/dataset/mediciones-de-calidad-de-aguas-y-sedimentos"],
