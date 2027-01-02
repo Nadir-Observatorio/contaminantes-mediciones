@@ -19,7 +19,7 @@ Doce mapas con mediciones de contaminación y energía en Chile. Cada carpeta es
 | `marea-roja` | Microalgas del sur, 2006 a 2025 | Subsecretaría de Pesca y Acuicultura |
 | `salmoneras` | Condición del fondo bajo las salmoneras, 2015 a 2024 | Subsecretaría de Pesca y Acuicultura |
 
-La carpeta `tu-comuna` es la página [Qué se sabe del lugar donde vives](https://nadir-observatorio.github.io/contaminantes-mediciones/tu-comuna/). Busca una comuna y dice qué pasa su norma o guía cerca, qué no encontramos medido, si el aire mejora, cuándo está peor y a quién reclamar. A los mapas les suma la población y el agua de la casa del Censo 2024, los sitios de basura de SUBDERE, los decretos de escasez de agua y las denuncias de ruido. Tiene doce usos, desde un colegio hasta una fiscalización. No calcula una nota única ni ordena las comunas por contaminación.
+La carpeta `tu-comuna` es la página [¿Lo que se mide llega hasta donde vives?](https://nadir-observatorio.github.io/contaminantes-mediciones/tu-comuna/). Busca una comuna y dice a qué parte de su gente alcanza lo medido, y al tocar un barrio responde por ese lugar. El alcance depende del riesgo y no del límite comunal. A los mapas les suma la población y el agua de la casa del Censo 2024, los sitios de basura de SUBDERE, los decretos de escasez de agua y las denuncias de ruido. Tiene doce usos, desde un colegio hasta una fiscalización. No calcula una nota única ni ordena las comunas por contaminación.
 
 La carpeta `satelite` compara tres estimaciones de MP2,5 por satélite con las estaciones. No es un mapa.
 

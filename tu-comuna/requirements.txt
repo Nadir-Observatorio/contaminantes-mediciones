@@ -1,4 +1,5 @@
 geopandas
+networkx
 numpy
 openpyxl
 pandas

@@ -137,7 +137,7 @@ if (document.querySelector(".vistas") && typeof MAPA_ === "string" && HACER[MAPA
       <div class="falta"><h3>Lo que falta saber</h3><ul>${H.falta.map(t => `<li>${t}</li>`).join("")}</ul></div>
       <h3>Quién se hace cargo</h3><div class="quien">${H.quien.map(q => `<section><span>${q.rol}</span><h4>${q.quien}</h4><p>${q.texto}</p></section>`).join("")}</div>
       <h3>Qué puedes hacer tú</h3><div class="perfil" role="group" aria-label="Quién eres">${PERFILES.map(([k, n]) => `<button type="button" data-perfil="${k}" aria-pressed="${k === perfil}">${n}</button>`).join("")}</div><ul class="acciones">${lista()}</ul>
-      <a class="comuna" href="../tu-comuna/"><b>Qué se sabe del lugar donde vives</b><span>Busca tu comuna. Qué pasa la norma cerca, qué no encontramos medido y a quién reclamar.</span></a>
+      <a class="comuna" href="../tu-comuna/"><b>¿Lo que se mide llega hasta donde vives?</b><span>Busca tu comuna y toca tu barrio. Verás qué mediciones lo alcanzan, cuáles no y a quién reclamar.</span></a>
       ${contactoHTML("tu comuna")}
       <h3>Dónde está escrito</h3><ul class="docs">${leyes.map(k => `<li><a href="${LEYES[k][1]}">${LEYES[k][0]}</a></li>`).join("")}</ul>`;
   };
